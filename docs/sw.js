@@ -1,4 +1,4 @@
-const CACHE = 'ai-now-v1';
+const CACHE = 'ai-now-v2';
 const SHELL = [
   './',
   './index.html',
@@ -6,6 +6,8 @@ const SHELL = [
   './app.js',
   './manifest.webmanifest',
   './icons/icon.svg',
+  './img/logo.svg',
+  './img/logo-compact.svg',
   './data/feed.json',
   './data/models.json'
 ];

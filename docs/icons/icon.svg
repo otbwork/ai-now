@@ -1,7 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AI NOW">
-  <rect width="512" height="512" fill="#0b0b0d"/>
-  <rect x="48" y="48" width="416" height="416" fill="#16171a" stroke="#2a2b30" stroke-width="10"/>
-  <rect x="72" y="72" width="92" height="92" fill="#ffd60a"/>
-  <text x="80" y="304" fill="#f4f4f5" font-family="Arial, Helvetica, sans-serif" font-size="132" font-weight="900">AI</text>
-  <text x="82" y="386" fill="#ffd60a" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800">NOW</text>
+  <defs>
+    <linearGradient id="signal" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff4a3"/>
+      <stop offset=".52" stop-color="#ffd60a"/>
+      <stop offset="1" stop-color="#c89a00"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#0b0b0d"/>
+  <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M96 326 L168 166 L240 326 M124 266 H212" stroke="url(#signal)" stroke-width="34"/>
+    <path d="M300 170 V326" stroke="#f4f4f5" stroke-width="34"/>
+    <path d="M96 378 H332" stroke="#ffd60a" stroke-width="26"/>
+    <path d="M372 378 H416" stroke="#ffd60a" stroke-width="26"/>
+  </g>
 </svg>

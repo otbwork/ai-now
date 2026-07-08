@@ -18,16 +18,17 @@
 
   <style>
     #splash{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#0b0b0d;animation:splashOut 1.8s ease forwards}
-    #splash .splash-mark{width:min(64vw,360px);aspect-ratio:1;border:1px solid #2a2b30;display:grid;place-items:center;background:#16171a}
-    #splash strong{font:800 42px/1 system-ui,-apple-system,sans-serif;letter-spacing:0;color:#f4f4f5}
-    #splash strong span{color:#ffd60a}
+    #splash img{width:min(78vw,520px);height:auto;display:block;filter:drop-shadow(0 28px 70px rgba(0,0,0,.58));animation:splashLogo 1.8s ease forwards}
+    .chip-row{flex-wrap:wrap!important;overflow-x:visible!important;padding-bottom:0!important;scrollbar-width:none}
+    .chip-row::-webkit-scrollbar{display:none}
     @keyframes splashOut{0%,62%{opacity:1}100%{opacity:0;visibility:hidden}}
-    @media(prefers-reduced-motion:reduce){#splash{animation:splashOut .7s ease .4s forwards}}
+    @keyframes splashLogo{0%{opacity:0;transform:translateY(10px) scale(.96)}26%,64%{opacity:1;transform:translateY(0) scale(1)}100%{opacity:0;transform:translateY(-6px) scale(1.02)}}
+    @media(prefers-reduced-motion:reduce){#splash{animation:splashOut .7s ease .4s forwards}#splash img{animation:none}}
   </style>
 </head>
 <body>
   <div id="splash" aria-hidden="true">
-    <div class="splash-mark"><strong>AI <span>NOW</span></strong></div>
+    <img src="img/logo.svg" alt="" />
   </div>
   <script>
     (function(){var s=document.getElementById('splash');if(!s)return;var go=function(){if(s&&s.parentNode)s.parentNode.removeChild(s)};s.addEventListener('animationend',go,{once:true});setTimeout(go,2100)})();
@@ -36,7 +37,7 @@
   <header class="app-header">
     <div class="header-inner">
       <a class="brand" href="#all" aria-label="AI NOW">
-        <span class="brand-mark">AI</span>
+        <img class="brand-logo" src="img/logo-compact.svg" alt="" />
         <span class="brand-copy"><b>AI NOW</b><small>Latest AI Signal</small></span>
       </a>
       <div class="header-actions">
@@ -56,7 +57,7 @@
     <section class="hero-band">
       <div class="hero-inner">
         <div>
-          <h1>AI NOW</h1>
+          <img class="hero-logo" src="img/logo.svg" alt="AI NOW" />
           <p>主要AIの新機能、便利な使い方、比較、実績発信者の動画をまとめて追えます。</p>
         </div>
         <div class="hero-stats" id="heroStats" aria-label="収集状況"></div>
@@ -65,7 +66,9 @@
 
     <section class="controls">
       <input id="searchBox" class="search" type="search" placeholder="キーワード検索" aria-label="キーワード検索" />
+      <p class="control-label">AI別フィルタ</p>
       <div class="chip-row" id="aiFilters" aria-label="AI別フィルタ"></div>
+      <p class="control-label">ニュース種別フィルタ</p>
       <div class="chip-row compact" id="typeFilters" aria-label="種別フィルタ">
         <button class="chip is-active" data-type="all">All</button>
         <button class="chip" data-type="official">公式</button>

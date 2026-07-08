@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 220" role="img" aria-label="AI NOW">
+  <defs>
+    <linearGradient id="signal" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff4a3"/>
+      <stop offset=".48" stop-color="#ffd60a"/>
+      <stop offset="1" stop-color="#c89a00"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M46 164 L96 52 L146 164 M66 122 H126" stroke="url(#signal)" stroke-width="16"/>
+    <path d="M182 54 V164" stroke="#f4f4f5" stroke-width="16"/>
+    <path d="M250 164 V54 L340 164 V54" stroke="#f4f4f5" stroke-width="16"/>
+    <path d="M404 54 H480 V164 H404 Z" stroke="#f4f4f5" stroke-width="16"/>
+    <path d="M536 54 L570 164 L612 76 L654 164 L688 54" stroke="url(#signal)" stroke-width="16"/>
+  </g>
+  <g fill="#ffd60a">
+    <rect x="732" y="54" width="16" height="16"/>
+    <rect x="760" y="82" width="16" height="16"/>
+    <rect x="788" y="110" width="16" height="16"/>
+  </g>
+  <text x="48" y="204" fill="#9aa0a6" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="8">LATEST AI SIGNAL</text>
+</svg>
