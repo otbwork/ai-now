@@ -150,6 +150,8 @@ function cardHTML(item) {
   const metrics = item.metrics
     ? `<div class="metrics">再生 ${compactNumber(item.metrics.views)} ・ 登録 ${compactNumber(item.metrics.subscriberCount)} ・ 話題度 ${item.engagementScore || 0}</div>`
     : '';
+  const region = item.sourceRegion === 'jp' ? '<span class="tag">JP</span>' : '<span class="tag">海外</span>';
+  const translated = item.translated ? '<span class="tag">翻訳済み</span>' : '';
   return `
     <a class="card" href="${escapeHtml(item.url)}" rel="noopener">
       ${thumb}
@@ -157,7 +159,8 @@ function cardHTML(item) {
         <div class="card-top">
           <span class="badge ${escapeHtml(c.tier)}">${escapeHtml(c.tierLabel || c.tier)}</span>
           <span class="tag">${escapeHtml(TYPE_LABEL[item.type] || item.type || '情報')}</span>
-          <span class="tag">${escapeHtml(item.language || 'ja')}</span>
+          ${region}
+          ${translated}
           <span class="tag">${escapeHtml(item.difficulty || 'general')}</span>
           ${newBadge}
         </div>

@@ -1,6 +1,6 @@
 {
   "site": "AI NOW",
-  "updatedAt": "2026-07-08T03:15:18.329374+00:00",
+  "updatedAt": "2026-07-08T13:44:27.092585+00:00",
   "count": 120,
   "sample": false,
   "collector": {
@@ -196,38 +196,159 @@
   "items": [
     {
       "type": "news",
-      "title": "Why the rise of open source AI isn’t hurting Anthropic … yet",
-      "summary": "Open source models’ success isn’t coming at the expense of frontier labs. Instead, they each seem to capture two phases of the same life cycle.",
-      "url": "https://techcrunch.com/2026/07/07/why-the-rise-of-open-source-ai-isnt-hurting-anthropic-yet/",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "publishedAt": "2026-07-07T20:04:32+00:00",
+      "title": "Claude「サブスク最上位プラン」6カ月間無料で提供 OSS開発者向けキャンペーン、対象を拡大（1/2 ページ） - ITmedia",
+      "summary": "Claude「サブスク最上位プラン」6カ月間無料で提供 OSS開発者向けキャンペーン、対象を拡大（1/2 ページ） ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5STHJ6WnY2VXhTRERlV2hxa1lTN05JMWR2MGdoQWhDeFlqOUtCaXlubjZXTWtDNHcwUjU0MnlEdWdRUlBET2hsaXZPUDUxUUEtY2RzT0ttVnU5NEhuZzJfSTQwMHZKOWRmSEU5aQ?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-08T09:54:06+00:00",
       "aiTags": [
         "claude"
       ],
-      "language": "en",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
-        "score": 77,
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "126f308e366d"
+    },
+    {
+      "type": "news",
+      "title": "Claude「サブスク最上位プラン」6カ月間無料で提供 OSS開発者向けキャンペーン、対象を拡大",
+      "summary": "米Anthropicは、オープンソースソフトウェア（OSS）開発者向けのキャンペーン「Claude for Open Source」の対象範囲を拡大したと発表した。認定した対象者には、最上位のサブスクリプションプラン「Claude Max 20x」を6カ月間無料で提供する。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2607/08/2000000172/",
+      "source": "ITmedia AI+",
+      "sourceUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "publishedAt": "2026-07-08T09:54:06+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 83,
         "tier": "major",
         "tierLabel": "大手メディア",
         "warning": null
       },
-      "id": "a6e0b9e580f8"
+      "id": "d36aa9fb1ee7"
     },
     {
-      "type": "news",
-      "title": "Copilot goes cheap as Microsoft phases out OpenAI and Anthropic models to cut costs",
-      "summary": "Microsoft is replacing AI models from OpenAI and Anthropic with its own MAI models in products like Excel and Outlook. Tens of thousands of queries per week already run through them. AI chief Mustafa Suleyman wants to \"ultimately eliminate\" the cost of externa",
-      "url": "https://the-decoder.com/copilot-goes-cheap-as-microsoft-phases-out-openai-and-anthropic-models-to-cut-costs/",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/feed/",
-      "publishedAt": "2026-07-07T18:35:58+00:00",
+      "type": "compare",
+      "title": "「Claude Cowork」の用途はソフトウェア開発が8.7％で大半はスライド作成などの事務作業、コーディング以外にもAI利用が広がっている実態が明らかに - GIGAZINE",
+      "summary": "「Claude Cowork」の用途はソフトウェア開発が8.7％で大半はスライド作成などの事務作業、コーディング以外にもAI利用が広がっている実態が明らかに GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EMlZDQkRFOUg5SkpwOVhwSEo0Zm9HQlJyRlJzbmxwbTNiWGc0WHhINnMtYlJmZGh4TnVSQlc4RUFXTHB2RUxoeTZmTDkzRjMzTl9yckZIVXhzLTlBeUNMaWlVQTZqUQ?oc=5",
+      "source": "GIGAZINE",
+      "publishedAt": "2026-07-08T09:15:00+00:00",
       "aiTags": [
-        "claude",
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "9d10d591995b"
+    },
+    {
+      "type": "release",
+      "title": "「Grok 4.5」も明日一般公開へ マスク氏「Opus級だが、より高速で低コスト」（画像） - ITmedia",
+      "summary": "「Grok 4.5」も明日一般公開へ マスク氏「Opus級だが、より高速で低コスト」（画像） ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUhZLUtsekRYT25JZWpmdHVWNGtpZVZULU5KLW11TkR1dkxGZHNIdTBra0Vwcjg0NHBCS1FOekx2emRIYnBod0JpZDU0NkE5dHhCSEFJN1FYNWxLWWlvZGVadEowZUQ4Rm1SaWM5OGRWelBTeHh4RDZyRHV0UmN4UQ?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-08T08:05:18+00:00",
+      "aiTags": [
+        "grok"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "5a6f0887a8f3"
+    },
+    {
+      "type": "release",
+      "title": "「Grok 4.5」も明日一般公開へ マスク氏「Opus級だが、より高速で低コスト」 - ITmedia",
+      "summary": "「Grok 4.5」も明日一般公開へ マスク氏「Opus級だが、より高速で低コスト」 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rWjJtdlNldmJ0UVZocDdFOGFGUF9HVmRDMF9IYkVfR2ttU3pCOEZxS2I5UXBlbWJiWDR1YTA3Wks2UE1fZ25yWVhBbXVXWGJyY2dhamxOeEFtMjFyOGJTZU1KaGVpS2wwVk1kVg?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-08T07:56:11+00:00",
+      "aiTags": [
+        "grok"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "dbec3e1e8a3b"
+    },
+    {
+      "type": "release",
+      "title": "「Grok 4.5」も明日一般公開へ マスク氏「Opus級だが、より高速で低コスト」",
+      "summary": "「Opusクラスのモデルだが、より高速で、トークン効率が高く、低コスト」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2607/08/2000000171/",
+      "source": "ITmedia AI+",
+      "sourceUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "publishedAt": "2026-07-08T07:56:11+00:00",
+      "aiTags": [
+        "grok"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 86,
+        "tier": "major",
+        "tierLabel": "大手メディア",
+        "warning": null
+      },
+      "id": "63fadfcce402"
+    },
+    {
+      "type": "release",
+      "title": "「GPT-5.6」木曜に一般公開へ 米政府と調整→限定プレビュー経て",
+      "summary": "日本時間では9日午後以降または10日になりそうだ。",
+      "url": "https://www.itmedia.co.jp/news/articles/2607/08/news107.html",
+      "source": "ITmedia AI+",
+      "sourceUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "publishedAt": "2026-07-08T05:21:00+00:00",
+      "aiTags": [
         "openai"
       ],
-      "language": "en",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
         "score": 80,
@@ -235,231 +356,419 @@
         "tierLabel": "大手メディア",
         "warning": null
       },
-      "id": "5aefda222e5e"
+      "id": "64c3c21f8d45"
     },
     {
       "type": "release",
-      "title": "Anthropic's Claude Cowork AI agent is now available on mobile and web",
-      "summary": "Anthropic is rolling out its AI agent Claude Cowork to mobile and web. Until now, the feature was limited to the desktop app. The agent keeps working in the background even when the laptop is closed and pings users on their phone when it needs a decision. The ",
-      "url": "https://the-decoder.com/anthropics-claude-cowork-ai-agent-is-now-available-on-mobile-and-web/",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/feed/",
-      "publishedAt": "2026-07-07T17:04:30+00:00",
+      "title": "OpenAIの最新AI「GPT-5.6」シリーズ、今週木曜日に一般公開へ",
+      "summary": "米OpenAIは7月7日（現地時間、以下同）、最新のAIモデル「GPT-5.6」シリーズを「今週の木曜日に一般公開する」と発表した。日本時間では10日（金）になるとみられる。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2607/08/2000000170/",
+      "source": "ITmedia AI+",
+      "sourceUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "publishedAt": "2026-07-08T04:48:33+00:00",
       "aiTags": [
-        "claude"
+        "openai"
       ],
-      "language": "en",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
-        "score": 84,
+        "score": 80,
         "tier": "major",
         "tierLabel": "大手メディア",
         "warning": null
       },
-      "id": "d8d6ca47ea20"
+      "id": "036e9104a1c9"
+    },
+    {
+      "type": "tips",
+      "title": "NEC、マーケ戦略の自動立案サービス開始 AnthropicのClaude活用で月額100万円から - BigGo ファイナンス",
+      "summary": "NEC、マーケ戦略の自動立案サービス開始 AnthropicのClaude活用で月額100万円から BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xRFVfUC1lb2NkbUVLelM5SldhR3NHbEpKM3lVUmNGUTU4U19XTlN3YUVzUUtiR0hQcHJRWGQ1STJuRWdjQXg5TUdXNUFqODNHVVlieHhxRlBfSHAxU096ejFIYmJERVhOa0dXR2JPaXROTXU5?oc=5",
+      "source": "BigGo ファイナンス",
+      "publishedAt": "2026-07-08T03:36:00+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "3288ec0e7591"
     },
     {
       "type": "news",
-      "title": "Claude Cowork expands to mobile and web",
-      "summary": "With this update, users can start a task from their desk, get status updates on their phone, and pick up the finished output later — even if their laptop is closed.",
-      "url": "https://techcrunch.com/2026/07/07/the-coding-agent-wars-are-spilling-into-the-rest-of-the-office-claude-cowork/",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "publishedAt": "2026-07-07T16:27:18+00:00",
+      "title": "NEC、Claudeでマーケ施策を自動立案 アンソロピック協業第1弾 - Impress Watch",
+      "summary": "NEC、Claudeでマーケ施策を自動立案 アンソロピック協業第1弾 Impress Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mQnp2MnlJMG9NR3NYVTFBUVBxWGNpdlZyaGYtN3hITW5tZURGa3piNXNfeU95VHVUZEZWTHgyU0JEbDJtQXB4NjBqcnNsc3Z4ejdHUlBZODZyVUZhSEZCMnVNWTQ?oc=5",
+      "source": "Impress Watch",
+      "publishedAt": "2026-07-08T03:04:30+00:00",
       "aiTags": [
         "claude"
       ],
-      "language": "en",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
-        "score": 77,
-        "tier": "major",
-        "tierLabel": "大手メディア",
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
         "warning": null
       },
-      "id": "3ab271c5ba48"
+      "id": "59b19af42cbc"
     },
     {
       "type": "news",
-      "title": "Claude's hidden inner monologue is now readable thanks to Anthropic's new Jacobian Lens",
-      "summary": "Anthropic has found that Claude developed an internal working memory on its own during training. The company calls it \"J-Space\" and can now read it using a new analysis tool called J-Lens. The working memory reveals that Claude recognizes contrived test scenar",
-      "url": "https://the-decoder.com/claudes-hidden-inner-monologue-is-now-readable-thanks-to-anthropics-new-jacobian-lens/",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/feed/",
-      "publishedAt": "2026-07-07T14:46:29+00:00",
+      "title": "Claude codeと論文書いたら良い論文“は”できた - Zenn",
+      "summary": "Claude codeと論文書いたら良い論文“は”できた Zenn",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45VmkwRkRZZGxKaGdiZ3BteXFBUk91amVobzdoNWFSLXUtdnZZR0RLSjc2WnFkN1FFdTVmU1FhX21XbUFkM2Raa3dvMUZzbVlfZzkyaVg1aUQyLTVZ?oc=5",
+      "source": "Zenn",
+      "publishedAt": "2026-07-08T02:50:05+00:00",
       "aiTags": [
         "claude"
       ],
-      "language": "en",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
-        "score": 77,
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "b00abd619387"
+    },
+    {
+      "type": "news",
+      "title": "スマホからPC自動操作AI「Claude Cowork」のタスク進行状況を管理できる機能が登場 - GIGAZINE",
+      "summary": "スマホからPC自動操作AI「Claude Cowork」のタスク進行状況を管理できる機能が登場 GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pMWF0UFlVdWVQT1B4NlhReloyUDYtdkF5V3dONnVnZ25QNW1MOFFqenkyZnFpX2pqVzV3MG9mSENSWUJ2T2xlMURfeEg5QnZjUElKRGpMcXdMMWZwM2UyNE85UkJTdw?oc=5",
+      "source": "GIGAZINE",
+      "publishedAt": "2026-07-08T02:46:00+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "85ec41d941f3"
+    },
+    {
+      "type": "news",
+      "title": "Claude Cowork、モバイルとWebでも利用可能に PC閉じても作業継続 - Impress Watch",
+      "summary": "Claude Cowork、モバイルとWebでも利用可能に PC閉じても作業継続 Impress Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55dDdDV3R4M0M1NV94UDNLVGtIWXBja2l4N3FGVkFKNlhsVURPdm1rME56WXA1SUNWRmJtQmNra3lPQXBmVGxHanV1YUd0NHlORE5jOElzUnBndHpNc3N4YjNNNlY?oc=5",
+      "source": "Impress Watch",
+      "publishedAt": "2026-07-08T01:47:09+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "3a6926dbba7b"
+    },
+    {
+      "type": "news",
+      "title": "「Claude Fable 5」サブスク、5日間延長発表 ユーザー悲喜こもごも「寝ずに頑張ったのに」「制限リセットして」 - ITmedia",
+      "summary": "「Claude Fable 5」サブスク、5日間延長発表 ユーザー悲喜こもごも「寝ずに頑張ったのに」「制限リセットして」 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53Y1FnWW9UQ2E0N2J3WXpPU2dzYVB3UFY2RnQtNG12R3RvVzRtV0cxd2JuYlJENUpMSHpTRFU2blcwMlM2UW8zSUZ0SlZSRFNnTHRhNWZwd3cxUjRfMWFrNU1tRkQzVloxckJEOQ?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-08T00:29:00+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "a63c799005c9"
+    },
+    {
+      "type": "news",
+      "title": "「Claude Fable 5」サブスク、突如5日間延長 ユーザー悲喜こもごも「寝ずに頑張ったのに」「制限リセットして」",
+      "summary": "歓迎の声もある一方で、「睡眠と健康を犠牲にして使い切った直後に延長を知った」「最後の最後で発表するのはやめてくれ」といった恨み節も。",
+      "url": "https://www.itmedia.co.jp/news/articles/2607/08/news070.html",
+      "source": "ITmedia AI+",
+      "sourceUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "publishedAt": "2026-07-08T00:29:00+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 83,
         "tier": "major",
         "tierLabel": "大手メディア",
         "warning": null
       },
-      "id": "9f4b21b7a923"
+      "id": "9483a5ddbb89"
+    },
+    {
+      "type": "release",
+      "title": "Meta、初のエージェント型画像生成AI「Muse Image」公開 動画生成AI「Muse Video」もプレビュー",
+      "summary": "Metaは、Meta Superintelligence Labs（MSL）初のメディア生成モデルとなる画像生成AI「Muse Image」を公開した。検索やコーディングなどのツールを自律的に呼び出し、生成した画像を自己修正するエージェント型だ。「Meta AI」アプリやInstagramなどで利用できる。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2607/08/2000000169/",
+      "source": "ITmedia AI+",
+      "sourceUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "publishedAt": "2026-07-07T23:42:08+00:00",
+      "aiTags": [
+        "llama"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 80,
+        "tier": "major",
+        "tierLabel": "大手メディア",
+        "warning": null
+      },
+      "id": "7bc77d21136e"
+    },
+    {
+      "type": "news",
+      "title": "AIが破壊するIT業界の“人月商売” 「SIerの死」後に“生き残る者”の正体",
+      "summary": "米Anthropicの機能発表で約8300億ドルの時価総額が消し飛んだ「AIショック」。画面の使いやすさで稼いできたSaaSや、時間と人数を積み上げるSIerの「人月商売」が崩壊の危機に直面している。だが、業界ルールにのっとった複雑な計算（ビジネスロジック）を握る企業は依然として強い。真の構造変化はどこで起きているのか。AIに仕事を任せるための「安全管理」の難所と、「現場派遣型エンジニア」（FDE）の正体に迫る。",
+      "url": "https://www.itmedia.co.jp/business/articles/2607/08/news043.html",
+      "source": "ITmedia AI+",
+      "sourceUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "publishedAt": "2026-07-07T22:00:00+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 80,
+        "tier": "major",
+        "tierLabel": "大手メディア",
+        "warning": null
+      },
+      "id": "a69bd4524ee8"
+    },
+    {
+      "type": "news",
+      "title": "Anthropicの「Claude Cowork」がWebとモバイルでも利用可能に まずはMaxプランから - ITmedia",
+      "summary": "Anthropicの「Claude Cowork」がWebとモバイルでも利用可能に まずはMaxプランから ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aTFVoTW9RTkx6YUtIanBLazNHNHNqc1licktURjAzYUdnZy1xb2pManZ4Q1gybXhUMVBBVXVlc0tVMnUtZEhmZ3NhMUh2YWRzaTQ1VVFpc2FZd1F2d0VHeE1ZZFBDdkpHN19SNA?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-07T21:55:26+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "4ad6f002e0ef"
+    },
+    {
+      "type": "news",
+      "title": "Anthropicの「Claude Cowork」がWebとモバイルでも利用可能に まずはMaxプランから",
+      "summary": "Anthropicは、AIエージェント機能「Claude Cowork」をWebブラウザとモバイルアプリ向けに展開すると発表した。これまでデスクトップアプリ限定だったが、スマートフォンなどからも作業の進捗確認や指示出しが可能になる。今後は順次提供を拡大し、まずは上位のMaxプランからβ版として開始する。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2607/08/2000000168/",
+      "source": "ITmedia AI+",
+      "sourceUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "publishedAt": "2026-07-07T21:55:26+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 83,
+        "tier": "major",
+        "tierLabel": "大手メディア",
+        "warning": null
+      },
+      "id": "5e016bcaca4f"
+    },
+    {
+      "type": "news",
+      "title": "「Claude Fable 5」のお試し期間が7月12日59分59秒まで延長、全有料プランで／引き続き週間上限の50％まで - 窓の杜",
+      "summary": "「Claude Fable 5」のお試し期間が7月12日59分59秒まで延長、全有料プランで／引き続き週間上限の50％まで 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41aWtjbXNGRlZuam1Nc05GRVphV3NqbXBRLTRBNEhhU2paTG5FZldYMEhfNUdmWEZyRzRlV0d0NGotc2FKNUpLc0RaMXdPaERnQ2pTcFh3MTlUbC1odHJLckxVbnZRV1J3?oc=5",
+      "source": "窓の杜",
+      "publishedAt": "2026-07-07T21:45:00+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "70f0287286a7"
+    },
+    {
+      "type": "news",
+      "title": "ChatGPT PlusやAI資料作成をマウス1台で。AIマウス「Tess Gift」 - PC Watch",
+      "summary": "ChatGPT PlusやAI資料作成をマウス1台で。AIマウス「Tess Gift」 PC Watch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XZENfaGtQNmlob2l2UWtCQnRPYkxRTEMwQ1duWDEtMWRXeDRVeHJSN1Bub3pyVVJDN1phOXptX2lYcWpFc1RFMUVWNFVTR2FCbE1iN1ZwT2tqZVBVNHI4TnhmVQ?oc=5",
+      "source": "PC Watch",
+      "publishedAt": "2026-07-07T21:31:00+00:00",
+      "aiTags": [
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "efef8b436f02"
+    },
+    {
+      "type": "news",
+      "title": "「Claude Fable 5」追加料金なし期間延長！7月13日まで - PC Watch",
+      "summary": "「Claude Fable 5」追加料金なし期間延長！7月13日まで PC Watch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14cDhKOFhtMk51WVdCSS03THlHQzRRRXA0TzdxQnJDNFRFdEV4QlhOQURUSGYwWjUycVFnSHJuaTc3NUFxd3FYMVVPaXpmSTNZX05uYktPQzZMS1lqZ1JpbjZQMA?oc=5",
+      "source": "PC Watch",
+      "publishedAt": "2026-07-07T18:53:45+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "a47089546e02"
+    },
+    {
+      "type": "news",
+      "title": "「Claude Fable 5」のサブスク提供、延長 12日（太平洋標準時）まで 日本時間では13日午後 - ITmedia",
+      "summary": "「Claude Fable 5」のサブスク提供、延長 12日（太平洋標準時）まで 日本時間では13日午後 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52dTFsbDV5NE94eHVhX1hMWFRURW5zVGo3b2ZtYXNlUmU5ZFFKZ01fbjUzZE1NTDRPVkFVdmh1Tmw0em42aFp2SVMxN1RDeC03SGpiZFdhbVc0VU5raUFLSHlJbGZ2dDJ6X1JCdw?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-07T18:16:14+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "3978f4987c65"
+    },
+    {
+      "type": "news",
+      "title": "「Claude Fable 5」のサブスク提供、延長 12日（太平洋標準時）まで 日本時間では13日午後",
+      "summary": "米Anthropicは7月7日（現地時間）、AIモデル「Claude Fable 5」を有料サブスクリプションから利用できる期間を、7月12日午後11時59分（太平洋標準時）まで延長すると発表した。日本時間では13日午後3時59分までとなる。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2607/08/2000000167/",
+      "source": "ITmedia AI+",
+      "sourceUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "publishedAt": "2026-07-07T18:16:14+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 83,
+        "tier": "major",
+        "tierLabel": "大手メディア",
+        "warning": null
+      },
+      "id": "621051a60013"
     },
     {
       "type": "compare",
-      "title": "Chinese AI models regularly pass 30 percent on OpenRouter as cost gap widens",
-      "summary": "Chinese AI models are gaining ground with US companies because they cost far less than systems from OpenAI and Anthropic, CNBC reports. The article Chinese AI models regularly pass 30 percent on OpenRouter as cost gap widens appeared first on The Decoder.",
-      "url": "https://the-decoder.com/chinese-ai-models-regularly-pass-30-percent-on-openrouter-as-cost-gap-widens/",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/feed/",
-      "publishedAt": "2026-07-07T11:34:52+00:00",
-      "aiTags": [
-        "claude",
-        "openai"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 74,
-        "tier": "major",
-        "tierLabel": "大手メディア",
-        "warning": null
-      },
-      "id": "279f27d3448b"
-    },
-    {
-      "type": "news",
-      "title": "Deepseek is designing its own AI chip",
-      "summary": "Chinese startup Deepseek is building its own AI chip, Reuters reports. The article Deepseek is designing its own AI chip appeared first on The Decoder.",
-      "url": "https://the-decoder.com/deepseek-is-designing-its-own-ai-chip/",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/feed/",
-      "publishedAt": "2026-07-07T11:04:34+00:00",
-      "aiTags": [
-        "deepseek"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 74,
-        "tier": "major",
-        "tierLabel": "大手メディア",
-        "warning": null
-      },
-      "id": "93713c80fac2"
-    },
-    {
-      "type": "news",
-      "title": "OpenAI and Anthropic are giving away millions in computing power to attract startups",
-      "summary": "OpenAI, Anthropic, and major cloud providers are racing to outbid each other with free compute credits to pull startups into their ecosystems. Some individual offers top $3 million. At Y Combinator alone, OpenAI and Anthropic could hand out up to $800 million ",
-      "url": "https://the-decoder.com/openai-and-anthropic-are-giving-away-millions-in-computing-power-to-attract-startups/",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/feed/",
-      "publishedAt": "2026-07-07T10:44:35+00:00",
-      "aiTags": [
-        "claude",
-        "openai"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 77,
-        "tier": "major",
-        "tierLabel": "大手メディア",
-        "warning": null
-      },
-      "id": "1ba741bded68"
-    },
-    {
-      "type": "release",
-      "title": "Expanding Managed Agents in Gemini API: background tasks, remote MCP and more",
-      "summary": "We’re announcing new capabilities in Managed Agents in Gemini API so developers can build reliable, production-ready agents.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-07-07T08:54:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "73fd78c4847c"
-    },
-    {
-      "type": "release",
-      "title": "Australian Payments Plus moves faster with ChatGPT and Codex",
-      "summary": "See how Australian Payments Plus uses ChatGPT Enterprise and Codex to move faster through payments complexity. AP+ saves time, improves quality, and keeps human judgment central.",
-      "url": "https://openai.com/index/australian-payments-plus",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-07-07T00:00:00+00:00",
+      "title": "マウス操作でChatGPTや画像生成が使える、TD SYNNEXが法人向けAIマウスを7月発売 - BigGo ファイナンス",
+      "summary": "マウス操作でChatGPTや画像生成が使える、TD SYNNEXが法人向けAIマウスを7月発売 BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NV3NRVC1OQ0VseFEtY2VFV0U0eU43bGlUUXlhZGVNN1lDOU1oemhkU09BbXpaM1B4SV9sYUU1bnpRRVk1elQwakd1ZFNUU2pnN1ZZZ2ZkdFJCampIRHBZSkdSNXl0aU84TjRyd3lpSmFyNUF1?oc=5",
+      "source": "BigGo ファイナンス",
+      "publishedAt": "2026-07-07T08:05:00+00:00",
       "aiTags": [
         "openai"
       ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "60d1b56766e3"
-    },
-    {
-      "type": "tips",
-      "title": "MUFG aims to become AI-native with OpenAI",
-      "summary": "MUFG uses ChatGPT Enterprise to build an AI-native organization, improve workflows, and deliver new AI-powered financial services at scale.",
-      "url": "https://openai.com/index/mufg",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-07-07T00:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "cb031b5cf3e3"
-    },
-    {
-      "type": "news",
-      "title": "Metaの新AI「Watermelon」はOpenAIのGPT-5.5に匹敵する性能で近日登場 - GIGAZINE",
-      "summary": "Metaの新AI「Watermelon」はOpenAIのGPT-5.5に匹敵する性能で近日登場 GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BVW9kNnpJVm5oYUdQMXNwbDd0OXg4Y1gtOWxESmRSU0JDcE9ndTVFTzl6MnJkaHdLb3haUWd6MkN5ZTFNUTFoU0JmZk5KUDBNOURUa2NsZU5sVm9QVGM2SA?oc=5",
-      "source": "GIGAZINE",
-      "publishedAt": "2026-07-06T13:25:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
+      "sourceRegion": "jp",
+      "translated": false,
       "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "511ec9327a7c"
-    },
-    {
-      "type": "release",
-      "title": "The latest AI news we announced in June 2026",
-      "summary": "Here are Google’s latest AI updates from June 2026.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-07-01T18:15:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
         "score": 100,
@@ -467,61 +776,22 @@
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "23883e915ab2"
-    },
-    {
-      "type": "release",
-      "title": "New York City educators and industry leaders gathered at Google’s offices to shape the future of AI in classrooms.",
-      "summary": "Google, the New York Jobs CEO Council and Urban Assembly hosted an AI summit for 150 education and industry leaders.",
-      "url": "https://blog.google/products-and-platforms/products/education/nyc-ai-summit/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-07-01T16:00:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "6fdddf52a2a9"
+      "id": "d75cdea8d24e"
     },
     {
       "type": "news",
-      "title": "いま最強のAI「Claude Fable 5/Mythos 5」が復活。規制が解除に - Gizmodo",
-      "summary": "いま最強のAI「Claude Fable 5/Mythos 5」が復活。規制が解除に Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRW83cy04NUtGYlcxcFV1SFFpeHVKdUN0ZjBlUXc1M05OclFaajNJM1M0Z0MzcUpuN091dE1hbm54aG1LTlJZRVFPR3djM0NYamt2ZGJyaGk2T2JaZkRfeEtHdVBaZHUwN2swMFRVb2VKb2hiWmtPbDViSHkyM0RTZ3pGemtKWUJO?oc=5",
-      "source": "Gizmodo",
-      "publishedAt": "2026-07-01T01:37:02+00:00",
+      "title": "町工場の婿専務、Claudeで1億円システム自作 寸法管理など30メニュー - 日経ビジネス電子版",
+      "summary": "町工場の婿専務、Claudeで1億円システム自作 寸法管理など30メニュー 日経ビジネス電子版",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KekZxck55bElOZ3hRYlRfRF90aWdpMUltbnlIVVozc2E3ZFZESzVHVlFBUHNWR0VDbGtuRmxFc3MtS1MyVHp0bmdTZi1hVVhmMVdCT3FhR2I5SnZpNFBicHNXZnltQXM?oc=5",
+      "source": "日経ビジネス電子版",
+      "publishedAt": "2026-07-07T08:00:00+00:00",
       "aiTags": [
         "claude"
       ],
+      "sourceRegion": "jp",
+      "translated": false,
       "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "dfb6be64de82"
-    },
-    {
-      "type": "release",
-      "title": "How ChatGPT adoption has expanded",
-      "summary": "New OpenAI Signals data shows how ChatGPT adoption is growing globally, with users increasing usage, exploring more capabilities, and driving growth across regions and languages.",
-      "url": "https://openai.com/index/how-chatgpt-adoption-has-expanded",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-30T09:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "en",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
         "score": 100,
@@ -529,61 +799,22 @@
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "fb435a036a32"
-    },
-    {
-      "type": "release",
-      "title": "OpenAIが新AIモデル「GPT-5.6」の公開を、米政権の要請で延期した理由 - WIRED.jp",
-      "summary": "OpenAIが新AIモデル「GPT-5.6」の公開を、米政権の要請で延期した理由 WIRED.jp",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9US0tvRVVUOUlaaUltaXNEZHVHNkRLSUtLMmFaTlhWRWNiLTZjQ0thdkg0a000LW1hZEJNY2ItcjB1bHJIN2pFc3hqWV9hSHo1b3dtZzRURWV0UXVxR0piUW83d1FUVGlWbkZRV01VYTZUY0pJVVd1Sm5sNUd3OVE?oc=5",
-      "source": "WIRED.jp",
-      "publishedAt": "2026-06-30T08:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "286a33f81b40"
+      "id": "b8b450743626"
     },
     {
       "type": "tips",
-      "title": "Unlocking Britain’s next era of productivity: Building a nation of AI trailblazers",
-      "summary": "Google UK shares its latest Economic Impact Report and how to enable more people to unlock the benefits of AI-powered technologies.",
-      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/unlocking-britains-next-era-of-productivity-building-a-nation-of-ai-trailblazers/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-06-30T06:00:00+00:00",
+      "title": "Anthropicが教える「Fable 5活用術」 まず確認すべきは「自分が何を知らないか」（ITmedia NEWS） - Yahoo!ニュース",
+      "summary": "Anthropicが教える「Fable 5活用術」 まず確認すべきは「自分が何を知らないか」（ITmedia NEWS） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNkhkNFJ3OTBCYkJ4VV9WRGxsZzFlZXFoRFVQZnFTSk5oVEVTWmdBZ1Bfc0phb2NsMWktRFoxa2pIUUE2SjkyT1I5d1dxb1NId2lSR3AwMXhXSlVjeU9pclBZMlljeGxJSk1WSFpqNFNZV3NHeXpZaHcweHZNSlU?oc=5",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-07-07T06:15:37+00:00",
       "aiTags": [
-        "gemini"
+        "claude"
       ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "5f09b3919a81"
-    },
-    {
-      "type": "release",
-      "title": "Core dump epidemiology: fixing an 18-year-old bug",
-      "summary": "OpenAI engineers used large-scale core dump analysis to debug rare infrastructure crashes, uncovering both a hardware fault and a long-standing software bug.",
-      "url": "https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-30T00:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "en",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
         "score": 100,
@@ -591,20 +822,253 @@
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "4c4d91d3ce63"
+      "id": "1acb95c79993"
     },
     {
-      "type": "release",
-      "title": "Introducing GeneBench-Pro",
-      "summary": "Introducing GeneBench-Pro, a new benchmark testing AI performance in genomics, biology, and scientific research using complex, real-world datasets.",
-      "url": "https://openai.com/index/introducing-genebench-pro",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-30T00:00:00+00:00",
+      "type": "tips",
+      "title": "Anthropicが教える「Fable 5活用術」 まず確認すべきは「自分が何を知らないか」 - ITmedia",
+      "summary": "Anthropicが教える「Fable 5活用術」 まず確認すべきは「自分が何を知らないか」 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90bVdsU3JOd2VKWWxJcy14aGg0c0RzX2xaa2dZWmRncDR2dW1HbmstRS1CdzVJXzU0SHIyU2pvVDV2R2lYT0RSbG5faFZONlZOQ2h0b29OOHNGYXNiam9ISGtjN3pESGNmUWNCWQ?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-07T06:13:17+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "3d92238bf6a5"
+    },
+    {
+      "type": "news",
+      "title": "ChatGPTの回答を狙う「ステルスマーケティング」が横行…Reddit、AI取り締まりを強化へ - BigGo ファイナンス",
+      "summary": "ChatGPTの回答を狙う「ステルスマーケティング」が横行…Reddit、AI取り締まりを強化へ BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sNUlrTGtCTkFEelhXMXA1ck1NWUg2MlJ0RHZTSzk5M0NicDRpLTI4a1hQT2laNzZiUjVnMFNRUlNZeVFCYXFOdWRadVNRZEtJT2ZmOHNGeXJhY1NYb2VmdllQaDA2RGkzUmw2VnFkZWdLRTQ4?oc=5",
+      "source": "BigGo ファイナンス",
+      "publishedAt": "2026-07-07T05:25:00+00:00",
       "aiTags": [
         "openai"
       ],
-      "language": "en",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "0a91097768f8"
+    },
+    {
+      "type": "release",
+      "title": "プログラミング未経験の税理士が業務アプリを「半日」で開発──株式会社if「if AI Partner」、Claude Code活用で記帳の外部委託を内製化しつつある税理士事務所の事例を公開 - PR TIMES",
+      "summary": "プログラミング未経験の税理士が業務アプリを「半日」で開発──株式会社if「if AI Partner」、Claude Code活用で記帳の外部委託を内製化しつつある税理士事務所の事例を公開 PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55T2hwTE9tTW82NkdtNjk2VWVvbC1UWjBHVG1aSUItdzRDTlZrb3BUUFNZaXc5aXJmTjdzZktWRDVGN3JfRGVtbm9TOFJSZU5PTlFCNU1NWDlCXzk0WjZwcGJIekM0RURUU0E?oc=5",
+      "source": "PR TIMES",
+      "publishedAt": "2026-07-07T05:10:02+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "8c6c54643d2f"
+    },
+    {
+      "type": "news",
+      "title": "AIは“頭の中”で考えていた。Anthropic、Claudeの思考をのぞく新手法 - PC Watch",
+      "summary": "AIは“頭の中”で考えていた。Anthropic、Claudeの思考をのぞく新手法 PC Watch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YbTVYQmN2SlRFMHZtcXN5LWhGOXJFSWdLU2ZZd05yZ0taZ0xwcE4tUGRBVGFtRW1OS3hRX3ItcW1OZGUtaEJzaGJwRzFBWnlseF8tTjFkbWRscV9BTk1UM2dlUQ?oc=5",
+      "source": "PC Watch",
+      "publishedAt": "2026-07-07T03:34:47+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "56f03c3ff027"
+    },
+    {
+      "type": "news",
+      "title": "「Claude Fable 5」は何がすごいのか？ 実務で感じた“AIエージェント”の本質（リアルサウンド） - Yahoo!ニュース",
+      "summary": "「Claude Fable 5」は何がすごいのか？ 実務で感じた“AIエージェント”の本質（リアルサウンド） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SZFJ3VTBfQTgwWjNzS0IyWXZaZWZNWk5XUGcwanoyYmtjRzU5RWpxWTJGMy1QMlZQM3JjNnd3MkJXTTlTY0pOVllQUTU4NHZ3ZGFqcFZ0cjhlY2VtRWc5Z3Y1anNpVEY2TFM2UTRITnc1V3N4ZTlaZTBKbVcxN3c?oc=5",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-07-07T01:02:04+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "98f44477c534"
+    },
+    {
+      "type": "release",
+      "title": "Fable時代のAI活用法を、Anthropicの開発者が公開 - Zenn",
+      "summary": "Fable時代のAI活用法を、Anthropicの開発者が公開 Zenn",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCVHZwZW1hcTdpWXNsRHVOMDFZYWJuUFB2NElHZi1ncVhWUXpUbDNHaG1XNDBxd1BlQjFOZVdrTFE3Zm9GdTQ2cHR1Q090NmcybDBvb3otU0Y5eTF4aEFycDhCdF9DQQ?oc=5",
+      "source": "Zenn",
+      "publishedAt": "2026-07-07T01:00:08+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "a8345214fa36"
+    },
+    {
+      "type": "compare",
+      "title": "佃煮の日「クソダサポスター」ホントにAIに作れない？ GeminiとChatGPTに挑戦させてみた結果 - ITmedia",
+      "summary": "佃煮の日「クソダサポスター」ホントにAIに作れない？ GeminiとChatGPTに挑戦させてみた結果 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcWYwVDI5SVBsV082R3VrVkJ6RTBta290TG96Ymg1UENGSUdZcE1zdkJrbDlJSXl6YmVzSWRTY056N3htVko0ajcxNVN5QTJDQ2VScjM2RVhieDVwY2pLbDhSUzRCZUJaRVFHNA?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-07T01:00:00+00:00",
+      "aiTags": [
+        "openai",
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "64ea461cf2fc"
+    },
+    {
+      "type": "tips",
+      "title": "生成AIユーザー73.8%が検索に活用――ChatGPTが情報検索プラットフォーム4位に - korit.jp",
+      "summary": "生成AIユーザー73.8%が検索に活用――ChatGPTが情報検索プラットフォーム4位に korit.jp",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsMU1VaUNEZXlCRTE5Z3FaZjQ5TERMbFRndGtkbVhSMktjd29QYzZMbXg4T1l5eTJpMjVYeV9BandkTlNDSXBvdFRBUWhWVXp5eTIwc2J0UXdWUlZ3amttUkR6dUE3dWxuZGZSbDBPcVU5cVJ1ZXZiVTlEVE4?oc=5",
+      "source": "korit.jp",
+      "publishedAt": "2026-07-07T00:59:22+00:00",
+      "aiTags": [
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "72d66e998eb9"
+    },
+    {
+      "type": "compare",
+      "title": "Anthropic、AIの“内なる思考”が宿る「J-space」を発見──新手法「J-lens」で可視化、安全性監視に応用 - ITmedia",
+      "summary": "Anthropic、AIの“内なる思考”が宿る「J-space」を発見──新手法「J-lens」で可視化、安全性監視に応用 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kemk4dTUxdnlUek1ZZ2Z3NDhmRXQtSWdNc0gwYWExdWVfRDNvSGMxWkVLNEtVSVg4eXBOWk5ZMDc3ZU9zaUdSUEYybkozbWRkS3ZmTXNDSWNJSDZKSElHeGdwZUFMdkNNTnVwbA?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-07T00:48:03+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "90420cfadb33"
+    },
+    {
+      "type": "news",
+      "title": "【神効率】定期タスクも“先回り”…Claude Coworkで育てる「AI秘書」が優秀すぎる - ビジネス+IT",
+      "summary": "【神効率】定期タスクも“先回り”…Claude Coworkで育てる「AI秘書」が優秀すぎる ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBVms1dFg5QklIVkJWMVpMM0Z5Zzg2dXlTYU16dTBOODhqYWExbXh2b2pWYlhxcGNsQVYyR0F5XzNsNy1pRVZLX185RmotdVpHRVI0?oc=5",
+      "source": "ビジネス+IT",
+      "publishedAt": "2026-07-06T21:10:00+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "82d961d12afc"
+    },
+    {
+      "type": "tips",
+      "title": "AIコーディングの「ループ」4種類を完全入門 Anthropic公式が分かりやすく整理して解説 - ITmedia",
+      "summary": "AIコーディングの「ループ」4種類を完全入門 Anthropic公式が分かりやすく整理して解説 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzNF9SVzdOSTFNNnZraUlfTXlkUTgxanUzdS00SWFzajRSWl9EMnFzU2ozblhRZ2h4RnFQT3ZJWk4tekEtdGJCeTc1R3BWZTRFR3B3Wlg3ZnR2bzVVRHNiQjJ2R09UUVFJZ3JTUjE3SFM3dw?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-06T20:00:00+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "beginner",
       "credibility": {
         "score": 100,
@@ -612,41 +1076,22 @@
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "3c923494434c"
+      "id": "8b9dc14aebd8"
     },
     {
-      "type": "release",
-      "title": "Inside Genebench-Pro",
-      "summary": "",
-      "url": "https://openai.com/index/genebench-pro/case-studies",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-30T00:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "200e6c5f82a0"
-    },
-    {
-      "type": "release",
-      "title": "Ask an AI expert: What exactly is the full stack?",
-      "summary": "A Google expert explains what it means to take a full-stack approach to AI and why it’s been the foundation of our AI work for so long.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/full-stack-ai-explainer/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-06-29T16:00:00+00:00",
+      "type": "tips",
+      "title": "【Gemini】Gemを活用して、爆速でGoogleスライドと台本を自動生成する方法 #GoogleSlides - Qiita",
+      "summary": "【Gemini】Gemを活用して、爆速でGoogleスライドと台本を自動生成する方法 #GoogleSlides Qiita",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02bXp2V2JkNHJNRjc5QVctekFHd2YtRWlmYXB0MVFEWHI5Z1UyS1dfNmd0UnkwVWZtVjB3QmVQZjdWNGZSXzM1YlJURUkxVTVES2p5am9iQjd4VzQ2eWlfc3pXNkltSkE?oc=5",
+      "source": "Qiita",
+      "publishedAt": "2026-07-06T10:29:08+00:00",
       "aiTags": [
         "gemini"
       ],
-      "language": "en",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
         "score": 100,
@@ -654,7 +1099,1191 @@
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "d65fb3c703ae"
+      "id": "fb8cd77281a2"
+    },
+    {
+      "type": "tips",
+      "title": "中小EC実施企業が使うAIツールは「ChatGPT」が47％、「Gemini」が33%、「Copilot」が22%。導入・活用の課題は「業務が属人化している」「導入前の業務整理が必要」が約2割（ネットショップ担当者フォーラム） - Yahoo!ニュース",
+      "summary": "中小EC実施企業が使うAIツールは「ChatGPT」が47％、「Gemini」が33%、「Copilot」が22%。導入・活用の課題は「業務が属人化している」「導入前の業務整理が必要」が約2割（ネットショップ担当者フォーラム） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JejJBd2oxQmZJTWpLbGNBRFJJaU1Yck16aVNfeWE3UzBZb2o0UzY2WlotTFhwTlE5NmpsT3YxMkhZZTZqb2JVSk9pZnFQN25wNmtkSHpJQy02c1VnbmpfTloySGE0R3Vldk5ZV1NkQlJQOUk0eWtVTnVkRnotNHM?oc=5",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-07-06T08:31:39+00:00",
+      "aiTags": [
+        "openai",
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "35aacd822ade"
+    },
+    {
+      "type": "tips",
+      "title": "中小EC実施企業が使うAIツールは「ChatGPT」が47％、「Gemini」が33%、「Copilot」が22%。導入・活用の課題は「業務が属人化している」「導入前の業務整理が必要」が約2割 (ネットショップ担当者フォーラム) - Yahoo!ニュース",
+      "summary": "中小EC実施企業が使うAIツールは「ChatGPT」が47％、「Gemini」が33%、「Copilot」が22%。導入・活用の課題は「業務が属人化している」「導入前の業務整理が必要」が約2割 (ネットショップ担当者フォーラム) Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOakJaU2pZcVhDcjhGTlM2WjlsbnB4VHB5V0FmMlBNejV0SXVZR2JTYlA2OGtVVjZsdFd1Y0JGS1ZBNlJtRXkzRTkzMmhDYnBER0dFVllLRXN0OGlCTDNaVXdfMUVaNS1wbE5HdTNyclo1NnVIN3BBRW9BNDUzUVBuSXRoRm14N2V3V1N6M0lR?oc=5",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-07-06T08:31:39+00:00",
+      "aiTags": [
+        "openai",
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "634ae46df275"
+    },
+    {
+      "type": "release",
+      "title": "提供が再開された「Claude Fable 5」の使いこなし術を解説した書籍が無料公開 - 窓の杜",
+      "summary": "提供が再開された「Claude Fable 5」の使いこなし術を解説した書籍が無料公開 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nY0VVZHBwa2FKd0hlSGQ1WW1TNHRmcWdvNndCYTFTSTIyWTBsa0E3VFF3cnMyNmJ3SmM0WXg0NDJhSjI5LUpETXNpN1plU0ZoUWxodWVXT2tlUTBsV0tlTXduQUZnaTJxbVNtWnM5b3o2RFppM1E?oc=5",
+      "source": "窓の杜",
+      "publishedAt": "2026-07-06T08:27:00+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "5435149283f1"
+    },
+    {
+      "type": "news",
+      "title": "「ChatGPTで不正プログラム自作」 バンダイチャンネル4万6800人を勝手に退会させた疑い、15歳を再逮捕 報道 - ITmedia",
+      "summary": "「ChatGPTで不正プログラム自作」 バンダイチャンネル4万6800人を勝手に退会させた疑い、15歳を再逮捕 報道 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iNnFSTEVpd2RNZnRTRWZ1dHVHaTdwRFh1QXEtTDZZZlVmQndNYlNDNk5BaVlHOF9kVGQyZVl5OWhhc0RGa2Z6T0dSZWoxdXA0N01SZ2VhbjNfN0ozZUp0eTBIc1IwMTgtQm14bA?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-06T03:18:00+00:00",
+      "aiTags": [
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "6db1fa098b01"
+    },
+    {
+      "type": "tips",
+      "title": "【7/14(火)無料セミナー】作れる組織になる。エンジニア不要のAI内製化 〜 Claude Codeで実現する、経営視点のAI活用戦略 〜 - PR TIMES",
+      "summary": "【7/14(火)無料セミナー】作れる組織になる。エンジニア不要のAI内製化 〜 Claude Codeで実現する、経営視点のAI活用戦略 〜 PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wczVXdHYxZ09nbUN5cHJQTF9ib3lGRTRkUVFrZWNWZF9ESUdZTjNBVktJV0VQOU5TeXp3dFJQU2UzWDZ1eGE1aUlrbFdXRmFFLWlJSzREdWRYZ050VTh4bWN0NkJsZ1otbVE?oc=5",
+      "source": "PR TIMES",
+      "publishedAt": "2026-07-06T03:00:02+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "7286038e3857"
+    },
+    {
+      "type": "release",
+      "title": "提供再開で話題の最上位AI「Claude Fable 5」の使いこなしを、全30ページで図解。Renewer、『Claude Fable 5 プロンプトエンジニアリングガイド』を無料公開 - PR TIMES",
+      "summary": "提供再開で話題の最上位AI「Claude Fable 5」の使いこなしを、全30ページで図解。Renewer、『Claude Fable 5 プロンプトエンジニアリングガイド』を無料公開 PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wUnB0NHdUOTR5N2VFVmJnbmRtMzB5bVpfM3RyYnJGbl91ZFl2bDRsa242RkEwUjlObjU3Zzg5NDZoNzNxa2lGd2FmUVpwQmFVb1ZrRnl0Yk9fdzZQVXRBSDdHVFVfbkl2SUE?oc=5",
+      "source": "PR TIMES",
+      "publishedAt": "2026-07-06T01:00:02+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "c10167a81fcf"
+    },
+    {
+      "type": "news",
+      "title": "Squareが「ChatGPT」「Claude」と連携、AI経由での店舗発見と直接注文を実現 - ネットショップ担当者フォーラム",
+      "summary": "Squareが「ChatGPT」「Claude」と連携、AI経由での店舗発見と直接注文を実現 ネットショップ担当者フォーラム",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2QV90SnVvck84UUl0eW10bHNabW8yRXBWekJuOVp3T0ZheEFHYWdQTVNiNmFlTU53MVk2LXA5UU5RX3NYempyUVVxeGU5a3NvZjFNTFFoakpnMnRp?oc=5",
+      "source": "ネットショップ担当者フォーラム",
+      "publishedAt": "2026-07-06T00:30:00+00:00",
+      "aiTags": [
+        "claude",
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "f76231ef8dc0"
+    },
+    {
+      "type": "tips",
+      "title": "中小EC実施企業が使うAIツールは「ChatGPT」が47％、「Gemini」が33%、「Copilot」が22%。導入・活用の課題は「業務が属人化している」「導入前の業務整理が必要」が約2割 - ネットショップ担当者フォーラム",
+      "summary": "中小EC実施企業が使うAIツールは「ChatGPT」が47％、「Gemini」が33%、「Copilot」が22%。導入・活用の課題は「業務が属人化している」「導入前の業務整理が必要」が約2割 ネットショップ担当者フォーラム",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0weDAzQXRhYXhYeXZRM3VtQURCbVVSb2stcVhiNzJjYTUySUpCT1IyZEhQb2xnakc3d29wOEphVWg0VExJaWFqTXQ5UHQtTWhpbWRSWU1RVHhxSHdn?oc=5",
+      "source": "ネットショップ担当者フォーラム",
+      "publishedAt": "2026-07-06T00:30:00+00:00",
+      "aiTags": [
+        "openai",
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "5911314a9010"
+    },
+    {
+      "type": "news",
+      "title": "複数リポジトリを単一のdev containerで開発する Claude Code 環境を構築する - Zenn",
+      "summary": "複数リポジトリを単一のdev containerで開発する Claude Code 環境を構築する Zenn",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvQjhtZlVoTlFLSUlOYzI1ZkM3UTVjNGtwOWVlUGFFT2hsZEVIbmxaTVUtSjVmWmwtQ2dTVmd3bHZ1TmFibG9GMWplM1dxXzl6Vjh2NURGRFpmQlBXajk4MTFUV3I?oc=5",
+      "source": "Zenn",
+      "publishedAt": "2026-07-06T00:00:08+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "be12c9004bbb"
+    },
+    {
+      "type": "compare",
+      "title": "メインはGemini、サブはChatGPT＆Claude AI“最強”の使い分け - 日経クロストレンド",
+      "summary": "メインはGemini、サブはChatGPT＆Claude AI“最強”の使い分け 日経クロストレンド",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83Q1hPejI4aGdNeVk4UHE2TDNlT2NJMHdUdDBZb3hFVGVVS2RIWks0Rk1tRFNSaFVKODBjSDVXemNZaDJEVVZzaFBjTDFuUk5ORWpFRVpYR0pSQ05CMjUtajhjMlEyUQ?oc=5",
+      "source": "日経クロストレンド",
+      "publishedAt": "2026-07-05T15:00:00+00:00",
+      "aiTags": [
+        "claude",
+        "openai",
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "f10bf8732a1a"
+    },
+    {
+      "type": "tips",
+      "title": "日立とAnthropicが協業、Claude活用でシステム開発やインフラ運用を高度化し社会のAXを牽引 - ProductZine",
+      "summary": "日立とAnthropicが協業、Claude活用でシステム開発やインフラ運用を高度化し社会のAXを牽引 ProductZine",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oUzBxdnNKTzcwY2Q0UjgxTHNDWkFqam9pM0hYYVVfS2E1QV9xM3MwTGxiM1RITlRCR1RzQnU0dW9wcmZoNERhckM1WlhKMkFYbkpEVQ?oc=5",
+      "source": "ProductZine",
+      "publishedAt": "2026-07-05T14:52:05+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "e40f71352a40"
+    },
+    {
+      "type": "news",
+      "title": "llama.cpp + Gemmaを使ってローカルLLM APIサーバーを構築する #Mac - Qiita",
+      "summary": "llama.cpp + Gemmaを使ってローカルLLM APIサーバーを構築する #Mac Qiita",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCdllCYXVxbHUxbTNiXy0zSjRDaURsOFFXSjE3Rl9tRWRsdjBqZTgzaWdaUGJDSG1aTFhyUTI1LUdBY09VdGg2S21BclBkcmpjVnk2MVBvWnlBbmw1RldldG9saW50cnpvZGFYNQ?oc=5",
+      "source": "Qiita",
+      "publishedAt": "2026-07-05T12:47:53+00:00",
+      "aiTags": [
+        "llama"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "1b00f2f4c4a4"
+    },
+    {
+      "type": "news",
+      "title": "東大松尾研やAnthropicなど、AIが雇用や経済に与える影響を可視化する国内初の観測基盤を構築へ - ProductZine",
+      "summary": "東大松尾研やAnthropicなど、AIが雇用や経済に与える影響を可視化する国内初の観測基盤を構築へ ProductZine",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RQld6bU5ncEstdXBLNF8tWlEzMC1YMUhGODZvVHpDTFBNaVd4c2t0X203cEFzU2R6MThrbFhMRlpWbGN3alFGeERJYnBHd0k5cDBRVw?oc=5",
+      "source": "ProductZine",
+      "publishedAt": "2026-07-05T12:41:55+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "ae9ffd8ef90d"
+    },
+    {
+      "type": "news",
+      "title": "ChatGPTに「友達との距離の測り方」を聞いたら…… まさかの“テキトーすぎる”回答に「何の参考にもならんくて草」「高田純次がいいそう」（1/3） | AI ねとらぼ - ねとらぼ",
+      "summary": "ChatGPTに「友達との距離の測り方」を聞いたら…… まさかの“テキトーすぎる”回答に「何の参考にもならんくて草」「高田純次がいいそう」（1/3） | AI ねとらぼ ねとらぼ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yZ1EzS0xtbjBPS0NKams2X1V4bUxNVVJVbmV4b2lQVzF0dDVvbDJRaTlTVmt6RUlIQVItVFZmQVE2dFNlYTZrY2lZR1dseDJPdTVGcmdlTnN2UkU4THfSAWNBVV95cUxQQmhjemQ5YzhTSzhSc2REV0pTd0pYS1NKZEpBRGIyVGNjUnNGVmlhZlRYbEZxN0lSMlBQUk5RUWtLR1RnNERjbHJhb3cxSjBtNFF5OV9ScUtWMTg5QTZsOEpScnM?oc=5",
+      "source": "ねとらぼ",
+      "publishedAt": "2026-07-05T02:45:00+00:00",
+      "aiTags": [
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "036547bc7ef2"
+    },
+    {
+      "type": "news",
+      "title": "米商務省の輸出規制解除を受け、Anthropicの「Claude Fable 5」が復活／Googleが画像生成AI「Nano Banana 2 Lite」を発表：週末の「気になるニュース」一気読み！（1/3 ページ） - ITmedia PC USER - ITmedia",
+      "summary": "米商務省の輸出規制解除を受け、Anthropicの「Claude Fable 5」が復活／Googleが画像生成AI「Nano Banana 2 Lite」を発表：週末の「気になるニュース」一気読み！（1/3 ページ） - ITmedia PC USER ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzT3BMOUdDTFMzSHlsYlVhVGplWEo0eHM4RjA4aFdPZDJDMVlpNEtaMWd3MmZkenBJMUFKQmlobHczVWVYYmgxdXh2Wm1vX1dIWmJKRGduVE5SWF9abjBFTkg5MkRvTkltaVdXVkVTQdIBaEFVX3lxTFA0WXFtT1FuaTBfUTJQbG1aOFhNVDZ4OGRUVXVwYXBBaGt2VXR3bEJhTm1rVkQxRHluWG9fR1FtSlFseW1hQ2FxVjhFamVZUmRKREhBLXozZ0UxQ2ZMd0tBRnlZYjR3VDIy?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-04T21:00:00+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "5638befe6d1d"
+    },
+    {
+      "type": "tips",
+      "title": "Gemini活用で伝わるプレゼンが実現 AI時代に必要な人間のチカラを学ぶ - Koubo",
+      "summary": "Gemini活用で伝わるプレゼンが実現 AI時代に必要な人間のチカラを学ぶ Koubo",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBCbGNuSllSb1lEckFWSHcyNnlQR2x0QW9XdFB4Zm5kV2liTl9iVTdFaWZPTkdZVmJzeHJCdVFyNDBzYXE0?oc=5",
+      "source": "Koubo",
+      "publishedAt": "2026-07-03T18:17:35+00:00",
+      "aiTags": [
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "ece0106abcca"
+    },
+    {
+      "type": "news",
+      "title": "DeepSeek、ピーク時のAPI料金を2倍に値上げへ ゴールドマン・サックス「中国AI大規模モデル価格競争は終盤」 - BigGo ファイナンス",
+      "summary": "DeepSeek、ピーク時のAPI料金を2倍に値上げへ ゴールドマン・サックス「中国AI大規模モデル価格競争は終盤」 BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUMG9hbzFjb1BHQUFQMVRTZDdoSzIxem1zTTB1TmNwVWdoYVdNdEFJMi1ENkpGTm15aVE0cU1SVWhUUlhHUXI1M0RsRnE5eVhTZjI1NTdzRVVuWGJYSzJyZG56TlFJWFNLSzlCNmlISHVYTy1i?oc=5",
+      "source": "BigGo ファイナンス",
+      "publishedAt": "2026-07-03T15:25:00+00:00",
+      "aiTags": [
+        "deepseek"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "99838872352d"
+    },
+    {
+      "type": "news",
+      "title": "できるGoogleスプレッドシート＆ドキュメント＆スライド Gemini対応 - インプレスブックス",
+      "summary": "できるGoogleスプレッドシート＆ドキュメント＆スライド Gemini対応 インプレスブックス",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mSDhINUVVeHBpZi1VYTN2Z1M2UHR4cUNsa1Rna1FxVHlDLUQxa2ZWeDFVRkpPaWxkbE9pMGgzUE9RV3BvVkJEM2oyMm11a2VkbTFodTVB?oc=5",
+      "source": "インプレスブックス",
+      "publishedAt": "2026-07-03T09:40:35+00:00",
+      "aiTags": [
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "beaa67c029f4"
+    },
+    {
+      "type": "news",
+      "title": "iPhone/iPad用ローカルLLMエージェントアプリ「LocaNeco」 Gemma 4をはじめ、Qwen、Llamaなど軽量AIモデルを選択可能 - 株式会社インプレス",
+      "summary": "iPhone/iPad用ローカルLLMエージェントアプリ「LocaNeco」 Gemma 4をはじめ、Qwen、Llamaなど軽量AIモデルを選択可能 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjdjF4NWx1OG9YeTZ3eTBKVVhtZU1xenZ2cFp6SUZjbllXdDJKd2RHcUJYdXpJQnNtWjRYNm8tTWY0Q3ZVMzFhRzMyUzM1R1dtWVZacjV6Y3pLTmgtUzd5bkdROA?oc=5",
+      "source": "株式会社インプレス",
+      "publishedAt": "2026-07-03T05:29:41+00:00",
+      "aiTags": [
+        "llama"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "8ab077826417"
+    },
+    {
+      "type": "news",
+      "title": "【現役学生がつづるAIとの生活】 Geminiに「自分専用」の観光ガイドを作ってもらった話 - 窓の杜",
+      "summary": "【現役学生がつづるAIとの生活】 Geminiに「自分専用」の観光ガイドを作ってもらった話 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0eDUyLTdrZlFWYnpaVmhMYUduUG81c2MyYkhrWmwxbWJJQ2hFaEI5NkViYzNqYTFNblJ6MndkQ3IwQWxpaDBoeGNKMjQtc0hCbjYzMlVMN1AwYlh4SDRfUGlxcHFOMUdMUXEwWDFCLXBzbWwwWVdReUNMWWFWQQ?oc=5",
+      "source": "窓の杜",
+      "publishedAt": "2026-07-03T04:05:00+00:00",
+      "aiTags": [
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "939b400c7ac3"
+    },
+    {
+      "type": "release",
+      "title": "仏Mistral AI、最新LLM「Mistral Large 2」を公開 コード生成で米Meta「Llama 3.1」と同程度の性能（画像）（1/3枚目） - ITmedia",
+      "summary": "仏Mistral AI、最新LLM「Mistral Large 2」を公開 コード生成で米Meta「Llama 3.1」と同程度の性能（画像）（1/3枚目） ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YakRjYTBlNUxqRzdweEdZdE5fZVJoSUVDem5kaUV3M1YtVDNBTnU0N3ZGaWh3d3JnQWtZTV9VTkh1YWd5b0w0dVowczAwUHpqd0FBTjdvQ2c5U3d3a2M2N01BcnV0S1IwT091b0ZmUEh1RHduYngtY2gxWQ?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-03T03:14:23+00:00",
+      "aiTags": [
+        "llama",
+        "mistral"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "039e0179dd6d"
+    },
+    {
+      "type": "tips",
+      "title": "「Claude」を活用した開発とセキュリティのセミナーを開催 - ZDNET Japan",
+      "summary": "「Claude」を活用した開発とセキュリティのセミナーを開催 ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOYW9xQzRWZElzTU9WbFIzZHpLa0VsQ08tQVhPZ2dSUW9rWGJuaWVWYUFZTHQwYXlwSEl5Xy0taC1hVF9TQXlsTGhocEVFOER2SmJz?oc=5",
+      "source": "ZDNET Japan",
+      "publishedAt": "2026-07-03T03:10:00+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "d22662cfe8c1"
+    },
+    {
+      "type": "news",
+      "title": "Meta、「Claude Codeと組織改編で爆速開発」のはずが「想定より加速せず」 ザッカーバーグ氏、社内集会で発言 - ITmedia",
+      "summary": "Meta、「Claude Codeと組織改編で爆速開発」のはずが「想定より加速せず」 ザッカーバーグ氏、社内集会で発言 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxQmt4Tmd1RHJqb0ozYlRvX0hIa215cXB2R2thMVQtVmxDU3plZGRiRk5UN3hDZllrWXhNc2xDa1RubVU5YjEwUjFfMWFqaUV5NEFvdG05dGxYcmM2ekZ6WHVzekNBTXpJcUpVTQ?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-03T02:01:17+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "115adfcda7f0"
+    },
+    {
+      "type": "tips",
+      "title": "AI時代にこそ必要な人間のチカラ 生成AI「Gemini」を活用した「伝わるプレゼン」を学ぶ - PR TIMES",
+      "summary": "AI時代にこそ必要な人間のチカラ 生成AI「Gemini」を活用した「伝わるプレゼン」を学ぶ PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56RU83dDc0cVRFa2tpQ1BoeENCTVAxUFYta1otQ2pIdXV6SWpRSXNkZVp5T3oxY2h3UkFPS2pkWXFqZWhQY2RTVVNXZGZfWnJZTjdtVU96ZEJxSkFkYU1DaFM0dmR4TmpBMUE?oc=5",
+      "source": "PR TIMES",
+      "publishedAt": "2026-07-03T01:00:02+00:00",
+      "aiTags": [
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "4ec6bfc4e7d5"
+    },
+    {
+      "type": "news",
+      "title": "【保存版】帰ってきたClaude Fable 5を使い倒せ、「重い仕事」が続々時短…神ワザ10選 連載：きょうから使える生成AI仕事術 - ビジネス+IT",
+      "summary": "【保存版】帰ってきたClaude Fable 5を使い倒せ、「重い仕事」が続々時短…神ワザ10選 連載：きょうから使える生成AI仕事術 ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4VGRBTF9Sc0hkNGw1NUNCQnhDSko5TDc5MGJiSU1iNF93REd1Rm9WYi1HWG1KYWRiYUJaZTN4SDJuV3BpODZLMzhLT2FBVnF0cm9Z?oc=5",
+      "source": "ビジネス+IT",
+      "publishedAt": "2026-07-02T22:10:00+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "d51f365c2440"
+    },
+    {
+      "type": "compare",
+      "title": "「Claude」で町工場が一変 30万円でシステム自作 - 日経ビジネス電子版",
+      "summary": "「Claude」で町工場が一変 30万円でシステム自作 日経ビジネス電子版",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tMzlpd20tQkQ5Q0p3cGswVXNtcnNxLXVLTF94SGd5Z24wdnJBbGJXaEVsdUlfbEpEMnZ3VHpBME92UTJNQ1VLcGk1UEF2dU1YVHcxdWRvNmdXbVFaSnZ0RkN5ZXY?oc=5",
+      "source": "日経ビジネス電子版",
+      "publishedAt": "2026-07-02T15:00:00+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "1b0d3eb85bda"
+    },
+    {
+      "type": "tips",
+      "title": "【生成AI初心者向け】ChatGPTやGeminiをもっと便利に使おう！7/24（金）無料セミナー「生成AIの基本とプロンプト入門」を開催!! - PR TIMES",
+      "summary": "【生成AI初心者向け】ChatGPTやGeminiをもっと便利に使おう！7/24（金）無料セミナー「生成AIの基本とプロンプト入門」を開催!! PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yZkpkM2g3UEZIb2I3di0xQmlCMGZvYnNqZThkOTJVNGxnT0E2Nm9EMHIwOXRaamdOZ3pKY2ZWTGptbVlpdGNBQlhTeDBBeXByUFZZS1g0YzliMTJaQmliT29wQTRoZVNaZnc?oc=5",
+      "source": "PR TIMES",
+      "publishedAt": "2026-07-02T09:00:02+00:00",
+      "aiTags": [
+        "openai",
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "beginner",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "6d81ca275cb6"
+    },
+    {
+      "type": "release",
+      "title": "Anthropicの新モデル「Claude Sonnet 5」とは？料金や使い方、試した事例を徹底解説！ - SHIFT AI",
+      "summary": "Anthropicの新モデル「Claude Sonnet 5」とは？料金や使い方、試した事例を徹底解説！ SHIFT AI",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1jcE9qbXl5WTZUQW44di1oczhmZDJRbWdxNEowQk80T0UwQU05MGhweV85eVEydHJFeE4wUHlXdjBSaDBMX3c0ODZR?oc=5",
+      "source": "SHIFT AI",
+      "publishedAt": "2026-07-02T07:41:03+00:00",
+      "aiTags": [
+        "claude"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "advanced",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "a54c25c14812"
+    },
+    {
+      "type": "tips",
+      "title": "次世代自律型AIエージェント「Manus」完全ガイド：特徴から活用事例、学習リソースまで徹底解説 #LLM - Qiita",
+      "summary": "次世代自律型AIエージェント「Manus」完全ガイド：特徴から活用事例、学習リソースまで徹底解説 #LLM Qiita",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JWE13bTRXSGplSGFmX0o4UEhfMG12emkyTy01LU5HemhhRGdCeC1WV2psVDN2anpBa2kyaS1EbVJWQmJ3bTRGbHRVX1VTNm9WMWFDRDQ2d2xKY293UUVSdHBqVUdvZw?oc=5",
+      "source": "Qiita",
+      "publishedAt": "2026-07-02T07:10:44+00:00",
+      "aiTags": [
+        "manus"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "advanced",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "eeb269149b00"
+    },
+    {
+      "type": "tips",
+      "title": "ChatGPTの学習モードとは？実際の活用例から注意点まで徹底解説 - AIsmiley",
+      "summary": "ChatGPTの学習モードとは？実際の活用例から注意点まで徹底解説 AIsmiley",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiQ3M1TE1DUTFzY2otMHBCd1lMazJEd1FVY292aDFneHlJcERfSmY1RGVrTDh2aUhfM29FTDNubWJVRU5jem4xV2d0Y3Mycnd4QXBJcllPWVAzWEtXV3hJ?oc=5",
+      "source": "AIsmiley",
+      "publishedAt": "2026-07-02T07:00:00+00:00",
+      "aiTags": [
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "advanced",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "78f8582315f8"
+    },
+    {
+      "type": "release",
+      "title": "Gemini Sparkがアップデート、macOS向けアプリやアプリとの連携強化など - PC Watch",
+      "summary": "Gemini Sparkがアップデート、macOS向けアプリやアプリとの連携強化など PC Watch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hbldHUTJtaEs0Tl9KRzF1dzNQWGVxZENlZkRoa3BVM2ZHU1dsQkNoNE8tWUZOT2JOMDZHaERFRHlmVlMxNjh4cFpKbnlxZ0pUNUVQS0xOa201ZTQ3RGRWc1BCVQ?oc=5",
+      "source": "PC Watch",
+      "publishedAt": "2026-07-02T02:31:37+00:00",
+      "aiTags": [
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "8a191061e786"
+    },
+    {
+      "type": "release",
+      "title": "Gemini Sparkがアップデート、macOS向けアプリやアプリとの連携強化など - PC Watch",
+      "summary": "Gemini Sparkがアップデート、macOS向けアプリやアプリとの連携強化など PC Watch",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PVGpHTU1mQ2FkUjV1RGQtN0I0SmlPY1laTXFoTTViTUx6QnUtVXNFdm5oZ0pna3llNGFvZHB2UUUyc2pfZkxhN0lZNk5xamF5R2NqSEM0dkhwZlJTcWc0enYxSjVlRWlOeWNMcA?oc=5",
+      "source": "PC Watch",
+      "publishedAt": "2026-07-02T02:31:37+00:00",
+      "aiTags": [
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "de0cbd025bef"
+    },
+    {
+      "type": "release",
+      "title": "xAIが「人間の声をクローンしたAIコールセンター」をノーコードで作成できる「Voice Agent Builder」をリリース - GIGAZINE",
+      "summary": "xAIが「人間の声をクローンしたAIコールセンター」をノーコードで作成できる「Voice Agent Builder」をリリース GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuanBMOG5zZkh0MktXSW9Vc1dqOXRSYzhkcHBoWDFselhrN0s3eTB6UVlQQjN5TVhDWElOWE1PY3JadEtaTDctMnV2LVJqRjF1UGpkV1hkdTBWcFotLXVOdWVNR0p1UHNScmgw?oc=5",
+      "source": "GIGAZINE",
+      "publishedAt": "2026-07-02T01:46:00+00:00",
+      "aiTags": [
+        "grok"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "cdb98fab9c86"
+    },
+    {
+      "type": "compare",
+      "title": "Googleの「Gemini Spark」がmacOSに対応──Canvaなど外部アプリとの連携も - ITmedia",
+      "summary": "Googleの「Gemini Spark」がmacOSに対応──Canvaなど外部アプリとの連携も ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IVWZhdTkxc1hkVXdnZEY5TTBwTFVuUWgzQ3Z1amg5cnE0X2FXTFU2NENZb2ZSZlVwdXAtQklWSURNWWpmT2cxa2RVSHMzMktFVlZKV2cyREw5b2hPNVFYdW90dzJUbmlIRUVnbg?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-02T00:13:00+00:00",
+      "aiTags": [
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "59e6d11e4587"
+    },
+    {
+      "type": "news",
+      "title": "ChatGPT発のコーディングエージェント「Codex」とは ～Claude Codeとの使い心地の違いから紐解く - 窓の杜",
+      "summary": "ChatGPT発のコーディングエージェント「Codex」とは ～Claude Codeとの使い心地の違いから紐解く 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iSUM0VEZXLVJCMkJ1N3ZPcmRtR0xzN0llSHJYWjlsbE9qVWI0NV9OZDdWcnhhQlp0VDVNb0M4Qkh3TmVCZm96Si1wVzl4a1cwTDRVRUpPWXBkUXNVQk1ncFdMakZtR3RGUnlqeVFrd0pkU2M?oc=5",
+      "source": "窓の杜",
+      "publishedAt": "2026-07-02T00:00:00+00:00",
+      "aiTags": [
+        "claude",
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "dd4f5a1b0511"
+    },
+    {
+      "type": "release",
+      "title": "Mythos Previewに近い性能を3分の1のトークンで実現 OpenAIが新モデル「GPT-5.6」公開 - ITmedia",
+      "summary": "Mythos Previewに近い性能を3分の1のトークンで実現 OpenAIが新モデル「GPT-5.6」公開 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05VjhpeVB4M25vTmI2VGtDS1JWYUtVZkR2MTJFU1hsWjQtXzdsdnVFRDJHSlFJWHZhcGp6R0tHaElMTUpVajlRNVR0bDZsbl9Kbl9lQ0oxRDRwaUt2dXF4Mk9tNUJVRUJOd0xCTmhyZEh0VkRQ?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-01T22:00:00+00:00",
+      "aiTags": [
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "153ece89a85b"
+    },
+    {
+      "type": "news",
+      "title": "OpenAIの危機？AIは汎用フロンティアモデル同士の競争から中国製オープンソースモデルとROIを競う時代へ：欧米テック企業が中国製オープンソースAIを選ぶ兆し：経営者が読むNVIDIAのフィジカルAI / ADAS業界日報 by 今泉大輔 - オルタナティブ・ブログ",
+      "summary": "OpenAIの危機？AIは汎用フロンティアモデル同士の競争から中国製オープンソースモデルとROIを競う時代へ：欧米テック企業が中国製オープンソースAIを選ぶ兆し：経営者が読むNVIDIAのフィジカルAI / ADAS業界日報 by 今泉大輔 オルタナティブ・ブログ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80TEhfQU81VWpDRFdCU1NiMXotbUt5N3R3ZEhfanBuRnpjNmpHRU1mdlFDeU5sSU5NWWlrakMyd28xcldOR2x4ekV5Y3dEU0o3N3R5b1JHLWFGN1BkV0VGR2ZrbGVUZw?oc=5",
+      "source": "オルタナティブ・ブログ",
+      "publishedAt": "2026-07-01T20:44:40+00:00",
+      "aiTags": [
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "9a6eba1d8468"
+    },
+    {
+      "type": "news",
+      "title": "Microsoftが用意した4つの「頭脳」、OpenAIとの独占解消で戦略再構築 - 日経クロステック",
+      "summary": "Microsoftが用意した4つの「頭脳」、OpenAIとの独占解消で戦略再構築 日経クロステック",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Cbk02S1ZuWHlGMTFNXzk1RFJCSGZkOXFFVFNjamgwUEtqRklWa0ZyQmZiNTl3X2loaFVUSVhDc3ZFZWZuZVB2Z0gwaWd3RVJnU3AyenVpa3dsNmpoOGFiZjJVanUyTFZpOXU5TA?oc=5",
+      "source": "日経クロステック",
+      "publishedAt": "2026-07-01T20:00:00+00:00",
+      "aiTags": [
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "fe61c53a593f"
+    },
+    {
+      "type": "news",
+      "title": "Meta「Llama」も該当？ 名ばかりの「オープンソースAI」がはらむリスク：「オープンなAIモデル」とは何か【前編】 - ITmedia",
+      "summary": "Meta「Llama」も該当？ 名ばかりの「オープンソースAI」がはらむリスク：「オープンなAIモデル」とは何か【前編】 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nckN6Rl9vbnFqd2hrbnBBcjYzeU5yYkJTUXpnV3pfaW5QMVQ1NkljYXhZblVIWm85VF9LM2hQT1RjNThHY2phdFFBcGxqaHkwVThucEloVTdiajVRVXU1N01zSEJ4dERBWV9tdQ?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-07-01T20:00:00+00:00",
+      "aiTags": [
+        "llama"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "784143c501ef"
+    },
+    {
+      "type": "news",
+      "title": "AIエージェント「Gemini Spark」がmacOSに 連携アプリも拡大 - Impress Watch",
+      "summary": "AIエージェント「Gemini Spark」がmacOSに 連携アプリも拡大 Impress Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6QkhnUUNObGdnbFMteHFES0xHcXZ3bG9malhxSHdNVXBSRml5WFRMaDRrVFd1Tnoxb2RuN210T2VnTjRaYnh3NkpvdjhLVUY0d0gzajlUaFlXdjR1dFNmYUhCb2E?oc=5",
+      "source": "Impress Watch",
+      "publishedAt": "2026-07-01T09:41:01+00:00",
+      "aiTags": [
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "ad5f140a4565"
+    },
+    {
+      "type": "release",
+      "title": "Mistralが自動定理証明向けAI「Leanstral 1.5」リリース、Lean 4の証明作業を支援 - GIGAZINE",
+      "summary": "Mistralが自動定理証明向けAI「Leanstral 1.5」リリース、Lean 4の証明作業を支援 GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UR3lfTERxVlZ2ZktwYW5aWDl1YTBvV1NDYldBMjBUYWhkcFpMSWZQaEhRakN6Y2VQTGtUX2RFYkN4b0dNelZpZ0NScjlialpWUVNfLV9vbUJQYTNlZldUWWd4dHJnTDBT?oc=5",
+      "source": "GIGAZINE",
+      "publishedAt": "2026-07-01T07:05:00+00:00",
+      "aiTags": [
+        "mistral"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "93384a6c32b6"
+    },
+    {
+      "type": "compare",
+      "title": "Googleがより高速で安価な画像生成モデル「Nano Banana 2 Lite」と動画生成モデル「Gemini Omni Flash」を発表 - GIGAZINE",
+      "summary": "Googleがより高速で安価な画像生成モデル「Nano Banana 2 Lite」と動画生成モデル「Gemini Omni Flash」を発表 GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZlJ0OVMwb2pyZjFDcHR6c1ZLX1dKY20zVDR6VlptWmp4Y1hPbnZrS3lZSjNPZzRWa01QRVVNZ05VSW9zVWNIc0xfeFhQLUtWMkxXMFlrUDFlX0Q5VVpfUkdfcTNfbUQ4LWxmaENYWTVGY1lVc0JtUkFmNmgtV1FudVhhREtnZw?oc=5",
+      "source": "GIGAZINE",
+      "publishedAt": "2026-07-01T02:45:00+00:00",
+      "aiTags": [
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "1ffc31eeffcc"
+    },
+    {
+      "type": "tips",
+      "title": "Mistral Connectors入門 — MCPでGitHub・GmailをAIエージェントに接続する - Zenn",
+      "summary": "Mistral Connectors入門 — MCPでGitHub・GmailをAIエージェントに接続する Zenn",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcFhTOFJZRS1nYmp0VVFYaC1NRl83VXlUZ29tczNvd1lsdExxYTdnWXlqQkVaYnNOVy00NW9BRHZrQzROQ05MNUFSRktXR2xSbXRyWG5oRHM2M3R2MGlzYjVrLVVxRW1vaGxUSXdYdzdEdDU4OWp1aTFpMGIzS3BHU1ZrVEY4QQ?oc=5",
+      "source": "Zenn",
+      "publishedAt": "2026-06-30T23:29:59+00:00",
+      "aiTags": [
+        "mistral"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "beginner",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "3c386610c1cb"
+    },
+    {
+      "type": "news",
+      "title": "AIで“ゲームキャラの出産二次創作”を何千回と生成する人も……ChatGPTの会話57万件から見えたヘビーな利用実態 - ITmedia",
+      "summary": "AIで“ゲームキャラの出産二次創作”を何千回と生成する人も……ChatGPTの会話57万件から見えたヘビーな利用実態 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RejNTdjJtTWZCYzd4QjhncnZ3cHJTa2tzUHlGQWxGTlNNcm1Hd0djTUhUY1ZnYVRvbTFWbm11Unowcmdsa3pPa0VYUzNwZFZjTmUtb3lwSmVkbzRWVE1RUElzVkFyanVQNDU1TA?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-06-30T23:00:00+00:00",
+      "aiTags": [
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "2e881760b413"
+    },
+    {
+      "type": "news",
+      "title": "AWSとOpenAI・Anthropicは互恵関係、有力AIモデルの確保が欠かせず - 日経クロステック",
+      "summary": "AWSとOpenAI・Anthropicは互恵関係、有力AIモデルの確保が欠かせず 日経クロステック",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiNmk5Q2MzSWpwT3paS3F5UHNRRzc4YUlDRTBKbFdtOXlOYjlfX0FtRDMtdk9jcVAzTVpfLTk5TWJVdlozcVdsLURVenBFVWJQRFQxWmd1RllXR1FZTmdLQWIwLWVnSWRtWC1pMg?oc=5",
+      "source": "日経クロステック",
+      "publishedAt": "2026-06-30T20:00:00+00:00",
+      "aiTags": [
+        "claude",
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "1ac4810105b4"
+    },
+    {
+      "type": "news",
+      "title": "「ChatGPT広告」が日本上陸 AIが揺さぶるマーケティングの常識 - 日経ビジネス電子版",
+      "summary": "「ChatGPT広告」が日本上陸 AIが揺さぶるマーケティングの常識 日経ビジネス電子版",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DOHJ5c256S21yOGk4UWc5T3FlZ2NFTHVMN2hOaUk0dHNaU0dhSVQ2VTY4WHFtd29uX0FScjY2S2JKeTJ4Mk9WWDlvb1EwXzBuSms0dEFuN0YyV19lY2tVUlU3M3dCZFk?oc=5",
+      "source": "日経ビジネス電子版",
+      "publishedAt": "2026-06-30T08:00:00+00:00",
+      "aiTags": [
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "fc23a799e11c"
+    },
+    {
+      "type": "release",
+      "title": "NotebookLMとGeminiの違いは？最強の使い分け術と最新機能を徹底比較【2026年最新】 - AIsmiley",
+      "summary": "NotebookLMとGeminiの違いは？最強の使い分け術と最新機能を徹底比較【2026年最新】 AIsmiley",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qeUU4Q2FBY0o4VVV5ZnZhX0V0MGJVMDZVV1dRU2VfcUljTE4zVzVtR2tWcjIzUDN4NnR2Qmo0bk1iaWZjZlNBbWVQdzJaNHNFX2d3SzNQbE9QYnRtOEFjckktTFdYcldfY3NtMQ?oc=5",
+      "source": "AIsmiley",
+      "publishedAt": "2026-06-30T07:00:00+00:00",
+      "aiTags": [
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "advanced",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "dba343778725"
+    },
+    {
+      "type": "tips",
+      "title": "Gemini in Chromeとは？使い方やブラウザ上でAIを活用するメリットを徹底解説 - AIsmiley",
+      "summary": "Gemini in Chromeとは？使い方やブラウザ上でAIを活用するメリットを徹底解説 AIsmiley",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHR3gwNW4xcndfTFBPTmNrWmVwMjJsYTFicFRJUzNoa0lGZHlEZmpDXzBZRzJYLVlxUUtDejg0RXFuaEtVdUNIajFYTG5pUW0wOXJYV0JpTk1nTTgt?oc=5",
+      "source": "AIsmiley",
+      "publishedAt": "2026-06-30T07:00:00+00:00",
+      "aiTags": [
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "advanced",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "3dd49a34bf05"
+    },
+    {
+      "type": "news",
+      "title": "DeepSeek、LLM推論を最大85%高速化する新手法「DSpark」 - PC Watch",
+      "summary": "DeepSeek、LLM推論を最大85%高速化する新手法「DSpark」 PC Watch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6SnZJNVdNelZhRk9BWTkzR184Rm1laVI5cjhZcUMxajZXODZ0RUxJUGpFMGZkRlJDSC1TY0pNMjRlSGphblc4SHpJZUFCU0V6Sk4yMURsSXNqNEpvYzV3ZFluaw?oc=5",
+      "source": "PC Watch",
+      "publishedAt": "2026-06-30T02:51:18+00:00",
+      "aiTags": [
+        "deepseek"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "6fa19f35865b"
+    },
+    {
+      "type": "compare",
+      "title": "「Google Meet」の議事録を「Gemini」に作ってもらう機能、個人ユーザーにも開放、「Google AI Pro」などの加入者向け - 窓の杜",
+      "summary": "「Google Meet」の議事録を「Gemini」に作ってもらう機能、個人ユーザーにも開放、「Google AI Pro」などの加入者向け 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SSE1mS2hoQWlsUmFDQ3MtNHBPb1BRMmpRcFZGVHFPUWJvS1hsa2gtaVRxSEVQNXA0blRSdmt6SUVESjlJMFE4STZYY0k2el9MZWFBMlloV2lmNzFGbDg2YUF0UU5QbGd6?oc=5",
+      "source": "窓の杜",
+      "publishedAt": "2026-06-30T01:40:00+00:00",
+      "aiTags": [
+        "gemini"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "06885d535bc6"
+    },
+    {
+      "type": "news",
+      "title": "Claude Code から Grok Build をヘッドレスで呼んで、X広告のターゲット抽出を自動化した話 - Zenn",
+      "summary": "Claude Code から Grok Build をヘッドレスで呼んで、X広告のターゲット抽出を自動化した話 Zenn",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IcXpXQ0JYbHJZV0o0T18zWC1fbmdCY1pLSDBYUEVEVV9Zb1NxSGhTdk1lLXRWWjlhUTVqc2pWcW9sc0lTMjRqNXVvb2dFblkzZnJlWmxNN0tYUDlrRFd1UjFzUzJpLV9TS1p2TXlVLTBDZ2M?oc=5",
+      "source": "Zenn",
+      "publishedAt": "2026-06-29T18:12:46+00:00",
+      "aiTags": [
+        "claude",
+        "grok"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "b45a77561d7c"
     },
     {
       "type": "news",
@@ -666,10 +2295,13 @@
       "aiTags": [
         "grok"
       ],
+      "sourceRegion": "jp",
+      "translated": false,
       "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
-        "score": 96,
+        "score": 100,
         "tier": "official",
         "tierLabel": "公式",
         "warning": null
@@ -677,58 +2309,42 @@
       "id": "d7e197cb415c"
     },
     {
-      "type": "tips",
-      "title": "Mapping Europe’s AI Workforce Opportunity",
-      "summary": "A new OpenAI report maps how AI could reshape jobs across the EU, highlighting which occupations may face automation, growth, or workflow changes.",
-      "url": "https://openai.com/index/mapping-ai-jobs-transition-eu",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
+      "type": "news",
+      "title": "Opusを上回るAI「Grok 4.5」、イーロン・マスク氏予告 - PC Watch",
+      "summary": "Opusを上回るAI「Grok 4.5」、イーロン・マスク氏予告 PC Watch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rVW5NNDJjaHpINzduQzdlemVJSmk1bDNWUkJfMWtaaTZrNG5sNm1ydXpSX2hnV015MzdvVFh4ckJfSi00WDdkSjhqQmRhT2tMUW8zYTFxMDM1ZkZWUlFvN1A0aw?oc=5",
+      "source": "PC Watch",
       "publishedAt": "2026-06-29T07:00:00+00:00",
       "aiTags": [
-        "openai"
+        "grok"
       ],
-      "language": "en",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
-        "score": 96,
+        "score": 100,
         "tier": "official",
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "5b79476b1142"
+      "id": "0fa6eee4d0e5"
     },
     {
       "type": "news",
-      "title": "トランプ政権がAnthropicの「Claude Fable 5」復帰を近く容認か、早ければ7月上旬にも制限解除の可能性 - GIGAZINE",
-      "summary": "トランプ政権がAnthropicの「Claude Fable 5」復帰を近く容認か、早ければ7月上旬にも制限解除の可能性 GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BRXhrMTBuOXhLampDVjFMZjhsNFJzdE01endIZTRJTVFmY2toeC03aUt4NXRobTFqTENMWHFXSVI4OHVxVklVR3BEVnd6U2RkMVl5Y0RKSWh0TnNZZGNHeE1VYUFxVEN1ODNScVgxdlRwRm8?oc=5",
-      "source": "GIGAZINE",
-      "publishedAt": "2026-06-29T07:00:00+00:00",
+      "title": "OpenAI、「GPT‑5.6」を発表 ～米国政府の要請で限定プレビュー、その後一般提供へ【7月8日追記】 - 窓の杜",
+      "summary": "OpenAI、「GPT‑5.6」を発表 ～米国政府の要請で限定プレビュー、その後一般提供へ【7月8日追記】 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yZ0c0dGttRVpxZHdUN0szMnRfZnF0djhQQ3FsSndiUjR1SU5ORXR1WmhJa0VwYmZiWXg5UWJhWVJLSmRxNnJ4TlFORDJzcVBDMFlUZ3FENTA5dzdMV0lHb1J4dWRob0kw?oc=5",
+      "source": "窓の杜",
+      "publishedAt": "2026-06-27T07:00:00+00:00",
       "aiTags": [
-        "claude"
+        "openai"
       ],
+      "sourceRegion": "jp",
+      "translated": false,
       "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "d90ac0ea7b17"
-    },
-    {
-      "type": "release",
-      "title": "HP Inc. launches Frontier strategic partnership with OpenAI",
-      "summary": "HP Inc. scales its OpenAI Frontier partnership to deploy AI across customer experiences, software development, and enterprise operations.",
-      "url": "https://openai.com/index/hp-frontier-partnership",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-28T17:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "en",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
         "score": 100,
@@ -736,41 +2352,22 @@
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "1ae317c00ced"
+      "id": "312698a1e9c2"
     },
     {
       "type": "release",
-      "title": "Previewing GPT-5.6 Sol: a next-generation model",
-      "summary": "OpenAI previews GPT-5.6 Sol, a next-generation model with stronger capabilities in coding, science, and cybersecurity, paired with its most advanced safety stack.",
-      "url": "https://openai.com/index/previewing-gpt-5-6-sol",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-26T10:00:00+00:00",
+      "title": "OpenAI、Fable 5とMythos 5超えうたう「GPT-5.6」発表。ただし、米政府要求で限定公開 - PC Watch",
+      "summary": "OpenAI、Fable 5とMythos 5超えうたう「GPT-5.6」発表。ただし、米政府要求で限定公開 PC Watch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLR1YzUUtPalQ5eXR5LXRCc2VQS3JMRDRVdXI3V3VwVmRUbG1OQ0RUSFlHbUlCRFh4Yzk5ejBtbENicmtlcnZqNlNUQlJWSERXNFZuR2FWRXdfVUppSmt2a0tBbw?oc=5",
+      "source": "PC Watch",
+      "publishedAt": "2026-06-27T07:00:00+00:00",
       "aiTags": [
         "openai"
       ],
-      "language": "en",
-      "difficulty": "advanced",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "adbd50c1b1db"
-    },
-    {
-      "type": "release",
-      "title": "Our latest Google Finance upgrades, including a new app",
-      "summary": "The new Google Finance is coming out of beta and launching a new Android app.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-updates-june-2026/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-06-25T16:00:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
         "score": 100,
@@ -778,20 +2375,22 @@
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "4f514f0a2b59"
+      "id": "cd355c9b32fa"
     },
     {
-      "type": "release",
-      "title": "How agents are transforming work",
-      "summary": "A new OpenAI research paper shows how AI agents are transforming work, enabling longer, more complex tasks and expanding productivity across roles.",
-      "url": "https://openai.com/index/how-agents-are-transforming-work",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-25T02:00:00+00:00",
+      "type": "news",
+      "title": "170言語対応の「Mistral OCR 4」発表。領域分類も高精度に - PC Watch",
+      "summary": "170言語対応の「Mistral OCR 4」発表。領域分類も高精度に PC Watch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1naDRRM1k0blZ3SmZNYWZBOGxfQkVia0FySHktNmRQSjE3VmNYS19WQ0VONFBEamN6djFZWWRUQ2MwV01JbGppdEx6TktlY3YzWUZXT2ZnTFpuRS1rRGNYRE1XMA?oc=5",
+      "source": "PC Watch",
+      "publishedAt": "2026-06-26T07:00:00+00:00",
       "aiTags": [
-        "openai"
+        "mistral"
       ],
-      "language": "en",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
         "score": 100,
@@ -799,83 +2398,22 @@
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "2b6976f96bb5"
-    },
-    {
-      "type": "release",
-      "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
-      "summary": "OpenAI and Broadcom introduce Jalapeño, a custom AI chip built for LLM inference to improve performance, efficiency, and scale across AI systems.",
-      "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-24T06:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "en",
-      "difficulty": "beginner",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "1a015f5dfa42"
-    },
-    {
-      "type": "release",
-      "title": "How GPT-5 helped immunologist Derya Unutmaz solve a 3-year-old mystery",
-      "summary": "GPT-5 Pro helped solve a 3-year-old immunology mystery, offering insights into T cell behavior. The breakthrough could support cancer and autoimmune research.",
-      "url": "https://openai.com/index/gpt-5-immunology-mystery",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-23T17:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "7c36fb32c628"
-    },
-    {
-      "type": "release",
-      "title": "Helping build shared standards for advanced AI",
-      "summary": "OpenAI helps build shared standards for advanced AI, supporting evaluation frameworks, safety practices, and global cooperation through the Appia Foundation.",
-      "url": "https://openai.com/index/helping-build-shared-standards-for-advanced-ai",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-23T13:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "en",
-      "difficulty": "advanced",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "6507bbb39777"
+      "id": "02beb6689688"
     },
     {
       "type": "compare",
-      "title": "アメリカがアンソロピックのAIモデルを規制。勝者はミストラルとDeepSeek、では敗者は - Business Insider Japan",
-      "summary": "アメリカがアンソロピックのAIモデルを規制。勝者はミストラルとDeepSeek、では敗者は Business Insider Japan",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVzRDc3p0UENZOVgtMUhhSFBXLXE0bEZjallDRjhhOXFOakpQY2tUNzI4X2lVSEwwRnl6bTJMcFdXNHlBeGw2a19MdmJnOFljSGg5THVNenNvVXlsVU1hdy1zVUx0Qkl4d3pGbUNVUW5GMFg2ZDBFb2hnNHVZNXJFc2RVM29nWmZmZ1l0bmU4SHY5WXRGaXpIZk5VdEM2WkcwMzZXLXN4NmQ3SmRVUWVGaW1FbG9kVU8wOWdxUU45b3BDYjQ?oc=5",
-      "source": "Business Insider Japan",
-      "publishedAt": "2026-06-23T07:00:00+00:00",
+      "title": "Mistral OCR 4 登場｜170言語対応・自社運用できる文書AIが「読む」から「理解する」へ - innovaTopia",
+      "summary": "Mistral OCR 4 登場｜170言語対応・自社運用できる文書AIが「読む」から「理解する」へ innovaTopia",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFS3dVa1NvSXd1bWE5cGlKUHhhekRLT1NjREg2bHUyelFGQ3Qxb1A3aHE1V1pnTnJhSGtVc0YtNHg3ZWE5S2RtNzB6YlczYk9DbVhz?oc=5",
+      "source": "innovaTopia",
+      "publishedAt": "2026-06-26T06:05:00+00:00",
       "aiTags": [
-        "deepseek",
         "mistral"
       ],
+      "sourceRegion": "jp",
+      "translated": false,
       "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
         "score": 100,
@@ -883,20 +2421,22 @@
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "dad02b77636e"
+      "id": "d14e9ec3651c"
     },
     {
-      "type": "release",
-      "title": "How Omio is building the future of conversational travel",
-      "summary": "Discover how Omio uses OpenAI to power conversational travel experiences, accelerate product development, and transform into an AI-native company.",
-      "url": "https://openai.com/index/omio",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-23T00:00:00+00:00",
+      "type": "news",
+      "title": "AIチップを自社開発するビッグテック…OpenAI、「ハラペーニョ」を発表 (中央日報日本語版) - Yahoo!ニュース",
+      "summary": "AIチップを自社開発するビッグテック…OpenAI、「ハラペーニョ」を発表 (中央日報日本語版) Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTm40ZWtxSVR0WFdMRGhETjI4dndFMTFfLXBNNkdWN3h2MTQzSU9mVDZxNEtqbExJR1llV2lLUkk5N0hSVXNNaGZZWHlXMlZ6cVM0dFgwZkVOdFcwWGJCOXpyQ2xaTXdXRmZaeTRaRjZHTnJHY1hXWkFuZXZJVzdReGQtSmN0TlkyZ3FJWHpR?oc=5",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-06-26T04:34:19+00:00",
       "aiTags": [
         "openai"
       ],
-      "language": "en",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
         "score": 100,
@@ -904,83 +2444,252 @@
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "0c794cbb255f"
+      "id": "5d4bf8a16b2e"
     },
     {
-      "type": "release",
-      "title": "Daybreak: Tools for securing every organization in the world",
-      "summary": "OpenAI introduces new Daybreak tools, including Codex Security and GPT-5.5-Cyber, to help organizations find, validate, and patch vulnerabilities at scale.",
-      "url": "https://openai.com/index/daybreak-securing-the-world",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-22T10:00:00+00:00",
+      "type": "compare",
+      "title": "AGI Hub設立｜「AGIの何が問題か」を日本語で議論できる場が生まれた意味ーXAI・RAI・ベンチマーク問題……AGIをめぐる未解決の問いと、日本の議論不足 - innovaTopia",
+      "summary": "AGI Hub設立｜「AGIの何が問題か」を日本語で議論できる場が生まれた意味ーXAI・RAI・ベンチマーク問題……AGIをめぐる未解決の問いと、日本の議論不足 innovaTopia",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SQ2VBMUFKOGdYOGxLUWhpeEpVYXpfTkJQUXp6UUpISmg5LTNJTGtXOHV0MjBfRF9MVG9RMmxhVS1DcWFBSTRZXy1uWGJpZmY3bmhj?oc=5",
+      "source": "innovaTopia",
+      "publishedAt": "2026-06-25T07:43:29+00:00",
       "aiTags": [
-        "openai"
+        "grok"
       ],
-      "language": "en",
-      "difficulty": "beginner",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
       "credibility": {
         "score": 100,
         "tier": "official",
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "f7e9d38ae732"
+      "id": "cac087a0513d"
     },
     {
-      "type": "release",
-      "title": "Patch the Planet: a Daybreak initiative to support open source maintainers",
-      "summary": "OpenAI introduces Patch the Planet, a Daybreak initiative helping open-source maintainers find, validate, and fix vulnerabilities with AI and expert review.",
-      "url": "https://openai.com/index/patch-the-planet",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-22T10:00:00+00:00",
+      "type": "news",
+      "title": "Mistral AIで蘇る“幻のモリエール”を解説｜話題のAI共作戯曲は何だったのか - innovaTopia",
+      "summary": "Mistral AIで蘇る“幻のモリエール”を解説｜話題のAI共作戯曲は何だったのか innovaTopia",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BNGw5LVZueHV1RHZ1aU1lZldIcHFiMFV5bWcyMDM2NW9qeERqZjQ1Sl8wU2VmWTJPc01nd1dpOXZOSVc3QTJMWTQydFdNVGt2ZlFj?oc=5",
+      "source": "innovaTopia",
+      "publishedAt": "2026-06-25T07:00:00+00:00",
       "aiTags": [
-        "openai"
+        "mistral"
       ],
-      "language": "en",
-      "difficulty": "beginner",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
       "credibility": {
         "score": 100,
         "tier": "official",
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "f0ab1740b8b7"
+      "id": "24e59fd6fef4"
+    },
+    {
+      "type": "news",
+      "title": "DeepSeek Sparse Attentionの仕組み - フルスキャンに索引を付けたLLM - Zenn",
+      "summary": "DeepSeek Sparse Attentionの仕組み - フルスキャンに索引を付けたLLM Zenn",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81TExMZkJYRkw1OUlLR3VERDN2cXBzUE5mUVdtWms2RHh2UUlITHdCaEs0dklBY0t1LVc3a1Bfc21xelp0WUpmOTA3UFJ1SGdzOVJjalVqcS1Gb2RESW5aTHBBSkdBYzJPRm1Ocw?oc=5",
+      "source": "Zenn",
+      "publishedAt": "2026-06-24T07:00:00+00:00",
+      "aiTags": [
+        "deepseek"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "42cf9eb21b3d"
+    },
+    {
+      "type": "news",
+      "title": "ローカルDeepSeek V4で「次に来そうなAI Agent OSS」を探すAgentを作った - Zenn",
+      "summary": "ローカルDeepSeek V4で「次に来そうなAI Agent OSS」を探すAgentを作った Zenn",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ncmJUeGs2Y1Z3czF2QWtRQU9fSm9pbEZBV1lwTUVZMWdyMHZCM2xyRkQycHpiczJUWjhKRHFuMlZjak9GVGw1bnpLZjI4R0hsY0lzcjVONFI2TnNnVjFaYnpzRVBxai0yZWc?oc=5",
+      "source": "Zenn",
+      "publishedAt": "2026-06-24T07:00:00+00:00",
+      "aiTags": [
+        "deepseek"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "bd1d9e264361"
+    },
+    {
+      "type": "news",
+      "title": "日本語対応のOCRモデル「Mistral OCR 4」が登場、PDFや表だらけの文書をAIが「使えるデータ」に変換 - GIGAZINE",
+      "summary": "日本語対応のOCRモデル「Mistral OCR 4」が登場、PDFや表だらけの文書をAIが「使えるデータ」に変換 GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40eGdNY1E1aTdNRVNYcDl4aFlSNWthYXRWQkNmWnlfb1dwWWE0ZlhWeVpoS0NJZFR0WnFMQ0pmWDBZUzdSdkxuTmpKX2ZZckhoZk0wWnJYN0ZDdFRHZ0E?oc=5",
+      "source": "GIGAZINE",
+      "publishedAt": "2026-06-24T07:00:00+00:00",
+      "aiTags": [
+        "mistral"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "dbca7ad3505f"
+    },
+    {
+      "type": "release",
+      "title": "Mistral、文書解析OCRの新版「OCR 4」公開 文字の位置や信頼度スコアを出力、日本語を含む170言語に対応 - ITmedia",
+      "summary": "Mistral、文書解析OCRの新版「OCR 4」公開 文字の位置や信頼度スコアを出力、日本語を含む170言語に対応 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94aUdkVVpoZUdhWU0zSC1SWUE5NlRxLW1kYThsUDJSZUFpWEdYVmM4TlgzdFFVVDh6SFM5Q0VHc0x3ME4xOVJwUENXTU5NYlJCUFQ2UnFJckw1bFppNFFiNGN5TUloY0dsU3NUQQ?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-06-24T07:00:00+00:00",
+      "aiTags": [
+        "mistral"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "f9cf81b4d630"
+    },
+    {
+      "type": "release",
+      "title": "Mistral、文書解析OCRの新版「OCR 4」公開 文字の位置や信頼度スコアを出力、日本語を含む170言語に対応 - ITmedia",
+      "summary": "Mistral、文書解析OCRの新版「OCR 4」公開 文字の位置や信頼度スコアを出力、日本語を含む170言語に対応 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlRIV3pNNWxsem5LYzBqa0VNZG1VN1FyaE95LUhrZmxrVHZNNVFPdWZLdTI0VzlibnY3dUREVUt4VHhJNHg3alpyV184Z0JFbDhEVUkwaXFRYk5hSkRTZXBMT0ZDdlJjbi03ZzNuc1NWYlB2MVB5b0tpQTR6bms1VA?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-06-24T07:00:00+00:00",
+      "aiTags": [
+        "mistral"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "908d23bfa489"
+    },
+    {
+      "type": "release",
+      "title": "Mistral、文書解析OCRの新版「OCR 4」公開 文字の位置や信頼度スコアを出力、日本語を含む170言語に対応 - ITmedia",
+      "summary": "Mistral、文書解析OCRの新版「OCR 4」公開 文字の位置や信頼度スコアを出力、日本語を含む170言語に対応 ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOblBHcDZYZUdoZ1NTVzFTTnVheThDOFdrbV9MRTYzbW9kZjZwd196SUl6OVFaLV9vZE9wMnZJa19lcC10cWFQM0JRQURfc2FZT3Bld250YXpOdTZLUDNiZEpUQnBlQ0ZCbWRHVkJxNkRXUl9FdkZPa1ZYTmh0LUEyYQ?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-06-24T07:00:00+00:00",
+      "aiTags": [
+        "mistral"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "5e025cc71a1f"
+    },
+    {
+      "type": "release",
+      "title": "「OpenAIの半額以下で日本語に強い」——PFNが「PLaMo 3.0 Prime」を正式リリース、国産フルスクラッチAIが実用域へ - shiritomo",
+      "summary": "「OpenAIの半額以下で日本語に強い」——PFNが「PLaMo 3.0 Prime」を正式リリース、国産フルスクラッチAIが実用域へ shiritomo",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aZnh6dmFlb20wS3NyQW5VUVctZzFEc3NVdWZxV1hnTHp2NGNMT00yVFJWbDloeVJnS1RTNVVZdmY?oc=5",
+      "source": "shiritomo",
+      "publishedAt": "2026-06-23T07:00:00+00:00",
+      "aiTags": [
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "54322890ce9a"
+    },
+    {
+      "type": "release",
+      "title": "プリファードが国産AI新モデル OpenAIの半額以下、日本語に最適化 - 日本経済新聞",
+      "summary": "プリファードが国産AI新モデル OpenAIの半額以下、日本語に最適化 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NaDVBTGJjTXYxaC1pWW1MenM3emVvYXdLb1g3MVV1a0VaZWNQdUNsaDFmdHNXVHZieFlWWFlvY3hkTmZTcjVKM3VPVlRGX3VYNHBxblhURWRORFkxZXFtUW43OUhJX1k5YkdIVQ?oc=5",
+      "source": "日本経済新聞",
+      "publishedAt": "2026-06-22T07:00:00+00:00",
+      "aiTags": [
+        "openai"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "15be99042d66"
     },
     {
       "type": "tips",
-      "title": "Codex-maxxing for long-running work",
-      "summary": "Learn how Jason Liu uses Codex to preserve context, manage complex projects, and help work continue beyond a single prompt.",
-      "url": "https://openai.com/index/codex-maxxing-long-running-work",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-22T00:00:00+00:00",
+      "title": "Gemini活用で「Siri AI」がついに実現、だがアップルが越えるべき壁は多い - 日経クロステック",
+      "summary": "Gemini活用で「Siri AI」がついに実現、だがアップルが越えるべき壁は多い 日経クロステック",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SdE9aTTFjVENhVUREWlF2Y1FKUi03cnEtWUF0aVMyMzZBWVZwQTVqc3JYbjJ1MUtKbUpSU053RXRXekRPUXYxLVNnN2lxSUJLVmxCS1ZFcWRYWlk5SDBJUW5NcVhWejg?oc=5",
+      "source": "日経クロステック",
+      "publishedAt": "2026-06-22T07:00:00+00:00",
       "aiTags": [
-        "openai"
+        "gemini"
       ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "6fdda2fdc1d8"
-    },
-    {
-      "type": "release",
-      "title": "Samsung Electronics brings ChatGPT and Codex to employees",
-      "summary": "Samsung Electronics deploys ChatGPT Enterprise and Codex to employees worldwide, marking one of OpenAI’s largest enterprise AI rollouts.",
-      "url": "https://openai.com/index/samsung-electronics-chatgpt-codex-deployment",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-21T23:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "en",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
         "score": 100,
@@ -988,7 +2697,76 @@
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "eebdb7f63bb5"
+      "id": "d12614f76ea9"
+    },
+    {
+      "type": "news",
+      "title": "木原官房長官、XのAI「Grok」による“性的加工”被害に言及 政府の対応は？（画像）（1/2枚目） - ITmedia",
+      "summary": "木原官房長官、XのAI「Grok」による“性的加工”被害に言及 政府の対応は？（画像）（1/2枚目） ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndkZtVVhmUUJLSm5yamNHckVWdENCbHBsbnZaTl9tR3l0bXAxRlZ1UklXRDNBWkJpelBuWUlhNFpmTjR1Z1R1dzNUMUV2M2gyMDVXcG1fdmd3bzJQZmF4c2h2aERxcUJNZFlHUnY5YjlUX3RIZnFyZlV4dWE?oc=5",
+      "source": "ITmedia",
+      "publishedAt": "2026-06-22T02:58:58+00:00",
+      "aiTags": [
+        "grok"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "d7020dc9d406"
+    },
+    {
+      "type": "news",
+      "title": "DeepSeekの記事一覧 - Zenn",
+      "summary": "DeepSeekの記事一覧 Zenn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NckV1dXdxOVpScE5OdDQzREFFaUlTWkoxNXNaT1h1SXJzUmpYRjZ5Wk9ybHFzZHlleHFNUW4zXzlPdFlPVUZPNTFLUnh2SDhP?oc=5",
+      "source": "Zenn",
+      "publishedAt": "2026-06-21T21:46:42+00:00",
+      "aiTags": [
+        "deepseek"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "72df0b2cb1d0"
+    },
+    {
+      "type": "compare",
+      "title": "Coro Code 実践 — Rust製OSSコーディングエージェントをDeepSeekバックエンドで動かす #CLI - Qiita",
+      "summary": "Coro Code 実践 — Rust製OSSコーディングエージェントをDeepSeekバックエンドで動かす #CLI Qiita",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RMmZFazdoR3ZsdTM3eUI2YzFVSnY5RGpVMldqbXhxeEQ4V1JBclc1RUoxbVRqVTFpNGJxa0tjZUVLdjlUc29sZkczOW5yR1VoREdrWEVTUE9HaGgwZmhISEFn?oc=5",
+      "source": "Qiita",
+      "publishedAt": "2026-06-20T07:00:00+00:00",
+      "aiTags": [
+        "deepseek"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "80baa0b7032f"
     },
     {
       "type": "release",
@@ -1000,7 +2778,10 @@
       "aiTags": [
         "openai"
       ],
+      "sourceRegion": "jp",
+      "translated": false,
       "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
         "score": 100,
@@ -1011,59 +2792,19 @@
       "id": "93752a457d83"
     },
     {
-      "type": "release",
-      "title": "New usage analytics and updated spend controls for enterprises",
-      "summary": "OpenAI introduces new spend controls and usage analytics for ChatGPT Enterprise, helping organizations manage costs and scale AI with confidence.",
-      "url": "https://openai.com/index/chatgpt-enterprise-spend-controls",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-18T17:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "en",
-      "difficulty": "beginner",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "217d8a1a56f1"
-    },
-    {
-      "type": "release",
-      "title": "Improving health intelligence in ChatGPT",
-      "summary": "Learn how GPT-5.5 Instant improves ChatGPT’s health and wellness responses with stronger reasoning, better context, clearer communication, and physician-informed evaluations.",
-      "url": "https://openai.com/index/improving-health-intelligence-in-chatgpt",
-      "source": "OpenAI Official",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-06-18T11:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "en",
-      "difficulty": "advanced",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "33383567514a"
-    },
-    {
-      "type": "release",
-      "title": "New research shows how AMIE, our medical AI, could help manage health conditions.",
-      "summary": "Research in “Nature” shows our conversational AI system matches primary care physicians in complex disease management.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-for-disease-management-in-nature/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-06-17T15:00:00+00:00",
+      "type": "tips",
+      "title": "はじめに：『グーグルの最強AI Gemini活用術（日経文庫ビジュアル）』 - 日経BOOKプラス",
+      "summary": "はじめに：『グーグルの最強AI Gemini活用術（日経文庫ビジュアル）』 日経BOOKプラス",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Sb1lIOTlWVmQ5V21uck5fYmFOWE5kS0J5T0J1bWVYeWRGeGJFNEljaV9jRnNHYnMzdUc0TFpvLTVUbU1rXzV6ejZDSkN4RU1rUEtVWWE1eVVXTDhZenB5ZTdyWFBhNHlPQ083TA?oc=5",
+      "source": "日経BOOKプラス",
+      "publishedAt": "2026-06-19T07:00:00+00:00",
       "aiTags": [
         "gemini"
       ],
-      "language": "en",
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
         "score": 100,
@@ -1071,7 +2812,76 @@
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "625ae98145ab"
+      "id": "d78485563175"
+    },
+    {
+      "type": "news",
+      "title": "Grokの会話履歴や画像生成はバレる？原因とバレない設定・対策を解説 - AIsmiley",
+      "summary": "Grokの会話履歴や画像生成はバレる？原因とバレない設定・対策を解説 AIsmiley",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oZ0pUQ2NQNEJhSnRNMkgyVjJaRk1jYm1ULTlYS00zd2Q0WWZNUHB5OWR6LVpRVFpWZFNVd0hpbHpaTGFoNmtwNzhoNXFGcENoYjZFVA?oc=5",
+      "source": "AIsmiley",
+      "publishedAt": "2026-06-18T07:00:00+00:00",
+      "aiTags": [
+        "grok"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "262275174867"
+    },
+    {
+      "type": "tips",
+      "title": "BMWグループとMistral AI、クラッシュシミュレーションに産業データ活用 1枚目の写真・画像 - レスポンス（Response.jp）",
+      "summary": "BMWグループとMistral AI、クラッシュシミュレーションに産業データ活用 1枚目の写真・画像 レスポンス（Response.jp）",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iTnYydzZjdHU3TW5EalRiOHRGYkdnN2RycmZPN1RkNzY1TzRsWkw1NGp6NnFGdFd1amhZWWdHS2luaDkzZXJaRE1sM1IzbmpnalVlOEg2VzU5b1VETjZjOFRhTjd6OVdzcGtxRmxvMA?oc=5",
+      "source": "レスポンス（Response.jp）",
+      "publishedAt": "2026-06-18T07:00:00+00:00",
+      "aiTags": [
+        "mistral"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "91e7741f0e60"
+    },
+    {
+      "type": "tips",
+      "title": "BMWグループとMistral AI、クラッシュシミュレーションに産業データ活用 - レスポンス（Response.jp）",
+      "summary": "BMWグループとMistral AI、クラッシュシミュレーションに産業データ活用 レスポンス（Response.jp）",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IT3VFZGxsR05VX1lJU3lLTkgyOWdtYmQzcU1MLU5LVnZhcjhRU083ekZieEd2ZkZpVVpsbmpqaFBERW1OVHNtcm91WXdWSmN3WFhnektmajVubU4zMXM4?oc=5",
+      "source": "レスポンス（Response.jp）",
+      "publishedAt": "2026-06-18T07:00:00+00:00",
+      "aiTags": [
+        "mistral"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "d5994ba72597"
     },
     {
       "type": "news",
@@ -1083,10 +2893,13 @@
       "aiTags": [
         "gemini"
       ],
+      "sourceRegion": "jp",
+      "translated": false,
       "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
-        "score": 96,
+        "score": 100,
         "tier": "official",
         "tierLabel": "公式",
         "warning": null
@@ -1094,24 +2907,50 @@
       "id": "e8a8292055c1"
     },
     {
-      "type": "news",
-      "title": "Microsoftが中国DeepSeekベースのAIモデル検討、「Copilot Cowork」向け - 日経クロステック",
-      "summary": "Microsoftが中国DeepSeekベースのAIモデル検討、「Copilot Cowork」向け 日経クロステック",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NRzJlekhadFdzN2Z3c20wdVhkSUVpSFVNM2N4RzRTYWxMXzRfQ0RqTFNRV2NrYmZnemZSX0pUeUxXTHNLc3JmZ01kTFFUdHY4RU0xYVRhVGFtSW0t?oc=5",
-      "source": "日経クロステック",
+      "type": "compare",
+      "title": "Microsoftが中国DeepSeekベースのAIモデル検討、「Copilot Cowork」向け - 日経クロステック Active",
+      "summary": "Microsoftが中国DeepSeekベースのAIモデル検討、「Copilot Cowork」向け 日経クロステック Active",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91WjVQM2tPV1pGd1Y5dnVGTjkxTlVsUHFqRHpFZ2psMmhSLWl4OTNnNUdIcjV4MEpmRXRwWU1KRE81Y094aTQwZ2J3TDBaZ1k4UGM5UjBvUTRuRGdDMjFDN2gyYndydk8xM0E?oc=5",
+      "source": "日経クロステック Active",
       "publishedAt": "2026-06-17T07:00:00+00:00",
       "aiTags": [
         "deepseek"
       ],
+      "sourceRegion": "jp",
+      "translated": false,
       "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
-        "score": 96,
+        "score": 100,
         "tier": "official",
         "tierLabel": "公式",
         "warning": null
       },
-      "id": "92842ad38e7f"
+      "id": "2088dc8ddf17"
+    },
+    {
+      "type": "news",
+      "title": "SpaceXはなぜCursorを買うのか──Grok BuildとAIエージェント戦略を整理する - Qiita",
+      "summary": "SpaceXはなぜCursorを買うのか──Grok BuildとAIエージェント戦略を整理する Qiita",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jY3ZKV2hkSVZJT2t0UXJoSDBTOWtWcVM3S085ZGNaSEhvR09BZHBXZ2ozSE55d2N0TVp5UklNRUsyOGZJcEl4akFZMVU1STB1WDNxd1dNdm83cXFzWjJ3?oc=5",
+      "source": "Qiita",
+      "publishedAt": "2026-06-17T07:00:00+00:00",
+      "aiTags": [
+        "grok"
+      ],
+      "sourceRegion": "jp",
+      "translated": false,
+      "language": "ja",
+      "sourceLanguage": "ja",
+      "difficulty": "general",
+      "credibility": {
+        "score": 100,
+        "tier": "official",
+        "tierLabel": "公式",
+        "warning": null
+      },
+      "id": "5e86dc8c734d"
     },
     {
       "type": "news",
@@ -1123,1536 +2962,18 @@
       "aiTags": [
         "openai"
       ],
+      "sourceRegion": "jp",
+      "translated": false,
       "language": "ja",
+      "sourceLanguage": "ja",
       "difficulty": "general",
       "credibility": {
-        "score": 96,
+        "score": 100,
         "tier": "official",
         "tierLabel": "公式",
         "warning": null
       },
       "id": "3a5df8909204"
-    },
-    {
-      "type": "release",
-      "title": "We’re strengthening our presence in Alabama through new investments and community support.",
-      "summary": "Google has announced a $1.5 billion investment for 2026 and 2027 to expand its data center campus in Jackson County, Alabama. Operating since 2019 on a repurposed former…",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/alabama-investment-june-2026/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-06-15T15:00:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "f06c5186a486"
-    },
-    {
-      "type": "compare",
-      "title": "DXCとAnthropic、ミッションクリティカルな企業システムへのAI導入を目指す複数年にわたるグローバル提携を発表 - 共同通信PRワイヤー",
-      "summary": "DXCとAnthropic、ミッションクリティカルな企業システムへのAI導入を目指す複数年にわたるグローバル提携を発表 共同通信PRワイヤー",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mTkVQcENKRERwd25xblVESTExR3I4TlJzTFJSbHF6NmlHdjM2azFTVUpQSklTejVSZU1TVDBSQ0tXV1BUV0k1RVlDUkRJdFpqbjgtX3lXcThPRTA?oc=5",
-      "source": "共同通信PRワイヤー",
-      "publishedAt": "2026-06-15T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "faf17fbd1273"
-    },
-    {
-      "type": "release",
-      "title": "アンソロピックの新モデルは「長時間働くAI」。Claude Fable 5が示す企業エージェントの次段階 - Business Insider Japan",
-      "summary": "アンソロピックの新モデルは「長時間働くAI」。Claude Fable 5が示す企業エージェントの次段階 Business Insider Japan",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2h1VGJHNUpWYkw4clRDOGFCZkh3YnNRMURWRDgxbTdXc1RKLVNkazY5Q0kyck1QdjdYd2p3NU5sWG14UFpIbFRKSnVIUktaaGtiTlpHa3BwRHhYZ1hIMXg4ZXJUdUhORXE2ZEN2MndwUGJ5V3JRRlpWU0dCQTNNTEhtUFpWSFg5NXFSWXdJbUJXVS1Z?oc=5",
-      "source": "Business Insider Japan",
-      "publishedAt": "2026-06-12T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "d39a5308fe16"
-    },
-    {
-      "type": "news",
-      "title": "DXC and Anthropic Announce Multi-Year Global Alliance to Bring AI into Mission-Critical Enterprise Systems - 共同通信PRワイヤー",
-      "summary": "DXC and Anthropic Announce Multi-Year Global Alliance to Bring AI into Mission-Critical Enterprise Systems 共同通信PRワイヤー",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FN2VMUFQzaEhBcTZmeERreXNLWUtpakFxMC1FVU9CNEp1YXJoeGhwdVlmdDc4YW1KcDhORDFZMGd6THRHX2xyd24tcTFPaGk3bFdDZUVBYjQ4VzA?oc=5",
-      "source": "共同通信PRワイヤー",
-      "publishedAt": "2026-06-12T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "a72ef1725896"
-    },
-    {
-      "type": "release",
-      "title": "Our new community investments in Virginia support local jobs and expand energy affordability.",
-      "summary": "We’re helping build the state’s next-generation workforce and investing in energy programs.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/virginia-community-investments/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-06-11T20:00:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "03724ebf28de"
-    },
-    {
-      "type": "release",
-      "title": "AnthropicがClaude Fable 5を一般公開-「危険すぎて公開できない」Mythos クラスをセーフガード付きで解禁 - 合同会社ロケットボーイズ",
-      "summary": "AnthropicがClaude Fable 5を一般公開-「危険すぎて公開できない」Mythos クラスをセーフガード付きで解禁 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNEgxRE1WUXN2a2hRMGF5aHM5dzlsdTE1SHZON2h4WFVGY1lUMkRob0RaaWdzY1JfQVZuQ0NjUG5HWWZOeVNsTzJob3RLRWJtUm9KOEtvcnZ2QTQzZEo4VUVLRUFubFJpNlEwcU1aaXFUZVVKQjhLVnZDdlNkMWREUnJ4UllKUFptWWlDRWtOZ2oyQQ?oc=5",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-06-10T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "9631a9c17478"
-    },
-    {
-      "type": "compare",
-      "title": "Claude Fable 5: What Anthropic's New AI Means for Crypto - WEEX",
-      "summary": "Claude Fable 5: What Anthropic's New AI Means for Crypto WEEX",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGF0Skx6U0JOa25IWGFHc3Bwb3hnWmFBak1lVTY1SmhqS0lMRUQ2NWJpRzh0cEY1Y1luSFR6RWpTWDBEdS1JQmYzNWZHRXh4S1c0eURYSkVDTl8waEVJUTJyd1NfSFBJSFU2QndENEoxbEJGeS1sTjdFYmpHRjJnbXVmdm1zV1M0NUdaVy1RaDFjR1pfV25NNjQtYmJjdzNVS1U2dkVxMHBTYUNENTZzdU5yaw?oc=5",
-      "source": "WEEX",
-      "publishedAt": "2026-06-10T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "cc6bab471b47"
-    },
-    {
-      "type": "release",
-      "title": "Anthropic、「Claude Mythos」一般公開版を10日にも投入か - 디지털투데이",
-      "summary": "Anthropic、「Claude Mythos」一般公開版を10日にも投入か 디지털투데이",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYlo4d2c5cWRMUkJQZ1pNNFptOUE5bjBPTEhLNVZsVGlKd1d4a1V6WXJnaC1pbW50cUtrR2drcnRpck5SZGZCMk5IVFFwZ01PcDBtZ29GOTRyT2p1T3ZGeS1NVXFGeEg2eHFHOXg5ZmhocVlzU2xwS1JvR2JGNnJ3N2k1WFFlUm5WWkx3aGNEZVlyblM5OE95dm1HNll3ai1meVg4b2FPRW94dUx6alFfaTRfaVM4S1Jv?oc=5",
-      "source": "디지털투데이",
-      "publishedAt": "2026-06-09T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "c73fb41a5762"
-    },
-    {
-      "type": "release",
-      "title": "The latest AI news we announced in May 2026",
-      "summary": "Here are Google’s latest AI updates from May 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-may-2026/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-06-05T14:45:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "7707fdb288e4"
-    },
-    {
-      "type": "release",
-      "title": "5 ways Google Search can level up your thrift and vintage shopping",
-      "summary": "Uncover second-hand scores with AI tools in Google Search and Shopping.",
-      "url": "https://blog.google/products-and-platforms/products/search/thrifting-tips/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-06-03T13:00:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "76912b853c1d"
-    },
-    {
-      "type": "release",
-      "title": "How we used Gemini to build Google I/O 2026",
-      "summary": "Learn how Googlers used AI to produce Google I/O 2026.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-google-ai/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-06-01T16:00:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "4e4360776d53"
-    },
-    {
-      "type": "release",
-      "title": "Take our I/O 2026 quiz, vibe coded in Google AI Studio.",
-      "summary": "We used Google AI Studio to vibe code a quiz about our top I/O 2026 announcements.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-vibe-coded-quiz/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-05-29T19:00:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "944dd86b3cac"
-    },
-    {
-      "type": "release",
-      "title": "9 demos of Gemini Omni and Gemini 3.5 in action",
-      "summary": "Watch 9 videos showing the capabilities of Gemini Omni and Gemini 3.5, announced at Google I/O 2026.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-3-5-videos/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-05-29T17:30:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "bf7abda633b2"
-    },
-    {
-      "type": "release",
-      "title": "Check out real-life AI prototypes from the Futures Lab.",
-      "summary": "University of Waterloo students develop AI prototypes like sign language tutors to reshape the future of education and work.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/university-waterloo-labs/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-05-29T12:00:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "daac52c1ca42"
-    },
-    {
-      "type": "news",
-      "title": "Travelport、Cognizant、AnthropicがAI時代の旅行テクノロジー推進で協業:共同通信PRワイヤー - 福島民友新聞社",
-      "summary": "Travelport、Cognizant、AnthropicがAI時代の旅行テクノロジー推進で協業:共同通信PRワイヤー 福島民友新聞社",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UcEFSUExyellFcjJzWWgwdkxOVGlYeVdLUlpDcG40blUwdU83bkhBb1djeDJnRHRZWGVoanVnM2xFeFlfME1qQ0hOTEVac3RzVzFVbHdwRFJFYk5Tc2FZcUpHWHpZREo5WTdSUA?oc=5",
-      "source": "福島民友新聞社",
-      "publishedAt": "2026-05-29T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "e621afec627e"
-    },
-    {
-      "type": "news",
-      "title": "Mistral AIがLe Chatを「Vibe」にリブランド、チャットやコーディングや仕事補助エージェントの統合環境へ - GIGAZINE",
-      "summary": "Mistral AIがLe Chatを「Vibe」にリブランド、チャットやコーディングや仕事補助エージェントの統合環境へ GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjMkhISXhCWkp0c0w3VFdFNUw4YkMwTkkxWEMyOGVZWjFrMFJOV0ExWFc0enRUeDIyeUJES2dpNWR0ZEluZHJiSjBBanFjOVpjeGVQb0k2eTdDWjRpaHJ2VQ?oc=5",
-      "source": "GIGAZINE",
-      "publishedAt": "2026-05-29T07:00:00+00:00",
-      "aiTags": [
-        "mistral"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "e51044c04d11"
-    },
-    {
-      "type": "release",
-      "title": "Catch up on 12 major I/O 2026 moments",
-      "summary": "Here are 12 of the biggest Google I/O 2026 keynote moments, including news about Gemini Omni, Gemini 3.5 Flash and more.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-keynote-moment-videos/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-05-28T15:00:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "52646498064e"
-    },
-    {
-      "type": "news",
-      "title": "富士通、OpenAIとの連携を開始、日本のエンタープライズ領域におけるAIトランスフォーメーションを加速 - Fujitsu Global",
-      "summary": "富士通、OpenAIとの連携を開始、日本のエンタープライズ領域におけるAIトランスフォーメーションを加速 Fujitsu Global",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02Q2hVbU0zXzdpTWxOUi1qVEx4b24yR1ZTcWV5cm55WnI1YThwTkZSMWJYalN1VTdwTlgzQmpjU2VyTkJpMEtWMF8wX2NHS0xna09CTnVHbzI3enVLTkNR?oc=5",
-      "source": "Fujitsu Global",
-      "publishedAt": "2026-05-27T07:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "a653b7b85060"
-    },
-    {
-      "type": "news",
-      "title": "AnthropicのAI「Claude Mythos」、1カ月で1万件超の脆弱性発見 修正作業追いつかず | TECH+（テックプラス） - マイナビニュース",
-      "summary": "AnthropicのAI「Claude Mythos」、1カ月で1万件超の脆弱性発見 修正作業追いつかず | TECH+（テックプラス） マイナビニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPZ1hKaWJOazVrXzJibG9hZER2YlpCSXRTMXdVNHFiQWpYcTE0MzNDdzZjX0twQ3V2SVBDSW1CaF9LOE1sUkJNcDF4NlRDX3Z4WkpUdlRiR0xlbkU0V0p0NW5EcUlnbWJJ?oc=5",
-      "source": "マイナビニュース",
-      "publishedAt": "2026-05-26T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "9114a9997c13"
-    },
-    {
-      "type": "news",
-      "title": "Anthropicが「Project Glasswing」初回報告書を公表-Claude Mythos Previewが1,000以上のOSSプロジェクトで23,019件の脆弱性を検出|セキュリティとAIのニュース-セキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "summary": "Anthropicが「Project Glasswing」初回報告書を公表-Claude Mythos Previewが1,000以上のOSSプロジェクトで23,019件の脆弱性を検出|セキュリティとAIのニュース-セキュリティ対策Lab 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONk4yV0M3RVBZc2tydF9oQ0NDV214UzlXU3VTMHJlTVRfTTlJUzlyTXZxVTdoY2xQZVprRGhIUkNxOEVNMmJOemdaUE1lamFZMVZhd3ExWTJsMUVCYW42OEx5SEJ5TGg3eDdYaWhnQS05dkJrMkFsYVVZX2ZUTi00SlNFMmo3OTRtcnEyOU1LQzl1dVk?oc=5",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-05-26T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "530aad42ccfe"
-    },
-    {
-      "type": "news",
-      "title": "中国製高性能AI「DeepSeek-V4-Pro」の75％割引が永続化される、DeepSeek専用設計のコーディングエージェント「Reasonix」にも注目が集まる - GIGAZINE",
-      "summary": "中国製高性能AI「DeepSeek-V4-Pro」の75％割引が永続化される、DeepSeek専用設計のコーディングエージェント「Reasonix」にも注目が集まる GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Dby1tdzJqcmdqWm1ncGhNaU0wTzYyYnd0VlAwNmpGUkd0VjV3RVdSRGxkYnZhbWtlZkRjTDNxQ1BQTkZyMUJVQlJDbTc1cjJRdzhtdkk3NzQ4dlVUM2xlOEQtWTIxUVlLT1Jv?oc=5",
-      "source": "GIGAZINE",
-      "publishedAt": "2026-05-26T07:00:00+00:00",
-      "aiTags": [
-        "deepseek"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "e747a45ab68a"
-    },
-    {
-      "type": "release",
-      "title": "Claude Mythos Previewは深刻度「高」以上と推定される脆弱性候補を6202件発見、日本の銀行でも利用に向けた動きが進む高性能AIの初期レポートが公開される - GIGAZINE",
-      "summary": "Claude Mythos Previewは深刻度「高」以上と推定される脆弱性候補を6202件発見、日本の銀行でも利用に向けた動きが進む高性能AIの初期レポートが公開される GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QdmxIUThCTnpfY05MVUlyaHlGdGJiY3VEdmk0ZnFKdVp5VkMwLS1wNVVZVGp1cS1RMXpMZ1lOTmQyR05wdUtnZEtIZGVwSU5teGViN25JS2Q3NVNPcUFsVUd5QXRESDNSOVdxNjZTYm4?oc=5",
-      "source": "GIGAZINE",
-      "publishedAt": "2026-05-25T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "9c9e6374db32"
-    },
-    {
-      "type": "release",
-      "title": "Catch up on the Dialogues stage at Google I/O 2026.",
-      "summary": "A recap of the 2026 I/O Dialogues, where leaders discuss the future of AI, quantum computing, robotics and creativity.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-dialogues-recap/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-05-22T18:00:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "3405d5d5834d"
-    },
-    {
-      "type": "release",
-      "title": "We’re announcing new community investments in Missouri.",
-      "summary": "We’re helping build the state’s next-generation workforce and investing in energy programs.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/missouri-programs/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-05-20T20:40:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "ed67995bed7d"
-    },
-    {
-      "type": "release",
-      "title": "100 things we announced at I/O 2026",
-      "summary": "We've been busy! Here’s a rundown of the top announcements, launches and demos at I/O 2026.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-05-20T19:30:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "02632956ebdc"
-    },
-    {
-      "type": "release",
-      "title": "A new experiment brings better group meetings to Google Beam",
-      "summary": "See and hear your colleagues in true-to-life size and sound, making hybrid meetings feel more inclusive and connected.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-beam-group-meetings/",
-      "source": "Google / DeepMind Official",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "publishedAt": "2026-05-20T16:45:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "369fda15542c"
-    },
-    {
-      "type": "release",
-      "title": "Google just redesigned the search box for the first time in 25 years â hereâs why it matters more than you think.",
-      "summary": "For a quarter century, the Google search box has been one of the most recognizable interfaces in computing: a thin white rectangle, a blinking cursor, a few typed words, and a list of blue links. On Tuesday, Google will formally retire that paradigm.At its ann",
-      "url": "https://venturebeat.com/technology/google-just-redesigned-the-search-box-for-the-first-time-in-25-years-heres-why-it-matters-more-than-you-think",
-      "source": "VentureBeat AI",
-      "sourceUrl": "https://venturebeat.com/category/ai/feed/",
-      "publishedAt": "2026-05-19T17:45:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 74,
-        "tier": "major",
-        "tierLabel": "大手メディア",
-        "warning": null
-      },
-      "id": "3d6d30af3414"
-    },
-    {
-      "type": "release",
-      "title": "BEC，予防医療を，物語に変える。全身スキャンxAIの予防医療サービス「AI Dock」を今夏提供開始予定 - インナビネット",
-      "summary": "BEC，予防医療を，物語に変える。全身スキャンxAIの予防医療サービス「AI Dock」を今夏提供開始予定 インナビネット",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SSDgweFlYM2t6ZGxTbFVlUFVHUW9WS3Yzcml3bmZXYmVKenJTZVdIZjBmX2t4cDU2LUY3ZWx5N0FhU19pQ0oxaG9kY0U5YlFfYnN5emFuekFJbTNqejd6NGZSX0xDbE9YMkE?oc=5",
-      "source": "インナビネット",
-      "publishedAt": "2026-05-19T07:00:00+00:00",
-      "aiTags": [
-        "grok"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "f8f830c96db6"
-    },
-    {
-      "type": "news",
-      "title": "xAIがAIアシスタントGrokのために「スキル」機能を導入 - Binance",
-      "summary": "xAIがAIアシスタントGrokのために「スキル」機能を導入 Binance",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PNkdpdTA3UHh1U1FsYm4xNFVBT2NlakdDemZwU1h5M1kyZFRuMXc2bEx6dUtNdEZHc1F2R0VWNmJma09WQ2tuU2lLYnZCUzdNbEx5U09kdm5mQkV2Y3NHNGJqSHY?oc=5",
-      "source": "Binance",
-      "publishedAt": "2026-05-18T07:00:00+00:00",
-      "aiTags": [
-        "grok"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "e902bbbd5a53"
-    },
-    {
-      "type": "news",
-      "title": "xAIが「Grok Build」でコーディングエージェント市場へ本格参入、300ドルの高価格帯が示す戦略的意図 - XenoSpectrum",
-      "summary": "xAIが「Grok Build」でコーディングエージェント市場へ本格参入、300ドルの高価格帯が示す戦略的意図 XenoSpectrum",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yR2JQaXUyLUZOdXRJdDdfdEFfNkNnWjZLQ3pYVTY0Wk5PbjBpYlFPaTlkODZkdFRrUVUwd3haYXJTQ2FXUHpVMWExc0lmWVhjUzRpZ1RVYWhCaDRQWXVZem9FdUtSR0VGTVhFZmFn?oc=5",
-      "source": "XenoSpectrum",
-      "publishedAt": "2026-05-16T07:00:00+00:00",
-      "aiTags": [
-        "grok"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "d9e7cd44d46a"
-    },
-    {
-      "type": "news",
-      "title": "OpenAIの「Deploy Co」やAnthropicの新会社が日本国内のSIerに与える影響 - ZDNET Japan",
-      "summary": "OpenAIの「Deploy Co」やAnthropicの新会社が日本国内のSIerに与える影響 ZDNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yQkRGUy01VkNnR2kyekpvek5qSmxRVGlhZm1aS0d1Sm03S2hOZkZtNnJ3STl2eGRYcGRGQ1h3dHI2cFA3RmF4QS1HdHg0SnFSRFhR?oc=5",
-      "source": "ZDNET Japan",
-      "publishedAt": "2026-05-13T07:00:00+00:00",
-      "aiTags": [
-        "claude",
-        "openai"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "4badccc0e052"
-    },
-    {
-      "type": "compare",
-      "title": "MetaのWebXR開発ツール「IWSDK」がAIエージェント対応、Claude Code、Codex等と連携し開発を自動化 - Mogura VR",
-      "summary": "MetaのWebXR開発ツール「IWSDK」がAIエージェント対応、Claude Code、Codex等と連携し開発を自動化 Mogura VR",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KeG5SREI0cl9aSHktRnBDTTFNRDktbXpNMnpsWnNtR09fNVVScHZYQTVPeFRsdC1nbHE3eDU2RjNGZi1EeDZlbkd5eHY5MTBjMXBNajF4Tm4tUQ?oc=5",
-      "source": "Mogura VR",
-      "publishedAt": "2026-05-13T07:00:00+00:00",
-      "aiTags": [
-        "claude",
-        "openai"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "82bf9a75b02f"
-    },
-    {
-      "type": "news",
-      "title": "Mini Shai-Hulud Is Back：新たなサプライチェーン攻撃がTanStackやMistral AIのパッケージを襲撃 - 株式会社マキナレコード",
-      "summary": "Mini Shai-Hulud Is Back：新たなサプライチェーン攻撃がTanStackやMistral AIのパッケージを襲撃 株式会社マキナレコード",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOVZNeWhZX3FCR1RSM2N0RGZVeXk5RVc2UGw3azZqcjA0VFk3TDl4dXE0V2p1QkxoTzQ1ckpNNEtlOFF1MUdrWkI5elppSFoydWNGbjQza1VtLUVHZ0MwNms4QUtOR0ZFS1dTSGRtZmU4bnhKWnl1clVrWWdSRmVndGZTdnE?oc=5",
-      "source": "株式会社マキナレコード",
-      "publishedAt": "2026-05-13T07:00:00+00:00",
-      "aiTags": [
-        "mistral"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "08e4e2c52362"
-    },
-    {
-      "type": "release",
-      "title": "「脆弱性が多すぎて手が回らない」をAIで解決 Claudeでリスクを判定する新機能発表 - キーマンズネット",
-      "summary": "「脆弱性が多すぎて手が回らない」をAIで解決 Claudeでリスクを判定する新機能発表 キーマンズネット",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IT1AyR005MTlJVFFIV29FT1dPVUQ1blNkV1ZIT3BSazYyeXR0LTBOa2pOaXZtY0ZGUC1fNmI2ZXNBLWlHcXdlcUNab3FyZl9PamNwbDdRaWd0Qm8tdlU0S0x3MXpfaDlB?oc=5",
-      "source": "キーマンズネット",
-      "publishedAt": "2026-05-11T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "60fc9a1c8b89"
-    },
-    {
-      "type": "release",
-      "title": "Anthropic、Claude Opus 4.7を搭載した新デザインツール「Claude Design」リリース - AIsmiley",
-      "summary": "Anthropic、Claude Opus 4.7を搭載した新デザインツール「Claude Design」リリース AIsmiley",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwWW0xTXJtb1dieXI4UGpIeUh2S1VKalkxckhQQTdyV1RuV3BNNmNvcmdYTnpFeDNfdExJZVVZbTU4VzdNajJFRHFNTzFTUE5Md29VajhaYkVhS2JfYW9RSXJOc0oxZ0ZiYk5kQkVEcVc?oc=5",
-      "source": "AIsmiley",
-      "publishedAt": "2026-05-07T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "e79def76e32c"
-    },
-    {
-      "type": "news",
-      "title": "Claudeのエージェントを自己改善させる機能「ドリーミング」が登場 - GIGAZINE",
-      "summary": "Claudeのエージェントを自己改善させる機能「ドリーミング」が登場 GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiSTAwd2ZRSGJHOVJ1MTFoTFJPVWl6UVAxLWk4aDV2ZldnOHFfMG1ldF9ielFqSGNIWm1WeE9od0g1VFBNSDRoQnd3Mzh4SVJxM1FxemJJeEJjalFHMHFYYg?oc=5",
-      "source": "GIGAZINE",
-      "publishedAt": "2026-05-07T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "85ef239a28c7"
-    },
-    {
-      "type": "compare",
-      "title": "Stella AI、xAI社の最新AIモデル「Grok 4.3」に対応 - PR TIMES",
-      "summary": "Stella AI、xAI社の最新AIモデル「Grok 4.3」に対応 PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xV3FsQU5OMVhJZU1GR184bFlBOFVNNGxoYUtHalg1RTg5SWgwbUZoMjVfenUycHBWQ000MkZXcXpLdTNVRmNTVWRYenNVS2dSU2EyRDE5MFg2SksyNENnSGdnVldFVHhnMnc?oc=5",
-      "source": "PR TIMES",
-      "publishedAt": "2026-05-07T07:00:00+00:00",
-      "aiTags": [
-        "grok"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "889f54e63589"
-    },
-    {
-      "type": "news",
-      "title": "xAI「Custom Voices」発表 1分の音声で本人クローン、二段階検証で他人の声を構造的に防ぐ - innovaTopia",
-      "summary": "xAI「Custom Voices」発表 1分の音声で本人クローン、二段階検証で他人の声を構造的に防ぐ innovaTopia",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uRDIxa3VEbHgzM3BIR25IQllYWlF1MWNhVkRzWW1fVmFqWmxhdklrZUZiWi1EclV3cmlVc25nQ002NXB5b2hXaUpJMEo2bVdyeVBN?oc=5",
-      "source": "innovaTopia",
-      "publishedAt": "2026-05-04T07:00:00+00:00",
-      "aiTags": [
-        "grok"
-      ],
-      "language": "ja",
-      "difficulty": "advanced",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "2c821ea3fc4a"
-    },
-    {
-      "type": "tips",
-      "title": "エージェントAI「Manus」の使い方。調査もアプリ作成もこなせるMetaも欲しがった高い実力 - Business Insider Japan",
-      "summary": "エージェントAI「Manus」の使い方。調査もアプリ作成もこなせるMetaも欲しがった高い実力 Business Insider Japan",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DdXgzNWlaMjRqZDBqbm83V1VUWlVlVGdDU3VhY3F2Y250U25CN2Nfb3NhemVIY0JJbElyTHFYQ1ppZFpSNi14Vm8xRzZLLS14eEVqZGJPRXFyd2pYd3EyVHN5YUM3VVViTHFTZktZMGJicUdDV3JoUjJB?oc=5",
-      "source": "Business Insider Japan",
-      "publishedAt": "2026-05-03T07:00:00+00:00",
-      "aiTags": [
-        "manus"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "0b3a9e1d6363"
-    },
-    {
-      "type": "release",
-      "title": "「中国最強AI」の性能は偽装か。米政府の未公開テストが暴いたDeepSeek V4 Pro“8ヶ月の遅れ”の真実 - XenoSpectrum",
-      "summary": "「中国最強AI」の性能は偽装か。米政府の未公開テストが暴いたDeepSeek V4 Pro“8ヶ月の遅れ”の真実 XenoSpectrum",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yakdFTkdhWW9zQXFNd3Zmdm80MVcxemd5LXBLQm1Tb01UV2hZbDU0RDBtbEtFdXRDYVUzakg3THdzOHAxRE5DOVhVeXROMGRDR1JrVUZ1VEpNTDBjRWlaMnB5dEZBSkswUk5JSVdhaklMSWs1OHBQMTlB?oc=5",
-      "source": "XenoSpectrum",
-      "publishedAt": "2026-05-03T07:00:00+00:00",
-      "aiTags": [
-        "deepseek"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "4eda465922ec"
-    },
-    {
-      "type": "release",
-      "title": "DeepSeek、新モデル「DeepSeek-V4」プレビュー版を公開。100万トークンのコンテキストに対応 - AIsmiley",
-      "summary": "DeepSeek、新モデル「DeepSeek-V4」プレビュー版を公開。100万トークンのコンテキストに対応 AIsmiley",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lXzdqeEliUDBwSV9scEEtT05XX3Y3Y1dVa19pWDlucWwtakIxUDN5c1VRUUtYbG5xN2k5TWtXUHdxbWF4UUxWM2R6ZW92NjJJUjVDNkstTFZIWDYxQlNsY3BZVnp4YllocXhZYW41SQ?oc=5",
-      "source": "AIsmiley",
-      "publishedAt": "2026-05-01T07:00:00+00:00",
-      "aiTags": [
-        "deepseek"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "fdd69a65b536"
-    },
-    {
-      "type": "news",
-      "title": "NEC「BluStellar Update」発表。Anthropicとの提携で描くAIネイティブ企業 - Biz/Zine",
-      "summary": "NEC「BluStellar Update」発表。Anthropicとの提携で描くAIネイティブ企業 Biz/Zine",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGRzZraWduVXIwTk1pSkRUdUJRU2NGbW1jeGxIZ3V1b1Y0Y21zWEFmLTVhRVpobmhPUDhjV1hyRWpQTmp6Q3YxTXc1bnd0aDhU?oc=5",
-      "source": "Biz/Zine",
-      "publishedAt": "2026-04-28T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 99,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "c13f6546181f"
-    },
-    {
-      "type": "news",
-      "title": "オールインワンAIツール「NitoAI」がOpenAI最新画像生成モデル「ChatGPT-images 2.0」に対応 - 共同通信PRワイヤー",
-      "summary": "オールインワンAIツール「NitoAI」がOpenAI最新画像生成モデル「ChatGPT-images 2.0」に対応 共同通信PRワイヤー",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ydW9pV01RczEyRmFJaHozUE5fNXJiQTd5T3BnaVlJRVJ4ZHNMaUVXNjNGemhrQW5NdVh3NlhLNkI4dVJRUl9rM3dzcUxzelRwbnEzRXEtUmg0cE0?oc=5",
-      "source": "共同通信PRワイヤー",
-      "publishedAt": "2026-04-28T07:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "6d3cbeea89eb"
-    },
-    {
-      "type": "compare",
-      "title": "グーグル社内に新たな亀裂が生じた。熱烈なClaudeユーザーとそうでない人たちの分断だ - Business Insider Japan",
-      "summary": "グーグル社内に新たな亀裂が生じた。熱烈なClaudeユーザーとそうでない人たちの分断だ Business Insider Japan",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdV94OUl4MjRaVldaN1lWTWk3cUthZmNadlpuZmJTWnlpZDQ5aWQ1MVMxWXQ4MUVsUXlxcW9YdXJOOXFzUXRob2g2cXM1UGNiM1ZPeGdZRjBOQmZWdGctMHVVQXVjZjA1Wm9oaHdFcW10WWN1bTZTUlhwOWtaZlFfbU9WQWhURnUyTW91OVp0UXRVYVY0YktkSQ?oc=5",
-      "source": "Business Insider Japan",
-      "publishedAt": "2026-04-24T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "d860cde49c88"
-    },
-    {
-      "type": "release",
-      "title": "中国のDeepSeekが待望のAIアップデートを公開、ベンチマーク結果は期待外れ - Yellow.com",
-      "summary": "中国のDeepSeekが待望のAIアップデートを公開、ベンチマーク結果は期待外れ Yellow.com",
-      "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPMktwSWxxeGlwaVZ3YU93aldXbmxfRW5XMVRMODhoNm82QzlmNTVwUUNHSGtTR3ZaeTJJbjVRRUIwMUVYWEFiYnVWSnZyOFE4cWdILW9wbjZOR05ZdXJyZ0N1SXJEam1FVHZIcThsbmJRd2RiS0xNa0Rfd0NkVmZOVXFPSUpOOGpwVC14amQzWnA0VVZ6QTNTZkxzeHBFNVk5S0tQRmp1Ul92Z095UkZxeGxEMU1zUUFSdTU4bmh3cGlncDdFbG1sTFBrWlhjM0t4X2F0TlJRR1Z0c0ljT1gwNm5hNjlUajl3RnEtZHdRQ05EcXFrT2JaajlJSjhCQUtLVVhmQlV2XzNQV05iWTNGZW5YcWVOSkk5VnNoQ05JRXRTTDd2Y1BQVEZXZmY1Z2toWmRpaGViSFNwM2lJMXhjTGZHWGQtM1lfZkw2M05ZeE8wUlVsQy1xQ3FucVJ5bVVaYTloOUt1NkhMbTNCNHRtOWFkVnpnX0w2bnhaVWZrWXRteW1EQ2ViLWw4VDNLVzBzNzdHRDRPVVptT0RoWmNhclhEeGJIbFdqeUw4emJBVl9TVWNqaVE?oc=5",
-      "source": "Yellow.com",
-      "publishedAt": "2026-04-24T07:00:00+00:00",
-      "aiTags": [
-        "deepseek"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "f8d0df6181ea"
-    },
-    {
-      "type": "news",
-      "title": "NEC、Anthropic連携「BluStellar Update」で売上1.3兆円成長狙う--全シナリオをAI化 - ZDNET Japan",
-      "summary": "NEC、Anthropic連携「BluStellar Update」で売上1.3兆円成長狙う--全シナリオをAI化 ZDNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0za3hkR3RHWEthZGtIek4tMG5aeXNNUXIzN0VudVA3eWthWHJKNnRrOFNfQWxZeUVKME1UcjM5RWN3VnBQOTFuWG5DX3daMUlmV3Zr?oc=5",
-      "source": "ZDNET Japan",
-      "publishedAt": "2026-04-24T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 99,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "62d86fa638c2"
-    },
-    {
-      "type": "tips",
-      "title": "「Claude Cowork」5つの使い方。定型業務を丸ごとAIに任せてみる - PC Watch",
-      "summary": "「Claude Cowork」5つの使い方。定型業務を丸ごとAIに任せてみる PC Watch",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDTll3ZWxXc2VnVlVMUnRlQVN1a2oxSlpXUTltNGR3YVJxR3BnbGI2UnVEYUJFRVhVNlhtUHhxRnZwbTlGdlBtcHpxQW9KelBMdGxaWXNYUERIemNVa05oRDFMZ3Y5NmpOSHdtSVVkUQ?oc=5",
-      "source": "PC Watch",
-      "publishedAt": "2026-04-22T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 99,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "b7ddbc082f2b"
-    },
-    {
-      "type": "news",
-      "title": "OpenAI、Codexを「OS全体を自律操作するエージェント」へと進化——Claude Codeに対抗する”スーパーアプリ”への第一歩 - XenoSpectrum",
-      "summary": "OpenAI、Codexを「OS全体を自律操作するエージェント」へと進化——Claude Codeに対抗する”スーパーアプリ”への第一歩 XenoSpectrum",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLS0hLVGJnbUxmT1ZZcjRORWtnMVBiU0d2TmxyUHNuTWZWRVhyUVhuZ0x3MmFnV0tiZ1YwbkV0SFNMUjM3NXhHSllmMjM1OFFTYmo1cUhJZUdjVHhUV1dZNVJYVHdJSUVOVTRqdw?oc=5",
-      "source": "XenoSpectrum",
-      "publishedAt": "2026-04-17T07:00:00+00:00",
-      "aiTags": [
-        "claude",
-        "openai"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "996ae0b56f32"
-    },
-    {
-      "type": "news",
-      "title": "スターバックスはChatGPTをあなたのパーソナルバリスタへと変えつつある - Business Insider Japan",
-      "summary": "スターバックスはChatGPTをあなたのパーソナルバリスタへと変えつつある Business Insider Japan",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSVJrMUEtcmtTQXoxYXhQZ1BZQjZVNmVLYXZfNmhWQURPQ1VuWXZsWjRXalNnTDMwTXhGc3BrYnUxbUFtbXBHOWJybmJKUzdSV05ZY0FIcHVMRDN5ODFTTHpSdmlueHZYVl85amY0VkZiT29rYUtIQUhoNnBGd2ItS3pIeTVfclhGOVJBdVQ1cEhPcHk2UG5FYUtzeXcweUNSVHM3ZjhB?oc=5",
-      "source": "Business Insider Japan",
-      "publishedAt": "2026-04-16T07:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "650ce0a31977"
-    },
-    {
-      "type": "news",
-      "title": "米Anthropic社の生成AI「Claude」のリセラー契約を締結（2026年04月16日） | CTC - ctc-g.co.jp",
-      "summary": "米Anthropic社の生成AI「Claude」のリセラー契約を締結（2026年04月16日） | CTC ctc-g.co.jp",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5udHplbHBCcmZFZUVUamVpbndsVkMtbHdtdi1CLWNEcHllRXI1VWdzY3dWV0NRUEZTNE1HeFptU01iWXpfYmMtVU50SlNaQjVLQzhZSXJjc2Rub1pUU0hKNGlLOVM0MW8?oc=5",
-      "source": "ctc-g.co.jp",
-      "publishedAt": "2026-04-16T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "fc535b944acd"
-    },
-    {
-      "type": "news",
-      "title": "Claude Mythos／Anthropicの新AIが世界の金融機関を揺るがす - innovaTopia",
-      "summary": "Claude Mythos／Anthropicの新AIが世界の金融機関を揺るがす innovaTopia",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VbEk0VVRlM3JEMnZOd1FlV2FSdlNEMlNDXzctSEJIQTJYSURSZDBtVEwyOXBHSGhaSDFvQkx6ZmlNZExVUzBHWGxlalhvNXlDV29MVGVUZ1JQcDBTNUNGQ0FXcEVaQU52ZWJr?oc=5",
-      "source": "innovaTopia",
-      "publishedAt": "2026-04-16T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "fa7c56021c98"
-    },
-    {
-      "type": "news",
-      "title": "Google Gemini がついに「Notebooks」機能を実装、ChatGPT および Claude とのギャップを解消 - BigGo ファイナンス",
-      "summary": "Google Gemini がついに「Notebooks」機能を実装、ChatGPT および Claude とのギャップを解消 BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAySU4tZnlsUjI3Mm9aUlM3TDFqVkpjREV1TFVBU1hsLWFzT056cF85Vk9ZUU9XNGpKSGpvcnp1X2FVbEJxN2hTTXFRUF8zSnZJZTdLbEp1SnRZb0MybVBfSFA2VGZOcHZOb2N5N1dfZEtuekVfZVZBeG1YU1pPdDg?oc=5",
-      "source": "BigGo ファイナンス",
-      "publishedAt": "2026-04-11T07:00:00+00:00",
-      "aiTags": [
-        "claude",
-        "openai",
-        "gemini"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "ea9961c63744"
-    },
-    {
-      "type": "tips",
-      "title": "第905回 新年度特別企画 llama.cppでコマンドラインベースのローカルLLM入門［VRAM容量別編］ - gihyo.jp",
-      "summary": "第905回 新年度特別企画 llama.cppでコマンドラインベースのローカルLLM入門［VRAM容量別編］ gihyo.jp",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qOE5yTzgtc0VPVVJDakZQS0JjMndQMnlrR0c5V1QzYlhCNnFfdGFBZS1mNzN3UU1UOE00ZjF1TDM0Z1Q3Z096UF91ZThHalF5bk1odXlBYU5adnBHRlYtXw?oc=5",
-      "source": "gihyo.jp",
-      "publishedAt": "2026-04-01T07:00:00+00:00",
-      "aiTags": [
-        "llama"
-      ],
-      "language": "ja",
-      "difficulty": "beginner",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "cdbdf3298bf0"
-    },
-    {
-      "type": "compare",
-      "title": "GLOBAL LAW UPDATE 米国の最新法制度動向(AI・データ保護・プライバシー関連)ー米国でも進むGrok(xAI社)規制・AI規制をめぐって繰り広げられる政府と州の対立 - BUSINESS LAWYERS",
-      "summary": "GLOBAL LAW UPDATE 米国の最新法制度動向(AI・データ保護・プライバシー関連)ー米国でも進むGrok(xAI社)規制・AI規制をめぐって繰り広げられる政府と州の対立 BUSINESS LAWYERS",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ0NoYi1LTUE0b0RKcE9wcFlxRFdSN1RVRTVWV2RGWElJMXZvbVBqaENBV2NVZm1KTG9BdTgxN05OdGZrVktpVjhVSHk4WC1rT1RtNnZ3RlJoTmxqZ01UbmtxM1E3ck45SkpKUHhMdkpLYWs2Uzl1TzA5cnNldktyejM4dG5SZ3ZReHVJX0VVNGwzUzI5OXRlb0dxMnpQUDI3UkNicW1ZUWJ1V2kySXQwWEtR?oc=5",
-      "source": "BUSINESS LAWYERS",
-      "publishedAt": "2026-03-31T07:00:00+00:00",
-      "aiTags": [
-        "grok"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "305d09bd765a"
-    },
-    {
-      "type": "news",
-      "title": "Google Gemini、新しい「メモリのインポート」機能でAIの壁を打破 - BigGo ファイナンス",
-      "summary": "Google Gemini、新しい「メモリのインポート」機能でAIの壁を打破 BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYnVVdkFqWFU3NXNoUzFVMDkwdVYzZWxEUmVORmxTUXVadnhDVzNVc1VFZkxlclZRV0JLQkpoOFlHUW9ERm9oTzRZdFlJdHJ1V3B3Q2FRcEd5NVhka0VNQ2dXWFFQeHdFNmVQdUl4SHFpbWxqOVFrRzRvNzAzSUYwOTNjVFA0eDQ?oc=5",
-      "source": "BigGo ファイナンス",
-      "publishedAt": "2026-03-28T07:00:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "d925a52c8b8d"
-    },
-    {
-      "type": "news",
-      "title": "ChatGPTのアダルトモードが「無期限延期」に - GIGAZINE",
-      "summary": "ChatGPTのアダルトモードが「無期限延期」に GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GbzJhUlY3YTRHUVk5QWc0QmNMcTFoajk5ZEtDdzV3Q1h5OEozZmRtcEl4NTc1U1F6YVRkcmk1SnVGekVJQkxnVGh6ZlZQc3NDQXF5dndnNmFlQ29KVUZrbjRnbm5tb21OMGptcjJuT2JhYVhocUFLMVBJQQ?oc=5",
-      "source": "GIGAZINE",
-      "publishedAt": "2026-03-27T07:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "300f4715486b"
-    },
-    {
-      "type": "news",
-      "title": "OpenAI Foundation の最新情報 - OpenAI",
-      "summary": "OpenAI Foundation の最新情報 OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcWZCY2N2SEtjTzF4ZkxFR1RjeUQ2QVFjVlgyNFVYVXp5QVQzQ2JmbFkyREtUZWx1WnY5ZUpXYVJhWHE3bFJZYXUzVnhRQnZoeWFGMFNxS0NjTXdsMmUzaG1KLWpZVURDemdIU1pmb1E?oc=5",
-      "source": "OpenAI",
-      "publishedAt": "2026-03-24T07:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "98a4bac0a50e"
-    },
-    {
-      "type": "tips",
-      "title": "【完全版】Manus(マナス)でインスタ運用を自動化！インフルエンサー・副業向けの使い方ガイド - istep.click",
-      "summary": "【完全版】Manus(マナス)でインスタ運用を自動化！インフルエンサー・副業向けの使い方ガイド istep.click",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CRTh6LVpQdHlGeTJnaGRfSldOT05PU2F0SmxBNXB2WWdJa2xVOEQ1czEyUWhOeVBsenoxX2t6SHZHSXlTTGlLY0pB?oc=5",
-      "source": "istep.click",
-      "publishedAt": "2026-03-24T07:00:00+00:00",
-      "aiTags": [
-        "manus"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "72dbe233f961"
-    },
-    {
-      "type": "release",
-      "title": "Claude Coworkをスマホから操作できる新機能「Dispatch」 - Impress Watch",
-      "summary": "Claude Coworkをスマホから操作できる新機能「Dispatch」 Impress Watch",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxTkoxU2V1Y2xvU0RtUlVHVUxSZHpmUFpmbDViYm5DTlA2NTRseXZPZlJ2cnhiWjhadGdhSV9HamlPSzllOVhzc1EtRVd6ekkzdVhSQVJpd0tlempKZzAwRVBUQU0?oc=5",
-      "source": "Impress Watch",
-      "publishedAt": "2026-03-19T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "a2f5071000e4"
-    },
-    {
-      "type": "news",
-      "title": "楽天 AI 3.0はDeepSeekがベースか-危険性やリスクを解説|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "summary": "楽天 AI 3.0はDeepSeekがベースか-危険性やリスクを解説|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaE1hNmR5ekE5V2Y1bUt0bVZUdDNRRU1lUGltcjZTdE1WVEJmZk5WRXAtemUxbUtIbmVVRDRoVHpDLXZRa2lIS0FDMHd3UTNmWDR2M3RkLTZYZFZQV1RDcjVJNHY4MHU1U2NSWWFtTzV6TFdIVEZzQmRmdVd4a0VzelJKMHBpekM1V3oydGU1b1piNl9qOHRJ?oc=5",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-03-19T07:00:00+00:00",
-      "aiTags": [
-        "deepseek"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "8908e9d16aa1"
-    },
-    {
-      "type": "news",
-      "title": "Google Gemini が ChatGPT スタイルの会話ブランチ（分岐）機能を導入へ - BigGo ファイナンス",
-      "summary": "Google Gemini が ChatGPT スタイルの会話ブランチ（分岐）機能を導入へ BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHhBc3NYSlc0dG1CMDNvTEUteUZDeXRRYUc1emlCSlBJWFEzWjBrdmZ2dzdDRnhhMC1OaGN2T1RuVDk3Q201UXhkbVhmZ1N5eGI1bFRPVFVCN2Z4aTZOczl6RTlrdzVpdHQzMmwxdHdMVzEwVTBPb2xFNzRxT19PeTlKQmxHTnY4?oc=5",
-      "source": "BigGo ファイナンス",
-      "publishedAt": "2026-03-17T07:00:00+00:00",
-      "aiTags": [
-        "openai",
-        "gemini"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "e298e8f95e2c"
-    },
-    {
-      "type": "release",
-      "title": "汎用AIエージェント「Manus」に新機能「My Computer」、ローカルPC上の作業も任せられるように - 窓の杜",
-      "summary": "汎用AIエージェント「Manus」に新機能「My Computer」、ローカルPC上の作業も任せられるように 窓の杜",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HYjlyd3dsSm1FeVphTmJZTld1MEVGYnVxZ05KNFNQYnd6QlJCZ3RNejRJWmwzQkJWN0J5OTR2ekFCcVFpRmhIRUtkb3g0RGs3aVVSdTMzMy1UOVF4anVEaEIxU3ZQMnQ1?oc=5",
-      "source": "窓の杜",
-      "publishedAt": "2026-03-17T07:00:00+00:00",
-      "aiTags": [
-        "manus"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "1cfb624382f7"
-    },
-    {
-      "type": "release",
-      "title": "シンガーソングライターXAI（読み：サイ） 新曲『春風』配信リリース・リリックビデオ公開 & 新アー写解禁 - 共同通信PRワイヤー",
-      "summary": "シンガーソングライターXAI（読み：サイ） 新曲『春風』配信リリース・リリックビデオ公開 & 新アー写解禁 共同通信PRワイヤー",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Tm9SczB3enBLNHROdnUwSFdnVHNEQXVfYkhCNjB6ZWhrQ2VPNjlSQWdpU0FwVlBjZV9YM2plTEtRME1oRDBEQWNNYUxKNTJaMDMxRzNtanFLUVk?oc=5",
-      "source": "共同通信PRワイヤー",
-      "publishedAt": "2026-03-12T07:00:00+00:00",
-      "aiTags": [
-        "grok"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "dad49e36e019"
-    },
-    {
-      "type": "news",
-      "title": "Google’s Gemini “Codename: Wasabi”: App Teardown - jetstream.blog",
-      "summary": "Google’s Gemini “Codename: Wasabi”: App Teardown jetstream.blog",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Lek5pem5BcGtyOWJYWW1ST1J1b05GOVJfR09FLVVrYVhER0RqRFBRWHpDSjVqQUpRTktjNG9SS2JsVHRKSDcyOG05VVBSVmtMODBKOUVWQnRwLS1wY3pfMHAtMFNEYUZuNEktdnQwaG13QkFRdWd2WUZR?oc=5",
-      "source": "jetstream.blog",
-      "publishedAt": "2026-03-10T07:00:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "en",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "b0c7045802e5"
-    },
-    {
-      "type": "news",
-      "title": "Claude Codeにコードレビュー機能がリサーチプレビューとして追加 - gihyo.jp",
-      "summary": "Claude Codeにコードレビュー機能がリサーチプレビューとして追加 gihyo.jp",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zOThXTnA0SkNuSWZvUVVZemMwZkpwQTVDQ2ZHQkUwYlo5R0JuNUpyRkIwRVAxd2o5X2lCU05NYnl6MWtSV1k2ZDVJUnBIaklPLWhrUW16SEFiMlA2Q3NtWA?oc=5",
-      "source": "gihyo.jp",
-      "publishedAt": "2026-03-10T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "d1bd6dd02542"
-    },
-    {
-      "type": "news",
-      "title": "Anthropicがプルリクエストのバグを自動検出する「Code Review」を発表、1回あたりのトークン使用量は平均2400円分から - GIGAZINE",
-      "summary": "Anthropicがプルリクエストのバグを自動検出する「Code Review」を発表、1回あたりのトークン使用量は平均2400円分から GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lakMxR1NzRWN6YUREeXNnTW0zbU9HOXU2a2hDMkZOWHl6TnhNWURKXzlQQk5kbWNIR3NTblZqRS1La19yOFpCUjVNTll5TFB6aFFyQ3JYS2lLMDl5TjhKNHpqalB1OG5r?oc=5",
-      "source": "GIGAZINE",
-      "publishedAt": "2026-03-10T07:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "d12be5a3e246"
-    },
-    {
-      "type": "news",
-      "title": "X の新しい「Grok ブロッカー」機能、AI による画像操作に対する気休め程度の保護しか提供せず - BigGo ファイナンス",
-      "summary": "X の新しい「Grok ブロッカー」機能、AI による画像操作に対する気休め程度の保護しか提供せず BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZjVnbW9ka0RzcnJ1b3dNblFBUm5rcTdRaFRTd24tWXFnOUdMUHVXUDNRSExqVHIxWGlzMDQ1SDEzMHBxTkpUODV0U2h0aFljWVZEZm9wRkRlcko0Q0lpTFNqbE9KSl9qQ1YtanJ1Rld1REpEYVlfOG5CTWtORTBvOWZSLXQyUjJHTXVJNXVzQjA?oc=5",
-      "source": "BigGo ファイナンス",
-      "publishedAt": "2026-03-09T07:00:00+00:00",
-      "aiTags": [
-        "grok"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 99,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "0eabbe85d73c"
-    },
-    {
-      "type": "news",
-      "title": "米国防省にハブられたAnthropic。同情の後押しでClaudeがChatGPT抜く - Gizmodo",
-      "summary": "米国防省にハブられたAnthropic。同情の後押しでClaudeがChatGPT抜く Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNmtMam92dXRBSWtId3d0MnF6RFFIY0gwWTVDUFFYbE5rZklxVld6MEllRlctUjhKVk1pd2M5TXhtZS1TWkQtVUxVaXFYLW5tM0lOSGZ1dkZVelppckw5UjNkakNTVEhLR3cyNk9fQ0R6YlVCS1IxcGpZSjIwcXo0d1I3QXVrbjZPNGtzaE1BeFU5ZDd1THR1U3MtTHZJbmhkUmNsRHdDNGhxS2xqa2cwSEhDeU8tMUZhTk8w?oc=5",
-      "source": "Gizmodo",
-      "publishedAt": "2026-03-08T08:00:00+00:00",
-      "aiTags": [
-        "claude",
-        "openai"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "489b89bd2be3"
-    },
-    {
-      "type": "news",
-      "title": "タタ・グループとOpenAI、インドおよび世界においてAI変革の推進を目指し、パートナーシップを締結 - Tata Consultancy Services",
-      "summary": "タタ・グループとOpenAI、インドおよび世界においてAI変革の推進を目指し、パートナーシップを締結 Tata Consultancy Services",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYUdmaW5UeHptR2s5ckRMZnhRMXdhMVNhb256MlZhdkoyR1h4c2RlbldNZ3c0U0RfMHpIeDExUU10WWN1TmtudmFNZjZvLWpOT3Q1UWdIYWdCaURPWHlkbXhjc1Eya2N1aTJEYThYdWQ4QmhMb1NSbWgxdlI4bjFOaWtLS1BKcTlENWVyMFg0ZGtRbXpORngySm9MUm91U3lIRkZHaGJQaTJrWklBWHFPSUItOHBJbVYtMUVkUktKYVVtRVR1V29xSVg2czhqNktwOTFTVThacG5ScGlGSVZQVWV3Qkw2WVdXT2c?oc=5",
-      "source": "Tata Consultancy Services",
-      "publishedAt": "2026-03-03T08:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "52086dd66971"
-    },
-    {
-      "type": "release",
-      "title": "AnthropicがコーディングAI「Claude Code」向けリモートコントロール機能を提供開始、PCで開始したセッションをスマートフォンから操作可能に - GIGAZINE",
-      "summary": "AnthropicがコーディングAI「Claude Code」向けリモートコントロール機能を提供開始、PCで開始したセッションをスマートフォンから操作可能に GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkWXVGRlltVkJyeG5qUzNLWHBpMTRqTjgzRnJNOXZVNlVCZXJ6c01KWVRMcDZmTW03NVRBTVRaMVhTNjMteVQwY1NzaTE4cmhXdkpnekZzU29qQUJDNWFOX2xLcDBOSkNVTjI0MDU4WQ?oc=5",
-      "source": "GIGAZINE",
-      "publishedAt": "2026-02-25T08:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "a87a16a1172c"
-    },
-    {
-      "type": "news",
-      "title": "Claude Code、スマホで遠隔操作可能に 犬の散歩をしながら作業ができる - ASCII.jp",
-      "summary": "Claude Code、スマホで遠隔操作可能に 犬の散歩をしながら作業ができる ASCII.jp",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rYUdac2lfR2RacllocEJ3TXlLbTFvcEFpR0pRVHA2UFNibzJXTkpFODZhMk1YYUhCWU1TMG05OWxGcTJTdmJvY1dybFZ4UmRwUGo4Xw?oc=5",
-      "source": "ASCII.jp",
-      "publishedAt": "2026-02-25T08:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "697294fc5656"
-    },
-    {
-      "type": "release",
-      "title": "Gemini新機能「プロジェクト」パーソナライズ設定内部実装 - jetstream.blog",
-      "summary": "Gemini新機能「プロジェクト」パーソナライズ設定内部実装 jetstream.blog",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQzJnQ0ZIZE9SR3FHQXpkSmRzSzR4N2dDYXdSWk9MZUk4Y292aGM4MHNqT0dOZVlTOG9hOGhveXJUeWpNdll4ejVSLVI3NGxneUVLQzZXcFBxWGVOSG1aM0NzX0JIMTZ1a2VBLVZFX1lHbnRrb1VadFlqSmoxb1hUNm5yNA?oc=5",
-      "source": "jetstream.blog",
-      "publishedAt": "2026-02-13T08:00:00+00:00",
-      "aiTags": [
-        "gemini"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "7a5fcd43cf37"
-    },
-    {
-      "type": "news",
-      "title": "AIに作業を丸投げできる「Claude Cowork」がWindows対応 - Impress Watch",
-      "summary": "AIに作業を丸投げできる「Claude Cowork」がWindows対応 Impress Watch",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KdkR5RGRZZXNuOWtLWVNMbk8xQ083R2RWWldqcEZ0c1dUNE9jcE1zaHFFNklUUXVQVV9GZ3kyVXdJb2Q4UEtadWF3dmFnOUFfd0JGREZ6TS1wNUZqSm1tT2RadFQ?oc=5",
-      "source": "Impress Watch",
-      "publishedAt": "2026-02-12T08:00:00+00:00",
-      "aiTags": [
-        "claude"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "a3852f5f76ec"
-    },
-    {
-      "type": "news",
-      "title": "OpenAIが性差別を理由に安全担当ヴァイスプレジデントを解雇、「アダルトモード」とも関係あり？ - GIGAZINE",
-      "summary": "OpenAIが性差別を理由に安全担当ヴァイスプレジデントを解雇、「アダルトモード」とも関係あり？ GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KS1hMNFM0d1BVQUcxaG0zMFpROFBRMDdKbWdjdVkwQmdPeF84cXcxSjZTLXA4UFd1X2NVZHFHZ3E4bVFXMHVwWlJzdmcwLW9yU0dLcHBNbklOREM1bXRuci0zY3BHYk1idXAtZkV6ZFQ1RE1mOU9FUEE2T0ZmN00?oc=5",
-      "source": "GIGAZINE",
-      "publishedAt": "2026-02-11T08:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 96,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "1490175d33e9"
-    },
-    {
-      "type": "release",
-      "title": "dentsu Japan、OpenAIとの戦略的連携でAI時代のマーケティング変革を推進 | 電通グループのプレスリリース - 共同通信PRワイヤー",
-      "summary": "dentsu Japan、OpenAIとの戦略的連携でAI時代のマーケティング変革を推進 | 電通グループのプレスリリース 共同通信PRワイヤー",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84Q3E2X200dEpMTWl5MGdPM2xRVExDd01lZ1NFYkU2ZjZSQjFaWlgzdC1fWUZuYWFyd2NSUGNrU1BtbjVlNTdNV1hwdFBlU1hBYmh4eXJDZ2p2dDQ?oc=5",
-      "source": "共同通信PRワイヤー",
-      "publishedAt": "2026-02-09T08:00:00+00:00",
-      "aiTags": [
-        "openai"
-      ],
-      "language": "ja",
-      "difficulty": "general",
-      "credibility": {
-        "score": 100,
-        "tier": "official",
-        "tierLabel": "公式",
-        "warning": null
-      },
-      "id": "3295b2986d2f"
     }
   ]
 }

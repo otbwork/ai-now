@@ -1,4 +1,4 @@
-const CACHE = 'ai-now-v2';
+const CACHE = 'ai-now-v3';
 const SHELL = [
   './',
   './index.html',

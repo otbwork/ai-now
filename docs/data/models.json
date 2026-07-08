@@ -1,8 +1,8 @@
 {
   "updatedAt": "2026-07-08",
-  "currency": "USD",
+  "currency": "JPY",
   "unit": "per 1M tokens",
-  "note": "料金・コンテキスト長は変動します。公式ページで検証した初期値を入れていますが、運用時は定期的に確認してください。不確かな欄は「要確認」としています。",
+  "note": "料金・コンテキスト長は変動します。価格は公式USD価格を 1 USD = 160円 の概算で日本円換算しています。不確かな欄は「要確認」としています。",
   "sources": [
     {
       "provider": "Anthropic",
@@ -30,9 +30,16 @@
       "model": "Claude Fable 5",
       "context": "1M tokens",
       "features": "最上位の広く利用可能なClaude。長時間エージェント、複雑な推論向け。",
-      "pricing": {"input": "$10", "output": "$50"},
+      "pricing": {
+        "input": "約1,600円",
+        "output": "約8,000円"
+      },
       "release": "2026-06-09",
-      "status": "official"
+      "status": "official",
+      "pricingUsd": {
+        "input": "$10",
+        "output": "$50"
+      }
     },
     {
       "id": "claude-opus-4-8",
@@ -40,9 +47,16 @@
       "model": "Claude Opus 4.8",
       "context": "1M tokens",
       "features": "複雑なエージェント型コーディング、企業用途向け。",
-      "pricing": {"input": "$5", "output": "$25"},
+      "pricing": {
+        "input": "約800円",
+        "output": "約4,000円"
+      },
       "release": "要確認",
-      "status": "official"
+      "status": "official",
+      "pricingUsd": {
+        "input": "$5",
+        "output": "$25"
+      }
     },
     {
       "id": "claude-sonnet-5",
@@ -50,9 +64,16 @@
       "model": "Claude Sonnet 5",
       "context": "1M tokens",
       "features": "速度と知能のバランス型。2026-08-31までは導入価格あり。",
-      "pricing": {"input": "$2 through 2026-08-31 / $3 after", "output": "$10 through 2026-08-31 / $15 after"},
+      "pricing": {
+        "input": "約320円 → 約480円",
+        "output": "約1,600円 → 約2,400円"
+      },
       "release": "要確認",
-      "status": "official"
+      "status": "official",
+      "pricingUsd": {
+        "input": "$2 through 2026-08-31 / $3 after",
+        "output": "$10 through 2026-08-31 / $15 after"
+      }
     },
     {
       "id": "claude-haiku-4-5",
@@ -60,9 +81,16 @@
       "model": "Claude Haiku 4.5",
       "context": "200k tokens",
       "features": "低コスト・高速。近フロンティア性能の軽量モデル。",
-      "pricing": {"input": "$1", "output": "$5"},
+      "pricing": {
+        "input": "約160円",
+        "output": "約800円"
+      },
       "release": "2025-10-01",
-      "status": "official"
+      "status": "official",
+      "pricingUsd": {
+        "input": "$1",
+        "output": "$5"
+      }
     },
     {
       "id": "gpt-5-5",
@@ -70,9 +98,16 @@
       "model": "GPT-5.5",
       "context": "1M tokens",
       "features": "複雑な推論・コーディング向けのフラッグシップ。",
-      "pricing": {"input": "$5", "output": "$30"},
+      "pricing": {
+        "input": "約800円",
+        "output": "約4,800円"
+      },
       "release": "要確認",
-      "status": "official"
+      "status": "official",
+      "pricingUsd": {
+        "input": "$5",
+        "output": "$30"
+      }
     },
     {
       "id": "gpt-5-4",
@@ -80,9 +115,16 @@
       "model": "GPT-5.4",
       "context": "1M tokens",
       "features": "コーディング・専門作業向けの比較的低コストなモデル。",
-      "pricing": {"input": "$2.50", "output": "$15"},
+      "pricing": {
+        "input": "約400円",
+        "output": "約2,400円"
+      },
       "release": "要確認",
-      "status": "official"
+      "status": "official",
+      "pricingUsd": {
+        "input": "$2.50",
+        "output": "$15"
+      }
     },
     {
       "id": "gpt-5-4-mini",
@@ -90,7 +132,10 @@
       "model": "GPT-5.4 mini",
       "context": "要確認",
       "features": "低レイテンシ・低コスト用途。価格は公式比較ページで要確認。",
-      "pricing": {"input": "要確認", "output": "要確認"},
+      "pricing": {
+        "input": "要確認",
+        "output": "要確認"
+      },
       "release": "要確認",
       "status": "needs_review"
     },
@@ -100,7 +145,10 @@
       "model": "o系 reasoning models",
       "context": "要確認",
       "features": "推論特化モデル群。現行ラインは公式モデル一覧で確認。",
-      "pricing": {"input": "要確認", "output": "要確認"},
+      "pricing": {
+        "input": "要確認",
+        "output": "要確認"
+      },
       "release": "要確認",
       "status": "needs_review"
     },
@@ -110,9 +158,16 @@
       "model": "Gemini 3.5 Flash",
       "context": "要確認",
       "features": "Googleの現行Stableモデル。エージェント・コーディング向けの高性能Flash系。",
-      "pricing": {"input": "$0.90 text/image/video", "output": "$5.40"},
+      "pricing": {
+        "input": "約144円 text/image/video",
+        "output": "約864円"
+      },
       "release": "2026-06-30時点でStable掲載",
-      "status": "official"
+      "status": "official",
+      "pricingUsd": {
+        "input": "$0.90 text/image/video",
+        "output": "$5.40"
+      }
     },
     {
       "id": "gemini-3-1-pro-preview",
@@ -120,9 +175,16 @@
       "model": "Gemini 3.1 Pro Preview",
       "context": "要確認",
       "features": "高度な知能、複雑な問題解決、エージェント・vibe coding用途。Preview。",
-      "pricing": {"input": "$1.25 <=200k / $2.50 >200k", "output": "$10 <=200k / $15 >200k"},
+      "pricing": {
+        "input": "約200円 <=200k / 約400円 >200k",
+        "output": "約1,600円 <=200k / 約2,400円 >200k"
+      },
       "release": "Preview",
-      "status": "official"
+      "status": "official",
+      "pricingUsd": {
+        "input": "$1.25 <=200k / $2.50 >200k",
+        "output": "$10 <=200k / $15 >200k"
+      }
     },
     {
       "id": "gemini-2-5-flash",
@@ -130,9 +192,16 @@
       "model": "Gemini 2.5 Flash",
       "context": "要確認",
       "features": "低レイテンシ・高ボリューム向けの価格性能モデル。",
-      "pricing": {"input": "$0.30 text/image/video", "output": "$2.50"},
+      "pricing": {
+        "input": "約48円 text/image/video",
+        "output": "約400円"
+      },
       "release": "要確認",
-      "status": "official"
+      "status": "official",
+      "pricingUsd": {
+        "input": "$0.30 text/image/video",
+        "output": "$2.50"
+      }
     },
     {
       "id": "deepseek-current",
@@ -140,7 +209,10 @@
       "model": "DeepSeek current models",
       "context": "要確認",
       "features": "推論・コーディング向け。公式ページで現行モデル名と価格を確認して編集。",
-      "pricing": {"input": "要確認", "output": "要確認"},
+      "pricing": {
+        "input": "要確認",
+        "output": "要確認"
+      },
       "release": "要確認",
       "status": "needs_review"
     },
@@ -150,7 +222,10 @@
       "model": "Grok current models",
       "context": "要確認",
       "features": "xAIの現行モデル。公式API docsで確認して編集。",
-      "pricing": {"input": "要確認", "output": "要確認"},
+      "pricing": {
+        "input": "要確認",
+        "output": "要確認"
+      },
       "release": "要確認",
       "status": "needs_review"
     },
@@ -160,7 +235,10 @@
       "model": "Llama current models",
       "context": "要確認",
       "features": "オープンウェイト系モデル。API料金ではなく提供基盤ごとに異なる。",
-      "pricing": {"input": "提供基盤に依存", "output": "提供基盤に依存"},
+      "pricing": {
+        "input": "提供基盤に依存",
+        "output": "提供基盤に依存"
+      },
       "release": "要確認",
       "status": "reference"
     },
@@ -170,7 +248,10 @@
       "model": "Mistral current models",
       "context": "要確認",
       "features": "欧州発の商用・オープンモデル群。公式La Plateformeで確認して編集。",
-      "pricing": {"input": "要確認", "output": "要確認"},
+      "pricing": {
+        "input": "要確認",
+        "output": "要確認"
+      },
       "release": "要確認",
       "status": "needs_review"
     }
@@ -186,5 +267,12 @@
       "release": "要確認",
       "source": "https://manus.im/"
     }
-  ]
+  ],
+  "fxRate": {
+    "base": "USD",
+    "quote": "JPY",
+    "rate": 160,
+    "checkedAt": "2026-07-08",
+    "note": "初期換算用の概算レート。正確な請求額は各社の公式USD価格と決済時為替で確認してください。"
+  }
 }

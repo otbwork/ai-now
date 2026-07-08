@@ -37,6 +37,9 @@ MAX_ITEMS = int(os.getenv("MAX_ITEMS", "120"))
 MAX_OFFICIAL_PER_FEED = int(os.getenv("MAX_OFFICIAL_PER_FEED", "20"))
 MAX_NEWS_PER_QUERY = int(os.getenv("MAX_NEWS_PER_QUERY", "18"))
 MAX_YOUTUBE_ITEMS = int(os.getenv("MAX_YOUTUBE_ITEMS", "60"))
+TRANSLATE_TO_JA = os.getenv("TRANSLATE_TO_JA", "1") != "0"
+SKIP_UNTRANSLATED_ENGLISH = os.getenv("SKIP_UNTRANSLATED_ENGLISH", "1") != "0"
+JAPAN_PRIORITY = os.getenv("JAPAN_PRIORITY", "1") != "0"
 
 YT_API_KEY = os.getenv("YT_API_KEY", "").strip()
 MIN_SUBSCRIBERS = int(os.getenv("MIN_SUBSCRIBERS", "30000"))
@@ -120,19 +123,40 @@ TRACKED_AIS = [
 
 MAJOR_MEDIA_RSS = [
     {
+        "name": "ITmedia AI+",
+        "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+        "tier": "major",
+        "region": "jp",
+    },
+    {
+        "name": "Impress Watch",
+        "url": "https://www.watch.impress.co.jp/data/rss/1.0/ipw/feed.rdf",
+        "tier": "major",
+        "region": "jp",
+    },
+    {
+        "name": "Publickey",
+        "url": "https://www.publickey1.jp/atom.xml",
+        "tier": "known",
+        "region": "jp",
+    },
+    {
         "name": "The Decoder",
         "url": "https://the-decoder.com/feed/",
         "tier": "major",
+        "region": "global",
     },
     {
         "name": "VentureBeat AI",
         "url": "https://venturebeat.com/category/ai/feed/",
         "tier": "major",
+        "region": "global",
     },
     {
         "name": "TechCrunch AI",
         "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
         "tier": "major",
+        "region": "global",
     },
 ]
 
@@ -197,6 +221,9 @@ MAJOR_DOMAINS = {
 }
 
 KNOWN_DOMAINS = {
+    "itmedia.co.jp",
+    "impress.co.jp",
+    "publickey1.jp",
     "zenn.dev",
     "qiita.com",
     "note.com",
@@ -272,6 +299,24 @@ DIFFICULTY_HINTS = {
     "advanced": ["advanced", "deep dive", "architecture", "benchmark", "eval", "上級", "検証", "徹底"],
 }
 
+JAPAN_SOURCE_HINTS = (
+    ".jp",
+    "日本",
+    "日経",
+    "ITmedia",
+    "Impress",
+    "ASCII",
+    "GIGAZINE",
+    "Publickey",
+    "Qiita",
+    "Zenn",
+    "note",
+    "窓の杜",
+    "ケータイ Watch",
+    "PC Watch",
+    "INTERNET Watch",
+)
+
 
 ATOM = "{http://www.w3.org/2005/Atom}"
 MEDIA = "{http://search.yahoo.com/mrss/}"
@@ -326,6 +371,38 @@ def http_json(url: str, params: dict) -> dict:
     r = requests.get(url, params=params, headers=UA, timeout=25)
     r.raise_for_status()
     return r.json()
+
+
+TRANSLATION_CACHE: dict[str, str] = {}
+
+
+def translate_ja(text: str) -> str:
+    """Best-effort free translation. Returns an empty string when translation fails."""
+    text = clean_text(text)
+    if not text:
+        return ""
+    if detect_language(text) == "ja":
+        return text
+    if text in TRANSLATION_CACHE:
+        return TRANSLATION_CACHE[text]
+    try:
+        data = http_json(
+            "https://translate.googleapis.com/translate_a/single",
+            {
+                "client": "gtx",
+                "sl": "auto",
+                "tl": "ja",
+                "dt": "t",
+                "q": text[:4500],
+            },
+        )
+        translated = "".join(part[0] for part in data[0] if part and part[0])
+        translated = clean_text(translated)
+        TRANSLATION_CACHE[text] = translated
+        return translated
+    except Exception as ex:
+        print("translation error:", ex)
+        return ""
 
 
 def _text(el) -> str:
@@ -439,6 +516,16 @@ def detect_language(title: str, summary: str = "") -> str:
     return "en"
 
 
+def source_region(url: str, source: str = "", title: str = "", summary: str = "") -> str:
+    host = domain_of(url)
+    hay = f"{host} {source} {title} {summary}"
+    if detect_language(title, summary) == "ja":
+        return "jp"
+    if any(h.lower() in hay.lower() for h in JAPAN_SOURCE_HINTS):
+        return "jp"
+    return "global"
+
+
 def detect_difficulty(title: str, summary: str = "") -> str:
     text = f"{title} {summary}".lower()
     for level, hints in DIFFICULTY_HINTS.items():
@@ -470,6 +557,8 @@ def classify_tier(url: str, source_kind: str = "news", configured_tier: str | No
 def credibility(item: dict) -> dict:
     tier = item.get("tier", "unknown")
     base = {"official": 96, "creator": 82, "major": 74, "known": 58, "unknown": 38}[tier]
+    if item.get("sourceRegion") == "jp":
+        base += 6
     if item.get("type") == "release" and tier == "official":
         base = 100
     if item.get("engagementScore") and tier == "creator":
@@ -483,12 +572,30 @@ def credibility(item: dict) -> dict:
 def normalize_item(item: dict) -> dict | None:
     if not item.get("url") or not item.get("title"):
         return None
-    item["title"] = clean_text(item.get("title", ""))
-    item["summary"] = clean_text(item.get("summary", ""))[:260]
+    original_title = clean_text(item.get("title", ""))
+    original_summary = clean_text(item.get("summary", ""))[:260]
+    original_language = detect_language(original_title, original_summary)
+    if TRANSLATE_TO_JA and original_language != "ja":
+        translated_title = translate_ja(original_title)
+        translated_summary = translate_ja(original_summary) if original_summary else ""
+        if not translated_title and SKIP_UNTRANSLATED_ENGLISH:
+            return None
+        item["originalTitle"] = original_title
+        if original_summary:
+            item["originalSummary"] = original_summary
+        item["title"] = translated_title or original_title
+        item["summary"] = translated_summary or ""
+        item["translated"] = bool(translated_title)
+    else:
+        item["title"] = original_title
+        item["summary"] = original_summary
+        item["translated"] = False
     item["publishedAt"] = parse_date(item.get("publishedAt", ""))
     item["aiTags"] = item.get("aiTags") or tag_ais(item["title"], item["summary"], item.get("source", ""))
     item["type"] = item.get("type") or detect_type(item["title"], item["summary"])
-    item["language"] = item.get("language") or detect_language(item["title"], item["summary"])
+    item["language"] = "ja"
+    item["sourceLanguage"] = original_language
+    item["sourceRegion"] = item.get("sourceRegion") or source_region(item["url"], item.get("source", ""), original_title, original_summary)
     item["difficulty"] = item.get("difficulty") or detect_difficulty(item["title"], item["summary"])
     item["credibility"] = credibility(item)
     item["id"] = hashlib.sha1(item["url"].encode("utf-8")).hexdigest()[:12]
@@ -528,8 +635,11 @@ def fetch_google_news() -> list[dict]:
     items = []
     queries = []
     for ai in TRACKED_AIS:
-        queries.append(f'"{ai["name"].split("/")[0].strip()}" AI new feature OR tutorial')
-        queries.append(f'"{ai["provider"]}" AI release OR update')
+        main = ai["name"].split("/")[0].strip()
+        queries.append(f'"{main}" AI 使い方 OR 活用 OR 新機能 OR アップデート')
+        queries.append(f'"{ai["provider"]}" AI 日本語 OR 使い方 OR 料金 OR 比較')
+        queries.append(f'"{main}" site:itmedia.co.jp OR site:impress.co.jp OR site:publickey1.jp OR site:zenn.dev OR site:qiita.com')
+        queries.append(f'"{main}" AI new feature OR tutorial')
     seen_queries = []
     for q in queries:
         if q not in seen_queries:
@@ -560,6 +670,7 @@ def fetch_google_news() -> list[dict]:
                     "source": source or domain_of(link),
                     "publishedAt": e.get("published", ""),
                     "aiTags": tags,
+                    "sourceRegion": source_region(link, source, title, e.get("summary", "")),
                     "tier": classify_tier(link),
                 }
             )
@@ -588,6 +699,7 @@ def fetch_major_media() -> list[dict]:
                     "sourceUrl": src["url"],
                     "publishedAt": e.get("published", ""),
                     "aiTags": tags,
+                    "sourceRegion": src.get("region") or source_region(e.get("link", ""), src["name"], e.get("title", ""), e.get("summary", "")),
                     "tier": src.get("tier", "major"),
                 }
             )
@@ -625,9 +737,10 @@ def fetch_optional_rss() -> list[dict]:
 def yt_search_queries(ai: dict) -> list[str]:
     base = ai["aliases"][0]
     return [
+        f"{base} AI 使い方 日本語",
+        f"{base} 新機能 解説",
+        f"{base} 活用 仕事効率化",
         f"{base} AI tutorial tips",
-        f"{base} new feature release",
-        f"{base} coding workflow",
     ][:YT_MAX_SEARCHES_PER_AI]
 
 
@@ -666,6 +779,8 @@ def fetch_youtube_discovery() -> tuple[list[dict], list[dict]]:
                         "order": "date",
                         "maxResults": 12,
                         "q": q,
+                        "regionCode": "JP",
+                        "relevanceLanguage": "ja",
                         "publishedAfter": iso_days_ago(PUBLISHED_WITHIN_DAYS),
                         "key": YT_API_KEY,
                     },
@@ -722,6 +837,9 @@ def fetch_youtube_discovery() -> tuple[list[dict], list[dict]]:
         if not ai_tags:
             ai_tags = tag_ais(sn.get("title", ""), sn.get("description", ""), sn.get("channelTitle", ""))
         score = engagement_score(views, likes, subscribers)
+        region = source_region(yt_video_url(vid), sn.get("channelTitle", ""), sn.get("title", ""), sn.get("description", ""))
+        if JAPAN_PRIORITY and region != "jp":
+            continue
         channel_url = f"https://www.youtube.com/channel/{sn.get('channelId')}"
         creators[sn.get("channelId")] = {
             "id": sn.get("channelId"),
@@ -730,6 +848,7 @@ def fetch_youtube_discovery() -> tuple[list[dict], list[dict]]:
             "subscriberCount": subscribers,
             "videoCount": uploads,
             "tier": "creator",
+            "sourceRegion": region,
             "aiTags": sorted(set(creators.get(sn.get("channelId"), {}).get("aiTags", [])) | set(ai_tags)),
         }
         items.append(
@@ -745,6 +864,7 @@ def fetch_youtube_discovery() -> tuple[list[dict], list[dict]]:
                 "publishedAt": sn.get("publishedAt", ""),
                 "aiTags": ai_tags,
                 "tier": "creator",
+                "sourceRegion": region,
                 "metrics": {
                     "views": views,
                     "likes": likes,
@@ -841,6 +961,8 @@ def build() -> None:
 
     normalized.sort(
         key=lambda x: (
+            1 if x.get("sourceRegion") == "jp" else 0,
+            1 if x.get("sourceLanguage") == "ja" else 0,
             x.get("publishedAt", ""),
             x.get("engagementScore", 0),
             x.get("credibility", {}).get("score", 0),
