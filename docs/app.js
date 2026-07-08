@@ -152,6 +152,7 @@ function cardHTML(item) {
     : '';
   const region = item.sourceRegion === 'jp' ? '<span class="tag">JP</span>' : '<span class="tag">海外</span>';
   const translated = item.translated ? '<span class="tag">翻訳済み</span>' : '';
+  const related = item.duplicateCount ? `<span class="tag">関連${item.duplicateCount}件</span>` : '';
   return `
     <a class="card" href="${escapeHtml(item.url)}" rel="noopener">
       ${thumb}
@@ -161,6 +162,7 @@ function cardHTML(item) {
           <span class="tag">${escapeHtml(TYPE_LABEL[item.type] || item.type || '情報')}</span>
           ${region}
           ${translated}
+          ${related}
           <span class="tag">${escapeHtml(item.difficulty || 'general')}</span>
           ${newBadge}
         </div>

@@ -24,6 +24,7 @@ import os
 import re
 import sys
 import xml.etree.ElementTree as ET
+from difflib import SequenceMatcher
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import parse_qs, quote, unquote, urlparse
@@ -317,6 +318,57 @@ JAPAN_SOURCE_HINTS = (
     "INTERNET Watch",
 )
 
+AGGREGATOR_DOMAINS = {
+    "news.google.com",
+    "news.yahoo.co.jp",
+    "yahoo.co.jp",
+}
+
+TITLE_NOISE_PATTERNS = [
+    r"\s*-\s*(ITmedia|Yahoo!ニュース|Impress Watch|PC Watch|INTERNET Watch|ケータイ Watch|窓の杜|Publickey|ASCII\.jp|CNET Japan)\s*$",
+    r"\s*[（(]\d+/\d+\s*ページ[）)]\s*$",
+    r"\s*[（(]画像[）)]\s*$",
+    r"\s*[（(][^)）]{0,40}(ITmedia NEWS|Impress Watch|PC Watch|ネットショップ担当者フォーラム)[^)）]*[）)]\s*$",
+]
+
+TOPIC_STOPWORDS = {
+    "ai",
+    "news",
+    "ニュース",
+    "画像",
+    "ページ",
+    "発表",
+    "公開",
+    "提供",
+    "開始",
+    "可能",
+    "利用",
+    "対応",
+    "日本",
+    "日本語",
+    "itmedia",
+    "yahoo",
+    "impress",
+}
+
+ACTION_HINTS = (
+    "延長",
+    "無料",
+    "公開",
+    "提供",
+    "開始",
+    "対応",
+    "連携",
+    "拡大",
+    "アップデート",
+    "新機能",
+    "料金",
+    "発売",
+    "発表",
+    "活用",
+    "使い方",
+)
+
 
 ATOM = "{http://www.w3.org/2005/Atom}"
 MEDIA = "{http://search.yahoo.com/mrss/}"
@@ -340,6 +392,111 @@ def clean_text(s: str) -> str:
     s = re.sub(r"<[^>]+>", "", s)
     s = html.unescape(s)
     return re.sub(r"\s+", " ", s).strip()
+
+
+def clean_title(title: str) -> str:
+    title = clean_text(title)
+    changed = True
+    while changed:
+        changed = False
+        for pat in TITLE_NOISE_PATTERNS:
+            new_title = re.sub(pat, "", title, flags=re.I).strip()
+            if new_title != title:
+                title = new_title
+                changed = True
+    return title
+
+
+def canonical_url(url: str) -> str:
+    url = unwrap_google_news_url(url)
+    parsed = urlparse(url)
+    host = parsed.netloc.lower()
+    if host.startswith("www."):
+        host = host[4:]
+    path = re.sub(r"/+$", "", parsed.path)
+    return f"{host}{path}".lower()
+
+
+def topic_text(title: str) -> str:
+    title = clean_title(title).lower()
+    title = re.sub(r"https?://\S+", "", title)
+    title = re.sub(r"[「」『』【】（）()\[\]{}:：,、。.!！?？/|｜]", " ", title)
+    title = re.sub(r"\s+", " ", title).strip()
+    return title
+
+
+def topic_tokens(title: str) -> set[str]:
+    tokens = set(re.findall(r"[ぁ-んァ-ヶ一-龠A-Za-z0-9]{2,}", topic_text(title)))
+    return {t for t in tokens if t not in TOPIC_STOPWORDS}
+
+
+def latin_model_tokens(title: str) -> set[str]:
+    tokens = re.findall(r"[A-Za-z][A-Za-z0-9.+-]*|[0-9]+(?:\.[0-9]+)?", topic_text(title))
+    return {t.lower() for t in tokens if t.lower() not in TOPIC_STOPWORDS and len(t) > 1}
+
+
+def char_bigrams(text: str) -> set[str]:
+    compact = re.sub(r"\s+", "", topic_text(text))
+    if len(compact) < 2:
+        return set()
+    return {compact[i : i + 2] for i in range(len(compact) - 1)}
+
+
+def shared_action_hint(a: str, b: str) -> bool:
+    return any(h in a and h in b for h in ACTION_HINTS)
+
+
+def title_similarity(a: str, b: str) -> float:
+    ta = topic_text(a)
+    tb = topic_text(b)
+    if not ta or not tb:
+        return 0.0
+    seq = SequenceMatcher(None, ta, tb).ratio()
+    aw = topic_tokens(a)
+    bw = topic_tokens(b)
+    token_score = len(aw & bw) / max(min(len(aw), len(bw)), 1)
+    ab = char_bigrams(a)
+    bb = char_bigrams(b)
+    bigram_score = len(ab & bb) / max(min(len(ab), len(bb)), 1)
+    return max(seq, token_score, bigram_score)
+
+
+def published_day(item: dict) -> dt.date | None:
+    raw = item.get("publishedAt", "")
+    try:
+        return dt.datetime.fromisoformat(raw.replace("Z", "+00:00")).date()
+    except Exception:
+        return None
+
+
+def is_duplicate_topic(a: dict, b: dict) -> bool:
+    if canonical_url(a.get("url", "")) and canonical_url(a.get("url", "")) == canonical_url(b.get("url", "")):
+        return True
+
+    a_tags = set(a.get("aiTags") or [])
+    b_tags = set(b.get("aiTags") or [])
+    if a_tags and b_tags and not (a_tags & b_tags):
+        return False
+
+    a_day = published_day(a)
+    b_day = published_day(b)
+    if a_day and b_day and abs((a_day - b_day).days) > 3:
+        return False
+
+    sim = title_similarity(a.get("title", ""), b.get("title", ""))
+    if sim >= 0.78:
+        return True
+
+    aw = topic_tokens(a.get("title", ""))
+    bw = topic_tokens(b.get("title", ""))
+    if len(aw & bw) >= 5 and sim >= 0.64:
+        return True
+
+    a_latin = latin_model_tokens(a.get("title", ""))
+    b_latin = latin_model_tokens(b.get("title", ""))
+    shared_latin = a_latin & b_latin
+    same_action = shared_action_hint(a.get("title", ""), b.get("title", ""))
+    return len(shared_latin) >= 2 and same_action and sim >= 0.48
 
 
 def parse_date(raw: str) -> str:
@@ -572,7 +729,7 @@ def credibility(item: dict) -> dict:
 def normalize_item(item: dict) -> dict | None:
     if not item.get("url") or not item.get("title"):
         return None
-    original_title = clean_text(item.get("title", ""))
+    original_title = clean_title(item.get("title", ""))
     original_summary = clean_text(item.get("summary", ""))[:260]
     original_language = detect_language(original_title, original_summary)
     if TRANSLATE_TO_JA and original_language != "ja":
@@ -591,6 +748,7 @@ def normalize_item(item: dict) -> dict | None:
         item["summary"] = original_summary
         item["translated"] = False
     item["publishedAt"] = parse_date(item.get("publishedAt", ""))
+    item["title"] = clean_title(item.get("title", ""))
     item["aiTags"] = item.get("aiTags") or tag_ais(item["title"], item["summary"], item.get("source", ""))
     item["type"] = item.get("type") or detect_type(item["title"], item["summary"])
     item["language"] = "ja"
@@ -882,8 +1040,8 @@ def fetch_youtube_discovery() -> tuple[list[dict], list[dict]]:
 def dedupe(items: list[dict]) -> list[dict]:
     seen = {}
     for it in items:
-        url_key = re.sub(r"[?#].*$", "", it.get("url", "").lower())
-        title_key = re.sub(r"\W+", "", it.get("title", "").lower())[:54]
+        url_key = canonical_url(it.get("url", ""))
+        title_key = re.sub(r"\W+", "", topic_text(it.get("title", "")))[:54]
         key = url_key or title_key
         if not key:
             continue
@@ -891,11 +1049,76 @@ def dedupe(items: list[dict]) -> list[dict]:
             seen[key] = it
             continue
         old = seen[key]
-        old_tier = old.get("tier") or old.get("credibility", {}).get("tier", "unknown")
-        new_tier = it.get("tier") or it.get("credibility", {}).get("tier", "unknown")
-        if TIER_RANK.get(new_tier, 0) > TIER_RANK.get(old_tier, 0):
+        if should_replace_duplicate(old, it):
             seen[key] = it
     return list(seen.values())
+
+
+def duplicate_rank(item: dict) -> tuple:
+    tier = item.get("tier") or item.get("credibility", {}).get("tier", "unknown")
+    host = domain_of(item.get("url", ""))
+    is_aggregator = host in AGGREGATOR_DOMAINS or base_domain(host) in AGGREGATOR_DOMAINS
+    summary_len = len(item.get("summary", ""))
+    return (
+        TIER_RANK.get(tier, 0),
+        1 if item.get("sourceRegion") == "jp" else 0,
+        1 if item.get("sourceLanguage") == "ja" or detect_language(item.get("title", ""), item.get("summary", "")) == "ja" else 0,
+        0 if is_aggregator else 1,
+        1 if item.get("thumbnail") else 0,
+        min(summary_len, 260),
+        item.get("publishedAt", ""),
+    )
+
+
+def should_replace_duplicate(old: dict, new: dict) -> bool:
+    return duplicate_rank(new) > duplicate_rank(old)
+
+
+def merge_duplicate_metadata(target: dict, duplicate: dict) -> None:
+    related = target.setdefault("relatedSources", [])
+    entry = {
+        "source": duplicate.get("source", ""),
+        "url": duplicate.get("url", ""),
+        "title": duplicate.get("title", ""),
+    }
+    if entry["url"] and all(r.get("url") != entry["url"] for r in related):
+        related.append(entry)
+    target["aiTags"] = sorted(set(target.get("aiTags") or []) | set(duplicate.get("aiTags") or []))
+    if duplicate.get("type") == "release" and target.get("type") != "release":
+        target["type"] = "release"
+    if duplicate.get("engagementScore", 0) > target.get("engagementScore", 0):
+        target["engagementScore"] = duplicate["engagementScore"]
+    if duplicate.get("metrics") and not target.get("metrics"):
+        target["metrics"] = duplicate["metrics"]
+
+
+def dedupe_topics(items: list[dict]) -> list[dict]:
+    chosen: list[dict] = []
+    for item in items:
+        match_index = None
+        for idx, existing in enumerate(chosen):
+            if is_duplicate_topic(existing, item):
+                match_index = idx
+                break
+        if match_index is None:
+            chosen.append(item)
+            continue
+
+        existing = chosen[match_index]
+        if should_replace_duplicate(existing, item):
+            merge_duplicate_metadata(item, existing)
+            chosen[match_index] = item
+        else:
+            merge_duplicate_metadata(existing, item)
+
+    for item in chosen:
+        if item.get("relatedSources"):
+            item["relatedSources"] = item["relatedSources"][:5]
+            item["duplicateCount"] = len(item["relatedSources"])
+        else:
+            item.pop("relatedSources", None)
+            item.pop("duplicateCount", None)
+    return chosen
 
 
 def cross_reference(items: list[dict]) -> None:
@@ -946,6 +1169,9 @@ def build() -> None:
         n = normalize_item(it)
         if n:
             normalized.append(n)
+    before_topic_dedupe = len(normalized)
+    normalized = dedupe_topics(normalized)
+    print(f"topic dedupe: {before_topic_dedupe} -> {len(normalized)}")
 
     cross_reference(normalized)
     for it in normalized:
