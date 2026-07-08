@@ -1,0 +1,62 @@
+name: AI NOW - collect and deploy
+
+on:
+  schedule:
+    # Every 3 hours. Offset from :00 to reduce missed cron runs.
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'docs/**'
+      - 'collector/**'
+      - '.github/workflows/ai-now-pages.yml'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: ai-now-pages
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r collector/requirements.txt
+
+      - name: Collect latest AI updates
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          MIN_SUBSCRIBERS: ${{ vars.MIN_SUBSCRIBERS || '30000' }}
+          MIN_VIEWS: ${{ vars.MIN_VIEWS || '20000' }}
+          MIN_UPLOADS: ${{ vars.MIN_UPLOADS || '20' }}
+          PUBLISHED_WITHIN_DAYS: ${{ vars.PUBLISHED_WITHIN_DAYS || '30' }}
+        run: python collector/collect.py || echo "collect failed, keeping sample or existing feed.json"
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload docs artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

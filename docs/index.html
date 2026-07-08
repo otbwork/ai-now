@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>AI NOW — AI最新情報キャッチアップ</title>
+  <meta name="description" content="Claude, ChatGPT, Codex, Gemini, Manus など主要AIの新機能・使い方Tips・比較・動画を自動収集するAI情報キャッチアップPWA。" />
+
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#0b0b0d" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/icon.svg" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="AI NOW" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    #splash{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#0b0b0d;animation:splashOut 1.8s ease forwards}
+    #splash .splash-mark{width:min(64vw,360px);aspect-ratio:1;border:1px solid #2a2b30;display:grid;place-items:center;background:#16171a}
+    #splash strong{font:800 42px/1 system-ui,-apple-system,sans-serif;letter-spacing:0;color:#f4f4f5}
+    #splash strong span{color:#ffd60a}
+    @keyframes splashOut{0%,62%{opacity:1}100%{opacity:0;visibility:hidden}}
+    @media(prefers-reduced-motion:reduce){#splash{animation:splashOut .7s ease .4s forwards}}
+  </style>
+</head>
+<body>
+  <div id="splash" aria-hidden="true">
+    <div class="splash-mark"><strong>AI <span>NOW</span></strong></div>
+  </div>
+  <script>
+    (function(){var s=document.getElementById('splash');if(!s)return;var go=function(){if(s&&s.parentNode)s.parentNode.removeChild(s)};s.addEventListener('animationend',go,{once:true});setTimeout(go,2100)})();
+  </script>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="#all" aria-label="AI NOW">
+        <span class="brand-mark">AI</span>
+        <span class="brand-copy"><b>AI NOW</b><small>Latest AI Signal</small></span>
+      </a>
+      <div class="header-actions">
+        <button id="settingsBtn" class="icon-btn" type="button" title="設定" aria-label="設定">⚙</button>
+        <button id="refreshBtn" class="icon-btn" type="button" title="更新" aria-label="更新">↻</button>
+      </div>
+    </div>
+    <nav class="quick-links" aria-label="公式リンク">
+      <a href="https://www.anthropic.com/news" rel="noopener">Anthropic</a>
+      <a href="https://openai.com/news/" rel="noopener">OpenAI</a>
+      <a href="https://blog.google/technology/ai/" rel="noopener">Google AI</a>
+      <a href="https://manus.im/" rel="noopener">Manus</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-band">
+      <div class="hero-inner">
+        <div>
+          <h1>AI NOW</h1>
+          <p>主要AIの新機能、便利な使い方、比較、実績発信者の動画をまとめて追えます。</p>
+        </div>
+        <div class="hero-stats" id="heroStats" aria-label="収集状況"></div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <input id="searchBox" class="search" type="search" placeholder="キーワード検索" aria-label="キーワード検索" />
+      <div class="chip-row" id="aiFilters" aria-label="AI別フィルタ"></div>
+      <div class="chip-row compact" id="typeFilters" aria-label="種別フィルタ">
+        <button class="chip is-active" data-type="all">All</button>
+        <button class="chip" data-type="official">公式</button>
+        <button class="chip" data-type="tips">Tips</button>
+        <button class="chip" data-type="compare">比較</button>
+        <button class="chip" data-type="news">ニュース</button>
+        <button class="chip" data-type="video">動画</button>
+        <button class="chip" data-type="fav">♡</button>
+      </div>
+      <div class="sort-row">
+        <label>
+          並び替え
+          <select id="sortSelect">
+            <option value="date">新しい順</option>
+            <option value="score">信頼度順</option>
+            <option value="engagement">話題度順</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="catchup" id="catchupSec" style="display:none">
+      <div class="section-head">
+        <h2>今週のキャッチアップ</h2>
+        <span>話題度上位</span>
+      </div>
+      <div class="catchup-grid" id="catchup"></div>
+    </section>
+
+    <section id="sampleNote" class="sample-note" style="display:none">
+      サンプル表示中です。collector を実行すると実データに切り替わります。
+    </section>
+
+    <section id="feed" class="feed" aria-live="polite">
+      <div class="state">読み込み中...</div>
+    </section>
+
+    <section class="models-sec">
+      <div class="section-head">
+        <h2>モデル比較</h2>
+        <span id="modelsUpdated"></span>
+      </div>
+      <div class="table-wrap">
+        <table id="modelsTable">
+          <thead>
+            <tr>
+              <th>プロバイダ</th>
+              <th>モデル</th>
+              <th>コンテキスト長</th>
+              <th>特徴</th>
+              <th>料金 input / output</th>
+              <th>リリース</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="product-wrap" id="products"></div>
+    </section>
+
+    <section class="credits-sec">
+      <div class="section-head">
+        <h2>発信者クレジット</h2>
+        <span>YouTube基準通過</span>
+      </div>
+      <div class="credits" id="credits"></div>
+    </section>
+
+    <section class="known-sec">
+      <div class="section-head">
+        <h2>既知リンク</h2>
+        <span>X / TikTok</span>
+      </div>
+      <div class="known-links" id="knownLinks"></div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p id="updatedAt"></p>
+    <p>信頼度は情報源種別・実績基準・複数ソース確認から自動判定した目安です。重要な内容は公式ページで確認してください。</p>
+  </footer>
+
+  <dialog id="settingsDialog" class="settings-dialog">
+    <form method="dialog">
+      <div class="dialog-head">
+        <h2>設定</h2>
+        <button class="icon-btn" value="close" aria-label="閉じる">×</button>
+      </div>
+      <h3>非表示ソース</h3>
+      <div id="blockedList" class="blocked-list"></div>
+      <button id="clearBlocks" class="text-btn" type="button">すべて解除</button>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

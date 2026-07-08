@@ -1,0 +1,190 @@
+{
+  "updatedAt": "2026-07-08",
+  "currency": "USD",
+  "unit": "per 1M tokens",
+  "note": "料金・コンテキスト長は変動します。公式ページで検証した初期値を入れていますが、運用時は定期的に確認してください。不確かな欄は「要確認」としています。",
+  "sources": [
+    {
+      "provider": "Anthropic",
+      "models": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "pricing": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "checkedAt": "2026-07-08"
+    },
+    {
+      "provider": "OpenAI",
+      "models": "https://developers.openai.com/api/docs/models",
+      "pricing": "https://developers.openai.com/api/docs/models",
+      "checkedAt": "2026-07-08"
+    },
+    {
+      "provider": "Google",
+      "models": "https://ai.google.dev/gemini-api/docs/models",
+      "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+      "checkedAt": "2026-07-08"
+    }
+  ],
+  "models": [
+    {
+      "id": "claude-fable-5",
+      "provider": "Anthropic",
+      "model": "Claude Fable 5",
+      "context": "1M tokens",
+      "features": "最上位の広く利用可能なClaude。長時間エージェント、複雑な推論向け。",
+      "pricing": {"input": "$10", "output": "$50"},
+      "release": "2026-06-09",
+      "status": "official"
+    },
+    {
+      "id": "claude-opus-4-8",
+      "provider": "Anthropic",
+      "model": "Claude Opus 4.8",
+      "context": "1M tokens",
+      "features": "複雑なエージェント型コーディング、企業用途向け。",
+      "pricing": {"input": "$5", "output": "$25"},
+      "release": "要確認",
+      "status": "official"
+    },
+    {
+      "id": "claude-sonnet-5",
+      "provider": "Anthropic",
+      "model": "Claude Sonnet 5",
+      "context": "1M tokens",
+      "features": "速度と知能のバランス型。2026-08-31までは導入価格あり。",
+      "pricing": {"input": "$2 through 2026-08-31 / $3 after", "output": "$10 through 2026-08-31 / $15 after"},
+      "release": "要確認",
+      "status": "official"
+    },
+    {
+      "id": "claude-haiku-4-5",
+      "provider": "Anthropic",
+      "model": "Claude Haiku 4.5",
+      "context": "200k tokens",
+      "features": "低コスト・高速。近フロンティア性能の軽量モデル。",
+      "pricing": {"input": "$1", "output": "$5"},
+      "release": "2025-10-01",
+      "status": "official"
+    },
+    {
+      "id": "gpt-5-5",
+      "provider": "OpenAI",
+      "model": "GPT-5.5",
+      "context": "1M tokens",
+      "features": "複雑な推論・コーディング向けのフラッグシップ。",
+      "pricing": {"input": "$5", "output": "$30"},
+      "release": "要確認",
+      "status": "official"
+    },
+    {
+      "id": "gpt-5-4",
+      "provider": "OpenAI",
+      "model": "GPT-5.4",
+      "context": "1M tokens",
+      "features": "コーディング・専門作業向けの比較的低コストなモデル。",
+      "pricing": {"input": "$2.50", "output": "$15"},
+      "release": "要確認",
+      "status": "official"
+    },
+    {
+      "id": "gpt-5-4-mini",
+      "provider": "OpenAI",
+      "model": "GPT-5.4 mini",
+      "context": "要確認",
+      "features": "低レイテンシ・低コスト用途。価格は公式比較ページで要確認。",
+      "pricing": {"input": "要確認", "output": "要確認"},
+      "release": "要確認",
+      "status": "needs_review"
+    },
+    {
+      "id": "openai-o-series",
+      "provider": "OpenAI",
+      "model": "o系 reasoning models",
+      "context": "要確認",
+      "features": "推論特化モデル群。現行ラインは公式モデル一覧で確認。",
+      "pricing": {"input": "要確認", "output": "要確認"},
+      "release": "要確認",
+      "status": "needs_review"
+    },
+    {
+      "id": "gemini-3-5-flash",
+      "provider": "Google",
+      "model": "Gemini 3.5 Flash",
+      "context": "要確認",
+      "features": "Googleの現行Stableモデル。エージェント・コーディング向けの高性能Flash系。",
+      "pricing": {"input": "$0.90 text/image/video", "output": "$5.40"},
+      "release": "2026-06-30時点でStable掲載",
+      "status": "official"
+    },
+    {
+      "id": "gemini-3-1-pro-preview",
+      "provider": "Google",
+      "model": "Gemini 3.1 Pro Preview",
+      "context": "要確認",
+      "features": "高度な知能、複雑な問題解決、エージェント・vibe coding用途。Preview。",
+      "pricing": {"input": "$1.25 <=200k / $2.50 >200k", "output": "$10 <=200k / $15 >200k"},
+      "release": "Preview",
+      "status": "official"
+    },
+    {
+      "id": "gemini-2-5-flash",
+      "provider": "Google",
+      "model": "Gemini 2.5 Flash",
+      "context": "要確認",
+      "features": "低レイテンシ・高ボリューム向けの価格性能モデル。",
+      "pricing": {"input": "$0.30 text/image/video", "output": "$2.50"},
+      "release": "要確認",
+      "status": "official"
+    },
+    {
+      "id": "deepseek-current",
+      "provider": "DeepSeek",
+      "model": "DeepSeek current models",
+      "context": "要確認",
+      "features": "推論・コーディング向け。公式ページで現行モデル名と価格を確認して編集。",
+      "pricing": {"input": "要確認", "output": "要確認"},
+      "release": "要確認",
+      "status": "needs_review"
+    },
+    {
+      "id": "grok-current",
+      "provider": "xAI",
+      "model": "Grok current models",
+      "context": "要確認",
+      "features": "xAIの現行モデル。公式API docsで確認して編集。",
+      "pricing": {"input": "要確認", "output": "要確認"},
+      "release": "要確認",
+      "status": "needs_review"
+    },
+    {
+      "id": "llama-current",
+      "provider": "Meta",
+      "model": "Llama current models",
+      "context": "要確認",
+      "features": "オープンウェイト系モデル。API料金ではなく提供基盤ごとに異なる。",
+      "pricing": {"input": "提供基盤に依存", "output": "提供基盤に依存"},
+      "release": "要確認",
+      "status": "reference"
+    },
+    {
+      "id": "mistral-current",
+      "provider": "Mistral AI",
+      "model": "Mistral current models",
+      "context": "要確認",
+      "features": "欧州発の商用・オープンモデル群。公式La Plateformeで確認して編集。",
+      "pricing": {"input": "要確認", "output": "要確認"},
+      "release": "要確認",
+      "status": "needs_review"
+    }
+  ],
+  "products": [
+    {
+      "id": "manus",
+      "provider": "Monica / Manus",
+      "product": "Manus",
+      "category": "自律エージェント製品",
+      "features": "ブラウザ操作やタスク実行を含むAIエージェント製品。基盤モデル表とは別枠で比較。",
+      "pricing": "要確認",
+      "release": "要確認",
+      "source": "https://manus.im/"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "AI NOW — AI最新情報キャッチアップ",
+  "short_name": "AI NOW",
+  "description": "主要AIの新機能・使い方Tips・比較・動画を自動収集するPWA",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0b0d",
+  "theme_color": "#0b0b0d",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

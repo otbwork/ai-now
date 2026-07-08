@@ -1,0 +1,885 @@
+# -*- coding: utf-8 -*-
+"""
+AI NOW collector
+
+Free-first aggregator for AI product updates, tips, releases, and creator videos.
+
+Sources:
+- Official RSS feeds configured per AI
+- Google News RSS for supplemental major/known media
+- YouTube Data API v3 creator discovery when YT_API_KEY is available
+- Optional best-effort RSS feeds for known X/Nitter or TikTok mirrors
+
+The script writes docs/data/feed.json. If every source fails and an existing feed
+exists, it keeps the old file to avoid blank deployments.
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from urllib.parse import parse_qs, quote, unquote, urlparse
+
+import requests
+
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT_PATH = ROOT / "docs" / "data" / "feed.json"
+MAX_ITEMS = int(os.getenv("MAX_ITEMS", "120"))
+MAX_OFFICIAL_PER_FEED = int(os.getenv("MAX_OFFICIAL_PER_FEED", "20"))
+MAX_NEWS_PER_QUERY = int(os.getenv("MAX_NEWS_PER_QUERY", "18"))
+MAX_YOUTUBE_ITEMS = int(os.getenv("MAX_YOUTUBE_ITEMS", "60"))
+
+YT_API_KEY = os.getenv("YT_API_KEY", "").strip()
+MIN_SUBSCRIBERS = int(os.getenv("MIN_SUBSCRIBERS", "30000"))
+MIN_VIEWS = int(os.getenv("MIN_VIEWS", "20000"))
+MIN_UPLOADS = int(os.getenv("MIN_UPLOADS", "20"))
+PUBLISHED_WITHIN_DAYS = int(os.getenv("PUBLISHED_WITHIN_DAYS", "30"))
+YT_MAX_SEARCHES_PER_AI = int(os.getenv("YT_MAX_SEARCHES_PER_AI", "2"))
+
+UA = {
+    "User-Agent": "Mozilla/5.0 (compatible; AINowBot/1.0; +https://github.com/otbwork/ai-now)"
+}
+
+
+TRACKED_AIS = [
+    {
+        "id": "claude",
+        "name": "Claude / Claude Code",
+        "provider": "Anthropic",
+        "aliases": ["Claude", "Claude Code", "Anthropic", "クロード", "クラウドコード"],
+        "officialRss": [],
+        "officialLinks": ["https://www.anthropic.com/news", "https://docs.anthropic.com/"],
+    },
+    {
+        "id": "openai",
+        "name": "ChatGPT / GPT / Codex",
+        "provider": "OpenAI",
+        "aliases": ["ChatGPT", "GPT", "OpenAI", "Codex", "Sora", "チャットGPT", "コーデックス"],
+        "officialRss": ["https://openai.com/news/rss.xml"],
+        "officialLinks": ["https://openai.com/news/", "https://developers.openai.com/"],
+    },
+    {
+        "id": "gemini",
+        "name": "Gemini",
+        "provider": "Google / DeepMind",
+        "aliases": ["Gemini", "Google AI", "DeepMind", "AI Studio", "ジェミニ"],
+        "officialRss": ["https://blog.google/technology/ai/rss/"],
+        "officialLinks": ["https://blog.google/technology/ai/", "https://ai.google.dev/"],
+    },
+    {
+        "id": "manus",
+        "name": "Manus",
+        "provider": "Monica / Manus",
+        "aliases": ["Manus", "Manus AI", "マナス"],
+        "officialRss": [],
+        "officialLinks": ["https://manus.im/"],
+    },
+    {
+        "id": "deepseek",
+        "name": "DeepSeek",
+        "provider": "DeepSeek",
+        "aliases": ["DeepSeek", "DeepSeek R1", "DeepSeek V3", "ディープシーク"],
+        "officialRss": [],
+        "officialLinks": ["https://www.deepseek.com/", "https://api-docs.deepseek.com/"],
+    },
+    {
+        "id": "grok",
+        "name": "Grok",
+        "provider": "xAI",
+        "aliases": ["Grok", "xAI", "Grok Code", "グロック"],
+        "officialRss": [],
+        "officialLinks": ["https://x.ai/"],
+    },
+    {
+        "id": "llama",
+        "name": "Llama",
+        "provider": "Meta",
+        "aliases": ["Llama", "Meta AI", "Llama 4", "Llama 5", "ラマ"],
+        "officialRss": [],
+        "officialLinks": ["https://ai.meta.com/blog/"],
+    },
+    {
+        "id": "mistral",
+        "name": "Mistral",
+        "provider": "Mistral AI",
+        "aliases": ["Mistral", "Le Chat", "Mixtral", "Magistral", "ミストラル"],
+        "officialRss": [],
+        "officialLinks": ["https://mistral.ai/news/"],
+    },
+]
+
+
+MAJOR_MEDIA_RSS = [
+    {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/feed/",
+        "tier": "major",
+    },
+    {
+        "name": "VentureBeat AI",
+        "url": "https://venturebeat.com/category/ai/feed/",
+        "tier": "major",
+    },
+    {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "tier": "major",
+    },
+]
+
+
+KNOWN_LINKS = {
+    "x": [
+        {"label": "OpenAI", "url": "https://x.com/OpenAI", "tier": "known"},
+        {"label": "Anthropic", "url": "https://x.com/AnthropicAI", "tier": "known"},
+        {"label": "Google AI", "url": "https://x.com/GoogleAI", "tier": "known"},
+        {"label": "DeepMind", "url": "https://x.com/GoogleDeepMind", "tier": "known"},
+        {"label": "xAI", "url": "https://x.com/xai", "tier": "known"},
+        {"label": "Manus", "url": "https://x.com/ManusAI_HQ", "tier": "known"},
+    ],
+    "tiktok": [
+        {"label": "OpenAI", "url": "https://www.tiktok.com/@openai", "tier": "known"},
+        {"label": "Google", "url": "https://www.tiktok.com/@google", "tier": "known"},
+    ],
+}
+
+
+OPTIONAL_RSS = [
+    # Add Nitter or other RSS mirrors here if you have a stable endpoint.
+    # Example: {"name": "OpenAI via Nitter", "url": "https://nitter.example/OpenAI/rss", "tier": "known"}
+]
+
+
+OFFICIAL_DOMAINS = {
+    "anthropic.com",
+    "claude.com",
+    "docs.anthropic.com",
+    "platform.claude.com",
+    "openai.com",
+    "chatgpt.com",
+    "developers.openai.com",
+    "platform.openai.com",
+    "google.com",
+    "blog.google",
+    "deepmind.google",
+    "ai.google.dev",
+    "manus.im",
+    "deepseek.com",
+    "api-docs.deepseek.com",
+    "x.ai",
+    "meta.com",
+    "ai.meta.com",
+    "mistral.ai",
+}
+
+MAJOR_DOMAINS = {
+    "the-decoder.com",
+    "venturebeat.com",
+    "techcrunch.com",
+    "theverge.com",
+    "wired.com",
+    "arstechnica.com",
+    "mit.edu",
+    "technologyreview.com",
+    "zdnet.com",
+    "cnet.com",
+    "reuters.com",
+    "bloomberg.com",
+}
+
+KNOWN_DOMAINS = {
+    "zenn.dev",
+    "qiita.com",
+    "note.com",
+    "medium.com",
+    "towardsdatascience.com",
+    "huggingface.co",
+    "github.com",
+}
+
+LOW_TRUST_HINTS = ("matome", "2ch", "5ch", "まとめ", "blogspot", "livedoor.blog")
+
+TIER_RANK = {"official": 4, "creator": 3, "major": 2, "known": 1, "unknown": 0}
+TIER_LABEL_JA = {
+    "official": "公式",
+    "creator": "実績発信者",
+    "major": "大手メディア",
+    "known": "既知ソース",
+    "unknown": "未確認",
+}
+
+TYPE_LABELS = {
+    "release": "新機能・リリース",
+    "tips": "使い方Tips",
+    "compare": "比較",
+    "news": "ニュース",
+    "video": "動画",
+}
+
+TYPE_HINTS = {
+    "release": [
+        "release",
+        "launch",
+        "introducing",
+        "new model",
+        "new feature",
+        "available",
+        "rollout",
+        "version",
+        "リリース",
+        "公開",
+        "新機能",
+        "新モデル",
+        "アップデート",
+        "提供開始",
+    ],
+    "tips": [
+        "how to",
+        "tutorial",
+        "guide",
+        "tips",
+        "workflow",
+        "prompt",
+        "使い方",
+        "活用",
+        "入門",
+        "チュートリアル",
+        "プロンプト",
+    ],
+    "compare": [
+        "compare",
+        "comparison",
+        "vs",
+        "benchmark",
+        "best ai",
+        "比較",
+        "ベンチマーク",
+        "どっち",
+    ],
+}
+
+DIFFICULTY_HINTS = {
+    "beginner": ["beginner", "intro", "getting started", "入門", "初心者", "はじめて"],
+    "advanced": ["advanced", "deep dive", "architecture", "benchmark", "eval", "上級", "検証", "徹底"],
+}
+
+
+ATOM = "{http://www.w3.org/2005/Atom}"
+MEDIA = "{http://search.yahoo.com/mrss/}"
+
+
+def load_dotenv() -> None:
+    env_path = ROOT / ".env"
+    if not env_path.exists():
+        return
+    for line in env_path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
+
+
+def clean_text(s: str) -> str:
+    if not s:
+        return ""
+    s = re.sub(r"<[^>]+>", "", s)
+    s = html.unescape(s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def parse_date(raw: str) -> str:
+    if raw:
+        try:
+            d = parsedate_to_datetime(raw)
+            if d.tzinfo is None:
+                d = d.replace(tzinfo=dt.timezone.utc)
+            return d.astimezone(dt.timezone.utc).isoformat()
+        except Exception:
+            pass
+        try:
+            d = dt.datetime.fromisoformat(raw.replace("Z", "+00:00"))
+            if d.tzinfo is None:
+                d = d.replace(tzinfo=dt.timezone.utc)
+            return d.astimezone(dt.timezone.utc).isoformat()
+        except Exception:
+            pass
+    return dt.datetime.now(dt.timezone.utc).isoformat()
+
+
+def http_get(url: str) -> str:
+    r = requests.get(url, headers=UA, timeout=25)
+    r.raise_for_status()
+    return r.text
+
+
+def http_json(url: str, params: dict) -> dict:
+    r = requests.get(url, params=params, headers=UA, timeout=25)
+    r.raise_for_status()
+    return r.json()
+
+
+def _text(el) -> str:
+    return el.text.strip() if el is not None and el.text else ""
+
+
+def parse_rss(xml_text: str) -> list[dict]:
+    out = []
+    try:
+        root = ET.fromstring(xml_text)
+    except ET.ParseError:
+        return out
+
+    for item in root.iter("item"):
+        out.append(
+            {
+                "title": _text(item.find("title")),
+                "link": _text(item.find("link")),
+                "summary": _text(item.find("description")),
+                "published": _text(item.find("pubDate")),
+                "source": _text(item.find("source")),
+                "thumbnail": "",
+            }
+        )
+
+    for entry in root.iter(f"{ATOM}entry"):
+        link = ""
+        for lnk in entry.findall(f"{ATOM}link"):
+            if lnk.get("rel", "alternate") == "alternate" or not link:
+                link = lnk.get("href", "")
+        thumb = ""
+        media_thumb = entry.find(f"{MEDIA}thumbnail")
+        if media_thumb is not None:
+            thumb = media_thumb.get("url", "")
+        out.append(
+            {
+                "title": _text(entry.find(f"{ATOM}title")),
+                "link": link,
+                "summary": _text(entry.find(f"{MEDIA}group/{MEDIA}description"))
+                or _text(entry.find(f"{ATOM}summary")),
+                "published": _text(entry.find(f"{ATOM}published"))
+                or _text(entry.find(f"{ATOM}updated")),
+                "source": _text(entry.find(f"{ATOM}author/{ATOM}name")),
+                "thumbnail": thumb,
+            }
+        )
+    return out
+
+
+def domain_of(url: str) -> str:
+    try:
+        host = urlparse(url).netloc.lower()
+        return host[4:] if host.startswith("www.") else host
+    except Exception:
+        return ""
+
+
+def base_domain(host: str) -> str:
+    parts = host.split(".")
+    if len(parts) >= 3 and parts[-2] in ("co", "or", "ne", "go", "ac"):
+        return ".".join(parts[-3:])
+    return ".".join(parts[-2:]) if len(parts) >= 2 else host
+
+
+def unwrap_google_news_url(url: str) -> str:
+    try:
+        q = parse_qs(urlparse(url).query)
+        if "url" in q:
+            return unquote(q["url"][0])
+    except Exception:
+        pass
+    return url
+
+
+def compile_alias(alias: str) -> re.Pattern:
+    escaped = re.escape(alias)
+    if re.fullmatch(r"[A-Za-z0-9 .+-]+", alias):
+        # Avoid matching "gpt" inside longer alphanumeric strings.
+        escaped = escaped.replace(r"\ ", r"\s+")
+        return re.compile(rf"(?<![A-Za-z0-9]){escaped}(?![A-Za-z0-9])", re.I)
+    return re.compile(rf"(?<![ァ-ヶー一-龠A-Za-z0-9]){escaped}(?![ァ-ヶー一-龠A-Za-z0-9])", re.I)
+
+
+for ai in TRACKED_AIS:
+    ai["_patterns"] = [compile_alias(a) for a in ai["aliases"]]
+
+
+def tag_ais(title: str, summary: str = "", source: str = "") -> list[str]:
+    hay = f"{title} {summary} {source}"
+    tags = []
+    for ai in TRACKED_AIS:
+        if any(p.search(hay) for p in ai["_patterns"]):
+            tags.append(ai["id"])
+    return tags
+
+
+def detect_type(title: str, summary: str = "", default: str = "news") -> str:
+    text = f"{title} {summary}".lower()
+    for typ, hints in TYPE_HINTS.items():
+        if any(h.lower() in text for h in hints):
+            return typ
+    return default
+
+
+def detect_language(title: str, summary: str = "") -> str:
+    text = f"{title} {summary}"
+    ja = len(re.findall(r"[ぁ-んァ-ヶ一-龠]", text))
+    en = len(re.findall(r"[A-Za-z]", text))
+    if ja and ja >= en * 0.2:
+        return "ja"
+    return "en"
+
+
+def detect_difficulty(title: str, summary: str = "") -> str:
+    text = f"{title} {summary}".lower()
+    for level, hints in DIFFICULTY_HINTS.items():
+        if any(h in text for h in hints):
+            return level
+    return "general"
+
+
+def classify_tier(url: str, source_kind: str = "news", configured_tier: str | None = None) -> str:
+    if configured_tier:
+        return configured_tier
+    if source_kind == "official":
+        return "official"
+    if source_kind == "creator":
+        return "creator"
+    host = domain_of(url)
+    bd = base_domain(host)
+    if host in OFFICIAL_DOMAINS or bd in OFFICIAL_DOMAINS:
+        return "official"
+    if bd in MAJOR_DOMAINS or host in MAJOR_DOMAINS:
+        return "major"
+    if bd in KNOWN_DOMAINS or host in KNOWN_DOMAINS:
+        return "known"
+    if any(h in host for h in LOW_TRUST_HINTS):
+        return "unknown"
+    return "unknown"
+
+
+def credibility(item: dict) -> dict:
+    tier = item.get("tier", "unknown")
+    base = {"official": 96, "creator": 82, "major": 74, "known": 58, "unknown": 38}[tier]
+    if item.get("type") == "release" and tier == "official":
+        base = 100
+    if item.get("engagementScore") and tier == "creator":
+        base = min(92, base + int(item["engagementScore"] / 20))
+    warning = None
+    if tier == "unknown":
+        warning = "未確認ソースです。重要な内容は公式情報で確認してください"
+    return {"score": max(0, min(100, base)), "tier": tier, "tierLabel": TIER_LABEL_JA[tier], "warning": warning}
+
+
+def normalize_item(item: dict) -> dict | None:
+    if not item.get("url") or not item.get("title"):
+        return None
+    item["title"] = clean_text(item.get("title", ""))
+    item["summary"] = clean_text(item.get("summary", ""))[:260]
+    item["publishedAt"] = parse_date(item.get("publishedAt", ""))
+    item["aiTags"] = item.get("aiTags") or tag_ais(item["title"], item["summary"], item.get("source", ""))
+    item["type"] = item.get("type") or detect_type(item["title"], item["summary"])
+    item["language"] = item.get("language") or detect_language(item["title"], item["summary"])
+    item["difficulty"] = item.get("difficulty") or detect_difficulty(item["title"], item["summary"])
+    item["credibility"] = credibility(item)
+    item["id"] = hashlib.sha1(item["url"].encode("utf-8")).hexdigest()[:12]
+    item.pop("tier", None)
+    return item
+
+
+def fetch_official_rss() -> list[dict]:
+    items = []
+    for ai in TRACKED_AIS:
+        for rss_url in ai.get("officialRss", []):
+            try:
+                entries = parse_rss(http_get(rss_url))
+            except Exception as ex:
+                print("official rss error:", ai["id"], rss_url, ex)
+                continue
+            for e in entries[:MAX_OFFICIAL_PER_FEED]:
+                link = e.get("link", "")
+                items.append(
+                    {
+                        "type": detect_type(e.get("title", ""), e.get("summary", ""), "release"),
+                        "title": e.get("title", ""),
+                        "summary": e.get("summary", ""),
+                        "url": link,
+                        "source": f"{ai['provider']} Official",
+                        "sourceUrl": rss_url,
+                        "publishedAt": e.get("published", ""),
+                        "thumbnail": e.get("thumbnail") or "",
+                        "aiTags": [ai["id"]],
+                        "tier": "official",
+                    }
+                )
+    return items
+
+
+def fetch_google_news() -> list[dict]:
+    items = []
+    queries = []
+    for ai in TRACKED_AIS:
+        queries.append(f'"{ai["name"].split("/")[0].strip()}" AI new feature OR tutorial')
+        queries.append(f'"{ai["provider"]}" AI release OR update')
+    seen_queries = []
+    for q in queries:
+        if q not in seen_queries:
+            seen_queries.append(q)
+
+    for query in seen_queries:
+        rss = "https://news.google.com/rss/search?q=" + quote(query) + "&hl=ja&gl=JP&ceid=JP:ja"
+        try:
+            entries = parse_rss(http_get(rss))
+        except Exception as ex:
+            print("google news error:", query, ex)
+            continue
+        for e in entries[:MAX_NEWS_PER_QUERY]:
+            link = unwrap_google_news_url(e.get("link", ""))
+            title = clean_text(e.get("title", ""))
+            source = e.get("source", "")
+            if not source and " - " in title:
+                title, source = title.rsplit(" - ", 1)
+            tags = tag_ais(title, e.get("summary", ""), source)
+            if not tags:
+                continue
+            items.append(
+                {
+                    "type": detect_type(title, e.get("summary", "")),
+                    "title": title,
+                    "summary": e.get("summary", ""),
+                    "url": link,
+                    "source": source or domain_of(link),
+                    "publishedAt": e.get("published", ""),
+                    "aiTags": tags,
+                    "tier": classify_tier(link),
+                }
+            )
+    return items
+
+
+def fetch_major_media() -> list[dict]:
+    items = []
+    for src in MAJOR_MEDIA_RSS:
+        try:
+            entries = parse_rss(http_get(src["url"]))
+        except Exception as ex:
+            print("major media error:", src["name"], ex)
+            continue
+        for e in entries[:MAX_NEWS_PER_QUERY]:
+            tags = tag_ais(e.get("title", ""), e.get("summary", ""), src["name"])
+            if not tags:
+                continue
+            items.append(
+                {
+                    "type": detect_type(e.get("title", ""), e.get("summary", "")),
+                    "title": e.get("title", ""),
+                    "summary": e.get("summary", ""),
+                    "url": e.get("link", ""),
+                    "source": src["name"],
+                    "sourceUrl": src["url"],
+                    "publishedAt": e.get("published", ""),
+                    "aiTags": tags,
+                    "tier": src.get("tier", "major"),
+                }
+            )
+    return items
+
+
+def fetch_optional_rss() -> list[dict]:
+    items = []
+    for src in OPTIONAL_RSS:
+        try:
+            entries = parse_rss(http_get(src["url"]))
+        except Exception as ex:
+            print("optional rss error:", src["name"], ex)
+            continue
+        for e in entries[:MAX_NEWS_PER_QUERY]:
+            tags = tag_ais(e.get("title", ""), e.get("summary", ""), src["name"])
+            if not tags:
+                continue
+            items.append(
+                {
+                    "type": detect_type(e.get("title", ""), e.get("summary", "")),
+                    "title": e.get("title", ""),
+                    "summary": e.get("summary", ""),
+                    "url": e.get("link", ""),
+                    "source": src["name"],
+                    "sourceUrl": src["url"],
+                    "publishedAt": e.get("published", ""),
+                    "aiTags": tags,
+                    "tier": src.get("tier", "known"),
+                }
+            )
+    return items
+
+
+def yt_search_queries(ai: dict) -> list[str]:
+    base = ai["aliases"][0]
+    return [
+        f"{base} AI tutorial tips",
+        f"{base} new feature release",
+        f"{base} coding workflow",
+    ][:YT_MAX_SEARCHES_PER_AI]
+
+
+def iso_days_ago(days: int) -> str:
+    return (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).isoformat().replace("+00:00", "Z")
+
+
+def yt_video_url(video_id: str) -> str:
+    return f"https://www.youtube.com/watch?v={video_id}"
+
+
+def yt_thumb(video_id: str) -> str:
+    return f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"
+
+
+def engagement_score(views: int, likes: int, subscribers: int) -> int:
+    raw = (views / max(MIN_VIEWS, 1)) * 45 + (likes / max(views, 1)) * 2500 + (subscribers / max(MIN_SUBSCRIBERS, 1)) * 25
+    return int(max(0, min(100, raw)))
+
+
+def fetch_youtube_discovery() -> tuple[list[dict], list[dict]]:
+    if not YT_API_KEY:
+        print("YT_API_KEY not set; skipping YouTube creator discovery")
+        return [], []
+
+    video_ids = []
+    video_ai = {}
+    for ai in TRACKED_AIS:
+        for q in yt_search_queries(ai):
+            try:
+                data = http_json(
+                    "https://www.googleapis.com/youtube/v3/search",
+                    {
+                        "part": "snippet",
+                        "type": "video",
+                        "order": "date",
+                        "maxResults": 12,
+                        "q": q,
+                        "publishedAfter": iso_days_ago(PUBLISHED_WITHIN_DAYS),
+                        "key": YT_API_KEY,
+                    },
+                )
+            except Exception as ex:
+                print("youtube search error:", q, ex)
+                continue
+            for row in data.get("items", []):
+                vid = row.get("id", {}).get("videoId")
+                if vid and vid not in video_ids:
+                    video_ids.append(vid)
+                    video_ai[vid] = {ai["id"]}
+                elif vid:
+                    video_ai[vid].add(ai["id"])
+
+    if not video_ids:
+        return [], []
+
+    videos = []
+    for i in range(0, len(video_ids), 50):
+        ids = video_ids[i : i + 50]
+        data = http_json(
+            "https://www.googleapis.com/youtube/v3/videos",
+            {"part": "snippet,statistics", "id": ",".join(ids), "key": YT_API_KEY},
+        )
+        videos.extend(data.get("items", []))
+
+    channel_ids = sorted({v.get("snippet", {}).get("channelId", "") for v in videos if v.get("snippet", {}).get("channelId")})
+    channels_by_id = {}
+    for i in range(0, len(channel_ids), 50):
+        ids = channel_ids[i : i + 50]
+        data = http_json(
+            "https://www.googleapis.com/youtube/v3/channels",
+            {"part": "snippet,statistics", "id": ",".join(ids), "key": YT_API_KEY},
+        )
+        for ch in data.get("items", []):
+            channels_by_id[ch["id"]] = ch
+
+    items = []
+    creators = {}
+    for v in videos:
+        sn = v.get("snippet", {})
+        st = v.get("statistics", {})
+        ch = channels_by_id.get(sn.get("channelId", ""), {})
+        ch_st = ch.get("statistics", {})
+        views = int(st.get("viewCount", 0) or 0)
+        likes = int(st.get("likeCount", 0) or 0)
+        subscribers = int(ch_st.get("subscriberCount", 0) or 0)
+        uploads = int(ch_st.get("videoCount", 0) or 0)
+        if subscribers < MIN_SUBSCRIBERS or views < MIN_VIEWS or uploads < MIN_UPLOADS:
+            continue
+        vid = v["id"]
+        ai_tags = sorted(video_ai.get(vid, set()))
+        if not ai_tags:
+            ai_tags = tag_ais(sn.get("title", ""), sn.get("description", ""), sn.get("channelTitle", ""))
+        score = engagement_score(views, likes, subscribers)
+        channel_url = f"https://www.youtube.com/channel/{sn.get('channelId')}"
+        creators[sn.get("channelId")] = {
+            "id": sn.get("channelId"),
+            "name": sn.get("channelTitle", "YouTube Creator"),
+            "url": channel_url,
+            "subscriberCount": subscribers,
+            "videoCount": uploads,
+            "tier": "creator",
+            "aiTags": sorted(set(creators.get(sn.get("channelId"), {}).get("aiTags", [])) | set(ai_tags)),
+        }
+        items.append(
+            {
+                "type": "video",
+                "title": sn.get("title", ""),
+                "summary": sn.get("description", "")[:260],
+                "url": yt_video_url(vid),
+                "thumbnail": yt_thumb(vid),
+                "source": sn.get("channelTitle", "YouTube"),
+                "sourceId": sn.get("channelId", ""),
+                "sourceUrl": channel_url,
+                "publishedAt": sn.get("publishedAt", ""),
+                "aiTags": ai_tags,
+                "tier": "creator",
+                "metrics": {
+                    "views": views,
+                    "likes": likes,
+                    "subscriberCount": subscribers,
+                    "videoCount": uploads,
+                },
+                "engagementScore": score,
+            }
+        )
+
+    items.sort(key=lambda x: (x.get("engagementScore", 0), x.get("publishedAt", "")), reverse=True)
+    return items[:MAX_YOUTUBE_ITEMS], sorted(creators.values(), key=lambda c: c["subscriberCount"], reverse=True)
+
+
+def dedupe(items: list[dict]) -> list[dict]:
+    seen = {}
+    for it in items:
+        url_key = re.sub(r"[?#].*$", "", it.get("url", "").lower())
+        title_key = re.sub(r"\W+", "", it.get("title", "").lower())[:54]
+        key = url_key or title_key
+        if not key:
+            continue
+        if key not in seen:
+            seen[key] = it
+            continue
+        old = seen[key]
+        old_tier = old.get("tier") or old.get("credibility", {}).get("tier", "unknown")
+        new_tier = it.get("tier") or it.get("credibility", {}).get("tier", "unknown")
+        if TIER_RANK.get(new_tier, 0) > TIER_RANK.get(old_tier, 0):
+            seen[key] = it
+    return list(seen.values())
+
+
+def cross_reference(items: list[dict]) -> None:
+    for it in items:
+        words = set(re.findall(r"[ぁ-んァ-ヶ一-龠A-Za-z0-9]{3,}", it.get("title", "")))
+        it["_words"] = words
+    for i, a in enumerate(items):
+        corroborations = 0
+        for j, b in enumerate(items):
+            if i == j:
+                continue
+            if a.get("aiTags") and b.get("aiTags") and not (set(a["aiTags"]) & set(b["aiTags"])):
+                continue
+            if len(a["_words"] & b["_words"]) >= 3:
+                corroborations += 1
+        a["corroborations"] = corroborations
+
+
+def build() -> None:
+    load_dotenv()
+    global YT_API_KEY
+    YT_API_KEY = os.getenv("YT_API_KEY", "").strip()
+
+    raw = []
+    creators = []
+    for label, fn in [
+        ("official", fetch_official_rss),
+        ("google_news", fetch_google_news),
+        ("major_media", fetch_major_media),
+        ("optional_rss", fetch_optional_rss),
+    ]:
+        try:
+            got = fn()
+            print(f"{label}: {len(got)}")
+            raw.extend(got)
+        except Exception as ex:
+            print(f"{label} error:", ex)
+
+    try:
+        yt_items, creators = fetch_youtube_discovery()
+        print(f"youtube creator items: {len(yt_items)}")
+        raw.extend(yt_items)
+    except Exception as ex:
+        print("youtube discovery error:", ex)
+
+    normalized = []
+    for it in dedupe(raw):
+        n = normalize_item(it)
+        if n:
+            normalized.append(n)
+
+    cross_reference(normalized)
+    for it in normalized:
+        cred = it["credibility"]
+        if it.get("corroborations", 0):
+            cred["score"] = min(100, cred["score"] + min(10, it["corroborations"] * 3))
+            if cred.get("warning") and it["corroborations"] >= 2:
+                cred["warning"] = None
+        it.pop("_words", None)
+        it.pop("corroborations", None)
+        if not it.get("thumbnail"):
+            it.pop("thumbnail", None)
+
+    normalized.sort(
+        key=lambda x: (
+            x.get("publishedAt", ""),
+            x.get("engagementScore", 0),
+            x.get("credibility", {}).get("score", 0),
+        ),
+        reverse=True,
+    )
+    normalized = normalized[:MAX_ITEMS]
+
+    if not normalized and OUT_PATH.exists():
+        print("collected 0 items; keeping existing feed.json")
+        return
+
+    payload = {
+        "site": "AI NOW",
+        "updatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
+        "count": len(normalized),
+        "sample": False,
+        "collector": {
+            "youtube": "enabled" if YT_API_KEY else "disabled",
+            "minSubscribers": MIN_SUBSCRIBERS,
+            "minViews": MIN_VIEWS,
+            "minUploads": MIN_UPLOADS,
+            "publishedWithinDays": PUBLISHED_WITHIN_DAYS,
+        },
+        "ais": [
+            {k: v for k, v in ai.items() if not k.startswith("_")}
+            for ai in TRACKED_AIS
+        ],
+        "creators": creators,
+        "knownLinks": KNOWN_LINKS,
+        "items": normalized,
+    }
+    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    OUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"wrote {len(normalized)} items -> {OUT_PATH}")
+
+
+if __name__ == "__main__":
+    try:
+        build()
+    except KeyboardInterrupt:
+        sys.exit(130)
