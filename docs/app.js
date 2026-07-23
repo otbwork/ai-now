@@ -12,7 +12,6 @@ const catchupSec = document.getElementById('catchupSec');
 const catchupEl = document.getElementById('catchup');
 const creditsEl = document.getElementById('credits');
 const knownLinksEl = document.getElementById('knownLinks');
-const heroStatsEl = document.getElementById('heroStats');
 const settingsBtn = document.getElementById('settingsBtn');
 const settingsDialog = document.getElementById('settingsDialog');
 const blockedListEl = document.getElementById('blockedList');
@@ -50,7 +49,8 @@ const AI_LABEL_FALLBACK = {
   deepseek: 'DeepSeek',
   grok: 'Grok',
   llama: 'Llama',
-  mistral: 'Mistral'
+  mistral: 'Mistral',
+  kimi: 'Kimi K3'
 };
 
 function readSet(key) {
@@ -130,15 +130,6 @@ function renderAiFilters() {
   aiFiltersEl.innerHTML = buttons.join('');
 }
 
-function renderStats() {
-  const official = allItems.filter((x) => x.credibility?.tier === 'official').length;
-  const creators = (data?.creators || []).length;
-  heroStatsEl.innerHTML = `
-    <div class="stat"><b>${allItems.length}</b><span>items</span></div>
-    <div class="stat"><b>${official}</b><span>official</span></div>
-    <div class="stat"><b>${creators}</b><span>creators</span></div>`;
-}
-
 function cardHTML(item) {
   const c = item.credibility || { tier: 'unknown', tierLabel: '未確認', score: 0 };
   const tags = (item.aiTags || []).map((id) => `<span class="tag">${escapeHtml(aiLabel(id))}</span>`).join('');
@@ -198,13 +189,22 @@ function renderCatchup() {
   const items = allItems
     .filter((it) => new Date(it.publishedAt).getTime() >= weekAgo)
     .sort((a, b) => ((b.engagementScore || b.credibility?.score || 0) - (a.engagementScore || a.credibility?.score || 0)))
-    .slice(0, 3);
+    .slice(0, 4);
   if (!items.length) {
     catchupSec.style.display = 'none';
     return;
   }
   catchupSec.style.display = '';
-  catchupEl.innerHTML = items.map((it) => `<a class="catch-card" href="${escapeHtml(it.url)}" rel="noopener"><strong>${escapeHtml(it.title)}</strong><span>${escapeHtml(it.source || '')} ・ ${escapeHtml(aiLabel((it.aiTags || [])[0] || ''))}</span></a>`).join('');
+  catchupEl.innerHTML = items.map((it, i) => {
+    const bgStyle = it.thumbnail
+      ? ` style="background-image:linear-gradient(180deg, rgba(11,11,13,.05) 0%, rgba(11,11,13,.55) 55%, rgba(11,11,13,.95) 100%), url('${escapeHtml(it.thumbnail)}')"`
+      : '';
+    return `<a class="catch-card" href="${escapeHtml(it.url)}" rel="noopener"${bgStyle}>
+      <span class="catch-rank">🔥 No.${i + 1}</span>
+      <strong>${escapeHtml(it.title)}</strong>
+      <span>${escapeHtml(it.source || '')} ・ ${escapeHtml(aiLabel((it.aiTags || [])[0] || ''))}</span>
+    </a>`;
+  }).join('');
 }
 
 function renderCredits() {
@@ -258,7 +258,6 @@ async function load() {
     aiList = data.ais || [];
     if (data.sample) sampleNote.style.display = ''; else sampleNote.style.display = 'none';
     if (data.updatedAt) updatedEl.textContent = '最終更新: ' + new Date(data.updatedAt).toLocaleString('ja-JP');
-    renderStats();
     renderCatchup();
     renderCredits();
     renderKnownLinks();

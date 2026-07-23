@@ -254,6 +254,19 @@
       },
       "release": "要確認",
       "status": "needs_review"
+    },
+    {
+      "id": "kimi-k3",
+      "provider": "Moonshot AI",
+      "model": "Kimi K3",
+      "context": "要確認",
+      "features": "Moonshot AI（月之暗面）の推論・エージェント向けモデル。公式ページで現行の性能・価格を確認して編集。",
+      "pricing": {
+        "input": "要確認",
+        "output": "要確認"
+      },
+      "release": "要確認",
+      "status": "needs_review"
     }
   ],
   "products": [

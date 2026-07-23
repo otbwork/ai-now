@@ -119,6 +119,14 @@ TRACKED_AIS = [
         "officialRss": [],
         "officialLinks": ["https://mistral.ai/news/"],
     },
+    {
+        "id": "kimi",
+        "name": "Kimi K3",
+        "provider": "Moonshot AI",
+        "aliases": ["Kimi K3", "Kimi", "Moonshot AI", "Moonshot", "キミ", "ムーンショット"],
+        "officialRss": [],
+        "officialLinks": ["https://www.moonshot.ai/", "https://kimi.com/"],
+    },
 ]
 
 
@@ -204,6 +212,10 @@ OFFICIAL_DOMAINS = {
     "meta.com",
     "ai.meta.com",
     "mistral.ai",
+    "moonshot.ai",
+    "moonshot.cn",
+    "kimi.com",
+    "kimi.moonshot.cn",
 }
 
 MAJOR_DOMAINS = {
@@ -469,6 +481,36 @@ def published_day(item: dict) -> dt.date | None:
         return None
 
 
+def _title_variants(item: dict) -> list[str]:
+    """Both the translated title and (when translation happened) the original
+    title, so two syndications that were translated slightly differently
+    still compare against a common original-language anchor."""
+    variants = [v for v in (item.get("title"), item.get("originalTitle")) if v]
+    return variants or [""]
+
+
+def best_title_similarity(a: dict, b: dict) -> float:
+    best = 0.0
+    for ta in _title_variants(a):
+        for tb in _title_variants(b):
+            best = max(best, title_similarity(ta, tb))
+    return best
+
+
+def combined_topic_tokens(item: dict) -> set[str]:
+    tokens: set[str] = set()
+    for t in _title_variants(item):
+        tokens |= topic_tokens(t)
+    return tokens
+
+
+def combined_latin_tokens(item: dict) -> set[str]:
+    tokens: set[str] = set()
+    for t in _title_variants(item):
+        tokens |= latin_model_tokens(t)
+    return tokens
+
+
 def is_duplicate_topic(a: dict, b: dict) -> bool:
     if canonical_url(a.get("url", "")) and canonical_url(a.get("url", "")) == canonical_url(b.get("url", "")):
         return True
@@ -483,20 +525,35 @@ def is_duplicate_topic(a: dict, b: dict) -> bool:
     if a_day and b_day and abs((a_day - b_day).days) > 3:
         return False
 
-    sim = title_similarity(a.get("title", ""), b.get("title", ""))
-    if sim >= 0.78:
+    # Compare across translated + original-language variants: two outlets
+    # covering the same story often get translated slightly differently,
+    # which used to hide obvious duplicates from the pure post-translation
+    # comparison.
+    sim = best_title_similarity(a, b)
+    if sim >= 0.74:
         return True
 
-    aw = topic_tokens(a.get("title", ""))
-    bw = topic_tokens(b.get("title", ""))
-    if len(aw & bw) >= 5 and sim >= 0.64:
+    aw = combined_topic_tokens(a)
+    bw = combined_topic_tokens(b)
+    overlap = len(aw & bw)
+    min_len = max(min(len(aw), len(bw)), 1)
+    if overlap >= 4 and sim >= 0.6:
+        return True
+    if overlap >= 2 and overlap / min_len >= 0.6 and sim >= 0.55:
         return True
 
-    a_latin = latin_model_tokens(a.get("title", ""))
-    b_latin = latin_model_tokens(b.get("title", ""))
+    a_latin = combined_latin_tokens(a)
+    b_latin = combined_latin_tokens(b)
     shared_latin = a_latin & b_latin
-    same_action = shared_action_hint(a.get("title", ""), b.get("title", ""))
-    return len(shared_latin) >= 2 and same_action and sim >= 0.48
+    same_action = (
+        shared_action_hint(a.get("title", ""), b.get("title", ""))
+        or shared_action_hint(a.get("originalTitle", ""), b.get("originalTitle", ""))
+    )
+    if len(shared_latin) >= 2 and same_action and sim >= 0.45:
+        return True
+    if len(shared_latin) >= 1 and overlap >= 2 and sim >= 0.5:
+        return True
+    return False
 
 
 def parse_date(raw: str) -> str:
